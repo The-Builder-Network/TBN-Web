@@ -1,0 +1,1273 @@
+{
+  "questionTree": {
+    "id": "225367c6-7689-5ab7-a75a-bc6f4ecac810",
+    "name": "Civil Works Contractor",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What civil works do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Drainage and sewers",
+          "helpText": null,
+          "next": {
+            "id": "drain",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What drainage work is it?",
+            "options": [
+              {
+                "id": "drain-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New foul and surface water drainage",
+                "helpText": null
+              },
+              {
+                "id": "drain-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Sewer connection or adoption (Section 104)",
+                "helpText": null
+              },
+              {
+                "id": "drain-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "SuDS or attenuation tank",
+                "helpText": null
+              },
+              {
+                "id": "drain-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Drainage repair or diversion",
+                "helpText": null
+              },
+              {
+                "id": "drain-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "scale",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What is the scale of the project?",
+              "options": [
+                {
+                  "id": "scale-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Single plot",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small development (up to 10 units)",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large development",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial or industrial site",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Public infrastructure",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "design",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Is the design complete?",
+                "options": [
+                  {
+                    "id": "design-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, approved drawings are ready",
+                    "helpText": null
+                  },
+                  {
+                    "id": "design-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design is in progress",
+                    "helpText": null
+                  },
+                  {
+                    "id": "design-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design and build is needed",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the contractor should know (site location and size, design status, approvals, programme, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Drainage and access road for a 12-home development",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a civil works contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Concrete works",
+          "helpText": null,
+          "next": {
+            "id": "concrete",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What concrete works do you need?",
+            "options": [
+              {
+                "id": "concrete-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Slabs and hardstanding",
+                "helpText": null
+              },
+              {
+                "id": "concrete-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Foundations",
+                "helpText": null
+              },
+              {
+                "id": "concrete-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Retaining walls",
+                "helpText": null
+              },
+              {
+                "id": "concrete-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Reinforced concrete structures",
+                "helpText": null
+              },
+              {
+                "id": "concrete-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Kerbs and channels",
+                "helpText": null
+              },
+              {
+                "id": "concrete-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "scale",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What is the scale of the project?",
+              "options": [
+                {
+                  "id": "scale-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Single plot",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small development (up to 10 units)",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large development",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial or industrial site",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Public infrastructure",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "design",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Is the design complete?",
+                "options": [
+                  {
+                    "id": "design-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, approved drawings are ready",
+                    "helpText": null
+                  },
+                  {
+                    "id": "design-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design is in progress",
+                    "helpText": null
+                  },
+                  {
+                    "id": "design-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design and build is needed",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the contractor should know (site location and size, design status, approvals, programme, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Drainage and access road for a 12-home development",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a civil works contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Roads, car parks and access",
+          "helpText": null,
+          "next": {
+            "id": "roads",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "roads-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New estate road",
+                "helpText": null
+              },
+              {
+                "id": "roads-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Car park",
+                "helpText": null
+              },
+              {
+                "id": "roads-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Access road or haul road",
+                "helpText": null
+              },
+              {
+                "id": "roads-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Resurfacing",
+                "helpText": null
+              },
+              {
+                "id": "roads-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Footpaths and cycleways",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "scale",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What is the scale of the project?",
+              "options": [
+                {
+                  "id": "scale-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Single plot",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small development (up to 10 units)",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large development",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial or industrial site",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Public infrastructure",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "design",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Is the design complete?",
+                "options": [
+                  {
+                    "id": "design-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, approved drawings are ready",
+                    "helpText": null
+                  },
+                  {
+                    "id": "design-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design is in progress",
+                    "helpText": null
+                  },
+                  {
+                    "id": "design-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design and build is needed",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the contractor should know (site location and size, design status, approvals, programme, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Drainage and access road for a 12-home development",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a civil works contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Highway works under a Section 278 agreement",
+          "helpText": null,
+          "next": {
+            "id": "s278",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do the highway works involve?",
+            "options": [
+              {
+                "id": "s278-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New site access or junction",
+                "helpText": null
+              },
+              {
+                "id": "s278-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Footway and kerb alterations",
+                "helpText": null
+              },
+              {
+                "id": "s278-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Road widening",
+                "helpText": null
+              },
+              {
+                "id": "s278-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Traffic signals or crossings",
+                "helpText": null
+              },
+              {
+                "id": "s278-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Street lighting and highway drainage",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "s278Status",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Is a Section 278 agreement in place?",
+              "options": [
+                {
+                  "id": "s278Status-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes, it's signed",
+                  "helpText": null
+                },
+                {
+                  "id": "s278Status-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "In negotiation with the highway authority",
+                  "helpText": null
+                },
+                {
+                  "id": "s278Status-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not started yet",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "design",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Is the design complete?",
+                "options": [
+                  {
+                    "id": "design-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, approved drawings are ready",
+                    "helpText": null
+                  },
+                  {
+                    "id": "design-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design is in progress",
+                    "helpText": null
+                  },
+                  {
+                    "id": "design-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design and build is needed",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the contractor should know (site location and size, design status, approvals, programme, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Drainage and access road for a 12-home development",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a civil works contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Infrastructure or utilities",
+          "helpText": null,
+          "next": {
+            "id": "infra",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What infrastructure work is it?",
+            "options": [
+              {
+                "id": "infra-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Utilities and service ducts",
+                "helpText": null
+              },
+              {
+                "id": "infra-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bridges and structures",
+                "helpText": null
+              },
+              {
+                "id": "infra-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Flood defence",
+                "helpText": null
+              },
+              {
+                "id": "infra-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Rail-related works",
+                "helpText": null
+              },
+              {
+                "id": "infra-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Earthworks and site enabling",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "scale",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What is the scale of the project?",
+              "options": [
+                {
+                  "id": "scale-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Single plot",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small development (up to 10 units)",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large development",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial or industrial site",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Public infrastructure",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "design",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Is the design complete?",
+                "options": [
+                  {
+                    "id": "design-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, approved drawings are ready",
+                    "helpText": null
+                  },
+                  {
+                    "id": "design-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design is in progress",
+                    "helpText": null
+                  },
+                  {
+                    "id": "design-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design and build is needed",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the contractor should know (site location and size, design status, approvals, programme, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Drainage and access road for a 12-home development",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a civil works contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 18,
+      "name": "Civil Works Contractor",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "civil-drainage-contractor": "drain",
+    "civil-engineering-contractor": "start",
+    "concrete-works-contractor": "concrete",
+    "infrastructure-contractor": "infra",
+    "roadworks-contractor": "roads",
+    "section-278-highway-works-contractor": "s278"
+  }
+}

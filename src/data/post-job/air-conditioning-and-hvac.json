@@ -1,0 +1,1308 @@
+{
+  "questionTree": {
+    "id": "bdcf880f-1d7d-5af4-a5b0-96b699f9afe3",
+    "name": "Air Conditioning & HVAC",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What do you need help with?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "New air conditioning",
+          "helpText": null,
+          "next": {
+            "id": "acInstall",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of air conditioning do you want?",
+            "options": [
+              {
+                "id": "acInstall-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Wall-mounted split unit",
+                "helpText": null
+              },
+              {
+                "id": "acInstall-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Multi-split (several rooms)",
+                "helpText": null
+              },
+              {
+                "id": "acInstall-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ducted system",
+                "helpText": null
+              },
+              {
+                "id": "acInstall-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ceiling cassette",
+                "helpText": null
+              },
+              {
+                "id": "acInstall-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Advice on the best type",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "acRooms",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many rooms or zones need cooling?",
+              "options": [
+                {
+                  "id": "acRooms-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1",
+                  "helpText": null
+                },
+                {
+                  "id": "acRooms-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–3",
+                  "helpText": null
+                },
+                {
+                  "id": "acRooms-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "4–6",
+                  "helpText": null
+                },
+                {
+                  "id": "acRooms-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "7 or more",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "acHeating",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Do you also want the system to provide heating?",
+                "options": [
+                  {
+                    "id": "acHeating-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, heating and cooling",
+                    "helpText": null
+                  },
+                  {
+                    "id": "acHeating-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No, cooling only",
+                    "helpText": null
+                  },
+                  {
+                    "id": "acHeating-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I'd like advice",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the engineer should know (rooms or areas involved, existing equipment, make and model, any faults or error codes, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Air conditioning for two bedrooms",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an HVAC specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Air conditioning repair or servicing",
+          "helpText": null,
+          "next": {
+            "id": "acService",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What needs doing?",
+            "options": [
+              {
+                "id": "acService-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Annual service",
+                "helpText": null
+              },
+              {
+                "id": "acService-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Not cooling or heating properly",
+                "helpText": null
+              },
+              {
+                "id": "acService-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Leaking water",
+                "helpText": null
+              },
+              {
+                "id": "acService-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Noisy or showing an error code",
+                "helpText": null
+              },
+              {
+                "id": "acService-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "F-gas leak check",
+                "helpText": null
+              },
+              {
+                "id": "acService-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "acUnits",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many indoor units are there?",
+              "options": [
+                {
+                  "id": "acUnits-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1",
+                  "helpText": null
+                },
+                {
+                  "id": "acUnits-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–3",
+                  "helpText": null
+                },
+                {
+                  "id": "acUnits-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "4–10",
+                  "helpText": null
+                },
+                {
+                  "id": "acUnits-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 10",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include any details the engineer should know (rooms or areas involved, existing equipment, make and model, any faults or error codes, etc.)",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Air conditioning for two bedrooms",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find an HVAC specialist near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Ventilation or heat recovery",
+          "helpText": null,
+          "next": {
+            "id": "vent",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What ventilation work do you need?",
+            "options": [
+              {
+                "id": "vent-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "MVHR heat recovery system",
+                "helpText": null
+              },
+              {
+                "id": "vent-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Extract fans",
+                "helpText": null
+              },
+              {
+                "id": "vent-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Whole-building mechanical ventilation",
+                "helpText": null
+              },
+              {
+                "id": "vent-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ventilation repair or servicing",
+                "helpText": null
+              },
+              {
+                "id": "vent-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ventilation design",
+                "helpText": null
+              },
+              {
+                "id": "vent-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "building",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of building is it?",
+              "options": [
+                {
+                  "id": "building-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House",
+                  "helpText": null
+                },
+                {
+                  "id": "building-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flats",
+                  "helpText": null
+                },
+                {
+                  "id": "building-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office",
+                  "helpText": null
+                },
+                {
+                  "id": "building-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Retail or hospitality",
+                  "helpText": null
+                },
+                {
+                  "id": "building-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or warehouse",
+                  "helpText": null
+                },
+                {
+                  "id": "building-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Healthcare or education",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "stage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "stage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Concept or feasibility",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detailed design",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Tender",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Under construction",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Existing building",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the engineer should know (rooms or areas involved, existing equipment, make and model, any faults or error codes, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Air conditioning for two bedrooms",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an HVAC specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Commercial HVAC installation or maintenance",
+          "helpText": null,
+          "next": {
+            "id": "hvacInstall",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What HVAC work do you need?",
+            "options": [
+              {
+                "id": "hvacInstall-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Full HVAC installation",
+                "helpText": null
+              },
+              {
+                "id": "hvacInstall-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Replacement of existing plant",
+                "helpText": null
+              },
+              {
+                "id": "hvacInstall-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Extension or alteration of an existing system",
+                "helpText": null
+              },
+              {
+                "id": "hvacInstall-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Planned maintenance contract",
+                "helpText": null
+              },
+              {
+                "id": "hvacInstall-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Reactive repairs",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "building",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of building is it?",
+              "options": [
+                {
+                  "id": "building-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House",
+                  "helpText": null
+                },
+                {
+                  "id": "building-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flats",
+                  "helpText": null
+                },
+                {
+                  "id": "building-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office",
+                  "helpText": null
+                },
+                {
+                  "id": "building-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Retail or hospitality",
+                  "helpText": null
+                },
+                {
+                  "id": "building-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or warehouse",
+                  "helpText": null
+                },
+                {
+                  "id": "building-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Healthcare or education",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "stage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "stage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Concept or feasibility",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detailed design",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Tender",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Under construction",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Existing building",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the engineer should know (rooms or areas involved, existing equipment, make and model, any faults or error codes, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Air conditioning for two bedrooms",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an HVAC specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "HVAC system design",
+          "helpText": null,
+          "next": {
+            "id": "hvacDesign",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need designed?",
+            "options": [
+              {
+                "id": "hvacDesign-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Full HVAC design for a new building",
+                "helpText": null
+              },
+              {
+                "id": "hvacDesign-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Design for a refurbishment or fit-out",
+                "helpText": null
+              },
+              {
+                "id": "hvacDesign-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Heat load calculations",
+                "helpText": null
+              },
+              {
+                "id": "hvacDesign-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Energy or compliance review",
+                "helpText": null
+              },
+              {
+                "id": "hvacDesign-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "building",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of building is it?",
+              "options": [
+                {
+                  "id": "building-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House",
+                  "helpText": null
+                },
+                {
+                  "id": "building-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flats",
+                  "helpText": null
+                },
+                {
+                  "id": "building-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office",
+                  "helpText": null
+                },
+                {
+                  "id": "building-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Retail or hospitality",
+                  "helpText": null
+                },
+                {
+                  "id": "building-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or warehouse",
+                  "helpText": null
+                },
+                {
+                  "id": "building-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Healthcare or education",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "stage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "stage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Concept or feasibility",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detailed design",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Tender",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Under construction",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Existing building",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the engineer should know (rooms or areas involved, existing equipment, make and model, any faults or error codes, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Air conditioning for two bedrooms",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an HVAC specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 3,
+      "name": "Air Conditioning & HVAC",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "air-conditioning-engineer": "acService",
+    "air-conditioning-installer": "acInstall",
+    "heat-recovery-ventilation-designer": "vent",
+    "hvac-contractor": "start",
+    "hvac-designer": "hvacDesign",
+    "ventilation-engineer": "vent"
+  }
+}

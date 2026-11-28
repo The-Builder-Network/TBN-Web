@@ -1,0 +1,1052 @@
+{
+  "questionTree": {
+    "id": "5c8c417d-497f-5ac2-a2a9-b0f82b1063ee",
+    "name": "Cladding & Façade Specialist",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What façade work do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "New cladding",
+          "helpText": null,
+          "next": {
+            "id": "clad",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of cladding?",
+            "options": [
+              {
+                "id": "clad-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Aluminium panels",
+                "helpText": null
+              },
+              {
+                "id": "clad-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Rainscreen (ventilated) cladding",
+                "helpText": null
+              },
+              {
+                "id": "clad-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Timber cladding",
+                "helpText": null
+              },
+              {
+                "id": "clad-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fibre cement or composite boards",
+                "helpText": null
+              },
+              {
+                "id": "clad-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Brick slips",
+                "helpText": null
+              },
+              {
+                "id": "clad-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "building",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of building is it?",
+              "options": [
+                {
+                  "id": "building-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House",
+                  "helpText": null
+                },
+                {
+                  "id": "building-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Block of flats",
+                  "helpText": null
+                },
+                {
+                  "id": "building-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office or commercial",
+                  "helpText": null
+                },
+                {
+                  "id": "building-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or warehouse",
+                  "helpText": null
+                },
+                {
+                  "id": "building-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "School, healthcare or public building",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "height",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How tall is the building?",
+                "options": [
+                  {
+                    "id": "height-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1–2 storeys",
+                    "helpText": null
+                  },
+                  {
+                    "id": "height-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "3–5 storeys",
+                    "helpText": null
+                  },
+                  {
+                    "id": "height-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "6 storeys, under 18 metres",
+                    "helpText": null
+                  },
+                  {
+                    "id": "height-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Over 18 metres",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (building height and use, cladding system, drawings or fire reports, access, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Rainscreen cladding for a three-storey office",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a cladding specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Cladding repair, replacement or remediation",
+          "helpText": null,
+          "next": {
+            "id": "repair",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What does the work involve?",
+            "options": [
+              {
+                "id": "repair-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repair of damaged panels",
+                "helpText": null
+              },
+              {
+                "id": "repair-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Removal and replacement of unsafe cladding",
+                "helpText": null
+              },
+              {
+                "id": "repair-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Cleaning or refurbishment",
+                "helpText": null
+              },
+              {
+                "id": "repair-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fixing leaks or water ingress",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "building",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of building is it?",
+              "options": [
+                {
+                  "id": "building-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House",
+                  "helpText": null
+                },
+                {
+                  "id": "building-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Block of flats",
+                  "helpText": null
+                },
+                {
+                  "id": "building-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office or commercial",
+                  "helpText": null
+                },
+                {
+                  "id": "building-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or warehouse",
+                  "helpText": null
+                },
+                {
+                  "id": "building-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "School, healthcare or public building",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "height",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How tall is the building?",
+                "options": [
+                  {
+                    "id": "height-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1–2 storeys",
+                    "helpText": null
+                  },
+                  {
+                    "id": "height-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "3–5 storeys",
+                    "helpText": null
+                  },
+                  {
+                    "id": "height-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "6 storeys, under 18 metres",
+                    "helpText": null
+                  },
+                  {
+                    "id": "height-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Over 18 metres",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (building height and use, cladding system, drawings or fire reports, access, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Rainscreen cladding for a three-storey office",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a cladding specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Curtain walling",
+          "helpText": null,
+          "next": {
+            "id": "curtain",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What curtain walling work do you need?",
+            "options": [
+              {
+                "id": "curtain-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New stick system",
+                "helpText": null
+              },
+              {
+                "id": "curtain-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "New unitised system",
+                "helpText": null
+              },
+              {
+                "id": "curtain-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Glazing replacement",
+                "helpText": null
+              },
+              {
+                "id": "curtain-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repairs and resealing",
+                "helpText": null
+              },
+              {
+                "id": "curtain-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Shopfront or entrance",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "building",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of building is it?",
+              "options": [
+                {
+                  "id": "building-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House",
+                  "helpText": null
+                },
+                {
+                  "id": "building-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Block of flats",
+                  "helpText": null
+                },
+                {
+                  "id": "building-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office or commercial",
+                  "helpText": null
+                },
+                {
+                  "id": "building-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or warehouse",
+                  "helpText": null
+                },
+                {
+                  "id": "building-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "School, healthcare or public building",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "height",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How tall is the building?",
+                "options": [
+                  {
+                    "id": "height-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1–2 storeys",
+                    "helpText": null
+                  },
+                  {
+                    "id": "height-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "3–5 storeys",
+                    "helpText": null
+                  },
+                  {
+                    "id": "height-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "6 storeys, under 18 metres",
+                    "helpText": null
+                  },
+                  {
+                    "id": "height-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Over 18 metres",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (building height and use, cladding system, drawings or fire reports, access, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Rainscreen cladding for a three-storey office",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a cladding specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Façade design or consultancy",
+          "helpText": null,
+          "next": {
+            "id": "consult",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "consult-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Façade design",
+                "helpText": null
+              },
+              {
+                "id": "consult-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fire safety review (EWS1 or PAS 9980)",
+                "helpText": null
+              },
+              {
+                "id": "consult-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Condition survey",
+                "helpText": null
+              },
+              {
+                "id": "consult-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Specification and tender support",
+                "helpText": null
+              },
+              {
+                "id": "consult-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Site inspections",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "building",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of building is it?",
+              "options": [
+                {
+                  "id": "building-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House",
+                  "helpText": null
+                },
+                {
+                  "id": "building-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Block of flats",
+                  "helpText": null
+                },
+                {
+                  "id": "building-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office or commercial",
+                  "helpText": null
+                },
+                {
+                  "id": "building-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or warehouse",
+                  "helpText": null
+                },
+                {
+                  "id": "building-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "School, healthcare or public building",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "height",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How tall is the building?",
+                "options": [
+                  {
+                    "id": "height-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1–2 storeys",
+                    "helpText": null
+                  },
+                  {
+                    "id": "height-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "3–5 storeys",
+                    "helpText": null
+                  },
+                  {
+                    "id": "height-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "6 storeys, under 18 metres",
+                    "helpText": null
+                  },
+                  {
+                    "id": "height-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Over 18 metres",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (building height and use, cladding system, drawings or fire reports, access, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Rainscreen cladding for a three-storey office",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a cladding specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 19,
+      "name": "Cladding & Façade Specialist",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "aluminium-cladding-installer": "clad",
+    "cladding-contractor": "start",
+    "curtain-walling-specialist": "curtain",
+    "fa-ade-consultant": "consult",
+    "fa-ade-installer": "clad",
+    "rainscreen-cladding-installer": "clad"
+  }
+}

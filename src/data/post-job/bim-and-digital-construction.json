@@ -1,0 +1,1046 @@
+{
+  "questionTree": {
+    "id": "1c6a8f4c-34e3-53ff-a4a1-261d83f688ac",
+    "name": "BIM & Digital Construction",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What digital construction help do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "BIM modelling",
+          "helpText": null,
+          "next": {
+            "id": "model",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need modelled?",
+            "options": [
+              {
+                "id": "model-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Architectural model",
+                "helpText": null
+              },
+              {
+                "id": "model-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Structural model",
+                "helpText": null
+              },
+              {
+                "id": "model-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "MEP / building services model",
+                "helpText": null
+              },
+              {
+                "id": "model-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Scan-to-BIM from a point cloud",
+                "helpText": null
+              },
+              {
+                "id": "model-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Families or content creation",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "software",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Which software or format do you need?",
+              "options": [
+                {
+                  "id": "software-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Revit",
+                  "helpText": null
+                },
+                {
+                  "id": "software-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "ArchiCAD",
+                  "helpText": null
+                },
+                {
+                  "id": "software-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "AutoCAD",
+                  "helpText": null
+                },
+                {
+                  "id": "software-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "IFC / open format",
+                  "helpText": null
+                },
+                {
+                  "id": "software-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No preference",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "lod",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What level of detail is required?",
+                "options": [
+                  {
+                    "id": "lod-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Concept (LOD 200)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "lod-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Developed design (LOD 300)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "lod-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Construction (LOD 350–400)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "lod-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "As-built (LOD 500)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "lod-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not specified yet",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (project type, software, standards such as ISO 19650, deliverables and deadlines, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Revit model for a four-storey residential block",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a BIM specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "BIM coordination and clash detection",
+          "helpText": null,
+          "next": {
+            "id": "coord",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What coordination do you need?",
+            "options": [
+              {
+                "id": "coord-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Clash detection between disciplines",
+                "helpText": null
+              },
+              {
+                "id": "coord-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Federated model management",
+                "helpText": null
+              },
+              {
+                "id": "coord-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Common data environment (CDE) setup",
+                "helpText": null
+              },
+              {
+                "id": "coord-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Model audits and QA",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "size",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How big is the project?",
+              "options": [
+                {
+                  "id": "size-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Single building, small",
+                  "helpText": null
+                },
+                {
+                  "id": "size-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Single building, large",
+                  "helpText": null
+                },
+                {
+                  "id": "size-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Multiple buildings or a campus",
+                  "helpText": null
+                },
+                {
+                  "id": "size-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Infrastructure",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "stage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "stage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Tender",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Construction",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Handover or operation",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (project type, software, standards such as ISO 19650, deliverables and deadlines, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Revit model for a four-storey residential block",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a BIM specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "BIM management or strategy",
+          "helpText": null,
+          "next": {
+            "id": "manage",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "manage-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "BIM execution plan (BEP)",
+                "helpText": null
+              },
+              {
+                "id": "manage-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "ISO 19650 compliance",
+                "helpText": null
+              },
+              {
+                "id": "manage-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "BIM strategy for an organisation",
+                "helpText": null
+              },
+              {
+                "id": "manage-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ongoing BIM management for a project",
+                "helpText": null
+              },
+              {
+                "id": "manage-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Digital handover / COBie",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "size",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How big is the project?",
+              "options": [
+                {
+                  "id": "size-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Single building, small",
+                  "helpText": null
+                },
+                {
+                  "id": "size-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Single building, large",
+                  "helpText": null
+                },
+                {
+                  "id": "size-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Multiple buildings or a campus",
+                  "helpText": null
+                },
+                {
+                  "id": "size-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Infrastructure",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "stage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "stage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Tender",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Construction",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Handover or operation",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (project type, software, standards such as ISO 19650, deliverables and deadlines, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Revit model for a four-storey residential block",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a BIM specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "CAD drafting",
+          "helpText": null,
+          "next": {
+            "id": "cad",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What drawings do you need?",
+            "options": [
+              {
+                "id": "cad-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "2D drawings from sketches",
+                "helpText": null
+              },
+              {
+                "id": "cad-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Convert paper drawings to CAD",
+                "helpText": null
+              },
+              {
+                "id": "cad-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Floor plans and elevations",
+                "helpText": null
+              },
+              {
+                "id": "cad-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Construction details",
+                "helpText": null
+              },
+              {
+                "id": "cad-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "software",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Which software or format do you need?",
+              "options": [
+                {
+                  "id": "software-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Revit",
+                  "helpText": null
+                },
+                {
+                  "id": "software-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "ArchiCAD",
+                  "helpText": null
+                },
+                {
+                  "id": "software-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "AutoCAD",
+                  "helpText": null
+                },
+                {
+                  "id": "software-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "IFC / open format",
+                  "helpText": null
+                },
+                {
+                  "id": "software-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No preference",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "lod",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What level of detail is required?",
+                "options": [
+                  {
+                    "id": "lod-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Concept (LOD 200)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "lod-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Developed design (LOD 300)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "lod-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Construction (LOD 350–400)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "lod-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "As-built (LOD 500)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "lod-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not specified yet",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (project type, software, standards such as ISO 19650, deliverables and deadlines, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Revit model for a four-storey residential block",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a BIM specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 10,
+      "name": "BIM & Digital Construction",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "bim-coordinator": "coord",
+    "bim-manager": "manage",
+    "bim-modeller": "model",
+    "cad-technician": "cad",
+    "digital-construction-manager": "manage",
+    "revit-technician": "model"
+  }
+}

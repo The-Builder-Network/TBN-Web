@@ -1,0 +1,1521 @@
+{
+  "questionTree": {
+    "id": "72f904d6-76ca-5786-a719-55ebeba41bcb",
+    "name": "Cleaner",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What cleaning do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "House or flat cleaning",
+          "helpText": "Regular, one-off deep cleans and end of tenancy",
+          "next": {
+            "id": "domestic",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of clean do you need?",
+            "options": [
+              {
+                "id": "domestic-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Regular clean",
+                "helpText": null
+              },
+              {
+                "id": "domestic-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "One-off deep clean",
+                "helpText": null
+              },
+              {
+                "id": "domestic-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "End of tenancy or moving clean",
+                "helpText": null
+              },
+              {
+                "id": "domestic-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Oven or appliance clean",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "homeSize",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How big is the property?",
+              "options": [
+                {
+                  "id": "homeSize-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Studio or 1 bed",
+                  "helpText": null
+                },
+                {
+                  "id": "homeSize-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2 bed",
+                  "helpText": null
+                },
+                {
+                  "id": "homeSize-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "3 bed",
+                  "helpText": null
+                },
+                {
+                  "id": "homeSize-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "4 bed",
+                  "helpText": null
+                },
+                {
+                  "id": "homeSize-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "5+ bed",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "freqHome",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How often do you need this cleaning service?",
+                "options": [
+                  {
+                    "id": "freqHome-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Just once",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqHome-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Every week",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqHome-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Every 2 weeks",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqHome-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Every month",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqHome-5",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the cleaner should know (rooms, access, pets, products to use or avoid, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. End of tenancy clean for a 2 bed flat",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a cleaner near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "After-builders clean",
+          "helpText": "Dust and debris after building or renovation work",
+          "next": {
+            "id": "builders",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What work has been done?",
+            "options": [
+              {
+                "id": "builders-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Extension",
+                "helpText": null
+              },
+              {
+                "id": "builders-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Renovation or refurbishment",
+                "helpText": null
+              },
+              {
+                "id": "builders-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "New build",
+                "helpText": null
+              },
+              {
+                "id": "builders-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Kitchen or bathroom fit",
+                "helpText": null
+              },
+              {
+                "id": "builders-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Decorating",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "homeSize2",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How much of the property needs cleaning?",
+              "options": [
+                {
+                  "id": "homeSize2-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "One or two rooms",
+                  "helpText": null
+                },
+                {
+                  "id": "homeSize2-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "One floor",
+                  "helpText": null
+                },
+                {
+                  "id": "homeSize2-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Whole house or flat",
+                  "helpText": null
+                },
+                {
+                  "id": "homeSize2-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Several properties or units",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "debris",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Has the building waste been removed?",
+                "options": [
+                  {
+                    "id": "debris-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, just dust and cleaning left",
+                    "helpText": null
+                  },
+                  {
+                    "id": "debris-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No, some debris needs clearing too",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the cleaner should know (rooms, access, pets, products to use or avoid, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. End of tenancy clean for a 2 bed flat",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a cleaner near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Carpet or upholstery cleaning",
+          "helpText": null,
+          "next": {
+            "id": "carpet",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What needs cleaning?",
+            "helpText": "Please select all that apply",
+            "options": [
+              {
+                "id": "carpet-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Carpets",
+                "helpText": null
+              },
+              {
+                "id": "carpet-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Stairs and landing",
+                "helpText": null
+              },
+              {
+                "id": "carpet-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Rugs",
+                "helpText": null
+              },
+              {
+                "id": "carpet-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Sofas or upholstery",
+                "helpText": null
+              },
+              {
+                "id": "carpet-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mattresses",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "carpetRooms",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many rooms need cleaning?",
+              "helpText": "Please count a hallway, stairway and landing as 1 room.",
+              "options": [
+                {
+                  "id": "carpetRooms-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1 room",
+                  "helpText": null
+                },
+                {
+                  "id": "carpetRooms-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2 – 3 rooms",
+                  "helpText": null
+                },
+                {
+                  "id": "carpetRooms-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "4 – 5 rooms",
+                  "helpText": null
+                },
+                {
+                  "id": "carpetRooms-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Whole house",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "stains",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Are there any stains or pet odours?",
+                "options": [
+                  {
+                    "id": "stains-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, heavy staining or odours",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stains-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A few marks",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stains-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No, just a general clean",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the cleaner should know (rooms, access, pets, products to use or avoid, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. End of tenancy clean for a 2 bed flat",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a cleaner near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Window cleaning",
+          "helpText": null,
+          "next": {
+            "id": "windows",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What needs cleaning?",
+            "helpText": "Please select all that apply",
+            "options": [
+              {
+                "id": "windows-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Outside of windows",
+                "helpText": null
+              },
+              {
+                "id": "windows-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Inside of windows",
+                "helpText": null
+              },
+              {
+                "id": "windows-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Conservatory",
+                "helpText": null
+              },
+              {
+                "id": "windows-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Gutters, fascias and soffits",
+                "helpText": null
+              },
+              {
+                "id": "windows-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Solar panels",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "windowCount",
+              "type": "IntegerQuestion",
+              "required": true,
+              "formLabel": "How many windows do you need cleaned?",
+              "placeholder": "e.g. 12",
+              "next": {
+                "id": "freqWindows",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How often do you need this cleaning service?",
+                "options": [
+                  {
+                    "id": "freqWindows-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Just once",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqWindows-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Every month",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqWindows-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Every 2 months",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqWindows-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Every 3 months",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqWindows-5",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the cleaner should know (rooms, access, pets, products to use or avoid, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. End of tenancy clean for a 2 bed flat",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a cleaner near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Office or commercial cleaning",
+          "helpText": null,
+          "next": {
+            "id": "commercial",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of premises is it?",
+            "options": [
+              {
+                "id": "commercial-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Office",
+                "helpText": null
+              },
+              {
+                "id": "commercial-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Shop or showroom",
+                "helpText": null
+              },
+              {
+                "id": "commercial-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Restaurant, café or commercial kitchen",
+                "helpText": null
+              },
+              {
+                "id": "commercial-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Gym, school or clinic",
+                "helpText": null
+              },
+              {
+                "id": "commercial-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Warehouse or industrial unit",
+                "helpText": null
+              },
+              {
+                "id": "commercial-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Communal areas of flats",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "commercialSize",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Roughly how large is the area to be cleaned?",
+              "options": [
+                {
+                  "id": "commercialSize-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under 10m²",
+                  "helpText": null
+                },
+                {
+                  "id": "commercialSize-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "10 – 30m²",
+                  "helpText": null
+                },
+                {
+                  "id": "commercialSize-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "30 – 100m²",
+                  "helpText": null
+                },
+                {
+                  "id": "commercialSize-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Over 100m²",
+                  "helpText": null
+                },
+                {
+                  "id": "commercialSize-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "I don't know",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "freqCommercial",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How often do you need this cleaning service?",
+                "options": [
+                  {
+                    "id": "freqCommercial-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Just once",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqCommercial-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Every day",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqCommercial-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Several times a week",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqCommercial-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Every week",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqCommercial-5",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the cleaner should know (rooms, access, pets, products to use or avoid, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. End of tenancy clean for a 2 bed flat",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a cleaner near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-6",
+          "type": "StandardChoiceOption",
+          "formLabel": "Construction site cleaning",
+          "helpText": null,
+          "next": {
+            "id": "site",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What cleaning does the site need?",
+            "options": [
+              {
+                "id": "site-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Builders' clean during works",
+                "helpText": null
+              },
+              {
+                "id": "site-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Sparkle or final clean before handover",
+                "helpText": null
+              },
+              {
+                "id": "site-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Welfare cabins and site offices",
+                "helpText": null
+              },
+              {
+                "id": "site-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Road and site sweeping",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "siteUnits",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How large is the site?",
+              "options": [
+                {
+                  "id": "siteUnits-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Single house",
+                  "helpText": null
+                },
+                {
+                  "id": "siteUnits-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2 – 10 units",
+                  "helpText": null
+                },
+                {
+                  "id": "siteUnits-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 10 units",
+                  "helpText": null
+                },
+                {
+                  "id": "siteUnits-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial building",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "freqCommercial",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How often do you need this cleaning service?",
+                "options": [
+                  {
+                    "id": "freqCommercial-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Just once",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqCommercial-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Every day",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqCommercial-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Several times a week",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqCommercial-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Every week",
+                    "helpText": null
+                  },
+                  {
+                    "id": "freqCommercial-5",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the cleaner should know (rooms, access, pets, products to use or avoid, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. End of tenancy clean for a 2 bed flat",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a cleaner near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 20,
+      "name": "Cleaner",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "after-builders-cleaner": "builders",
+    "carpet-cleaner": "carpet",
+    "commercial-cleaner": "commercial",
+    "construction-site-cleaner": "site",
+    "domestic-cleaner": "domestic",
+    "window-cleaner": "windows"
+  }
+}

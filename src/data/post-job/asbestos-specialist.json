@@ -1,0 +1,1096 @@
+{
+  "questionTree": {
+    "id": "2563bd17-bd48-500a-af2e-f7d5e30b589d",
+    "name": "Asbestos Specialist",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What asbestos help do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Asbestos survey",
+          "helpText": null,
+          "next": {
+            "id": "survey",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "Which type of survey do you need?",
+            "options": [
+              {
+                "id": "survey-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Management survey",
+                "helpText": "For a building in normal use"
+              },
+              {
+                "id": "survey-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Refurbishment survey",
+                "helpText": "Before building work starts"
+              },
+              {
+                "id": "survey-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Demolition survey",
+                "helpText": null
+              },
+              {
+                "id": "survey-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Pre-purchase survey",
+                "helpText": null
+              },
+              {
+                "id": "survey-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Re-inspection of a previous survey",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "property",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of property is it?",
+              "options": [
+                {
+                  "id": "property-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House or flat",
+                  "helpText": null
+                },
+                {
+                  "id": "property-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Block of flats",
+                  "helpText": null
+                },
+                {
+                  "id": "property-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office or shop",
+                  "helpText": null
+                },
+                {
+                  "id": "property-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "School or public building",
+                  "helpText": null
+                },
+                {
+                  "id": "property-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or farm building",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "built",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "When was the building built?",
+                "options": [
+                  {
+                    "id": "built-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Before 1950",
+                    "helpText": null
+                  },
+                  {
+                    "id": "built-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1950–1980",
+                    "helpText": null
+                  },
+                  {
+                    "id": "built-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1980–2000",
+                    "helpText": null
+                  },
+                  {
+                    "id": "built-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "After 2000",
+                    "helpText": null
+                  },
+                  {
+                    "id": "built-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Don't know",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (the material, where it is, its condition, any previous survey or test results, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Asbestos garage roof removal",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an asbestos specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Testing a sample of suspected asbestos",
+          "helpText": null,
+          "next": {
+            "id": "sample",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What material do you want tested?",
+            "options": [
+              {
+                "id": "sample-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Artex or textured coating",
+                "helpText": null
+              },
+              {
+                "id": "sample-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Floor tiles",
+                "helpText": null
+              },
+              {
+                "id": "sample-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ceiling tiles or boards",
+                "helpText": null
+              },
+              {
+                "id": "sample-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Pipe or boiler lagging",
+                "helpText": null
+              },
+              {
+                "id": "sample-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Garage or shed roof",
+                "helpText": null
+              },
+              {
+                "id": "sample-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "samples",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many samples need testing?",
+              "options": [
+                {
+                  "id": "samples-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1",
+                  "helpText": null
+                },
+                {
+                  "id": "samples-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–5",
+                  "helpText": null
+                },
+                {
+                  "id": "samples-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 5",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "property",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "property-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "House or flat",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Block of flats",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Office or shop",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "School or public building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Industrial or farm building",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "built",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When was the building built?",
+                  "options": [
+                    {
+                      "id": "built-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Before 1950",
+                      "helpText": null
+                    },
+                    {
+                      "id": "built-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1950–1980",
+                      "helpText": null
+                    },
+                    {
+                      "id": "built-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1980–2000",
+                      "helpText": null
+                    },
+                    {
+                      "id": "built-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "After 2000",
+                      "helpText": null
+                    },
+                    {
+                      "id": "built-5",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the specialist should know (the material, where it is, its condition, any previous survey or test results, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Asbestos garage roof removal",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find an asbestos specialist near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Asbestos removal",
+          "helpText": null,
+          "next": {
+            "id": "removal",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What needs removing?",
+            "options": [
+              {
+                "id": "removal-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Garage or shed roof",
+                "helpText": null
+              },
+              {
+                "id": "removal-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Artex ceiling",
+                "helpText": null
+              },
+              {
+                "id": "removal-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Floor tiles",
+                "helpText": null
+              },
+              {
+                "id": "removal-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Pipe lagging or boiler insulation",
+                "helpText": null
+              },
+              {
+                "id": "removal-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Water tank or flue",
+                "helpText": null
+              },
+              {
+                "id": "removal-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Insulation board",
+                "helpText": null
+              },
+              {
+                "id": "removal-7",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "size",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How big is the job?",
+              "options": [
+                {
+                  "id": "size-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small (a single item or area)",
+                  "helpText": null
+                },
+                {
+                  "id": "size-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Medium (one room or a garage roof)",
+                  "helpText": null
+                },
+                {
+                  "id": "size-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large (several rooms or a whole building)",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "tested",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Has the material been tested for asbestos?",
+                "options": [
+                  {
+                    "id": "tested-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, it's confirmed asbestos",
+                    "helpText": null
+                  },
+                  {
+                    "id": "tested-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No, it hasn't been tested yet",
+                    "helpText": null
+                  },
+                  {
+                    "id": "tested-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A survey has been carried out",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (the material, where it is, its condition, any previous survey or test results, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Asbestos garage roof removal",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an asbestos specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Asbestos management advice",
+          "helpText": null,
+          "next": {
+            "id": "consult",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need help with?",
+            "options": [
+              {
+                "id": "consult-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Asbestos management plan",
+                "helpText": null
+              },
+              {
+                "id": "consult-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Duty to manage compliance",
+                "helpText": null
+              },
+              {
+                "id": "consult-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Asbestos register update",
+                "helpText": null
+              },
+              {
+                "id": "consult-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Advice on a discovery during works",
+                "helpText": null
+              },
+              {
+                "id": "consult-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Training or awareness",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "property",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of property is it?",
+              "options": [
+                {
+                  "id": "property-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House or flat",
+                  "helpText": null
+                },
+                {
+                  "id": "property-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Block of flats",
+                  "helpText": null
+                },
+                {
+                  "id": "property-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office or shop",
+                  "helpText": null
+                },
+                {
+                  "id": "property-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "School or public building",
+                  "helpText": null
+                },
+                {
+                  "id": "property-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or farm building",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "built",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "When was the building built?",
+                "options": [
+                  {
+                    "id": "built-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Before 1950",
+                    "helpText": null
+                  },
+                  {
+                    "id": "built-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1950–1980",
+                    "helpText": null
+                  },
+                  {
+                    "id": "built-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1980–2000",
+                    "helpText": null
+                  },
+                  {
+                    "id": "built-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "After 2000",
+                    "helpText": null
+                  },
+                  {
+                    "id": "built-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Don't know",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (the material, where it is, its condition, any previous survey or test results, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Asbestos garage roof removal",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an asbestos specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 7,
+      "name": "Asbestos Specialist",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "asbestos-consultant": "consult",
+    "asbestos-management-surveyor": "survey",
+    "asbestos-removal-contractor": "removal",
+    "asbestos-sampling-specialist": "sample",
+    "asbestos-surveyor": "survey"
+  }
+}

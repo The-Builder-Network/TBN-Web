@@ -1,0 +1,3865 @@
+{
+  "questionTree": {
+    "id": "44539bc6-54ff-5afc-a513-79ff1a091b01",
+    "name": "Chimney & Fireplace Specialist",
+    "schema": {
+      "id": "2683",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What does your job involve?",
+      "options": [
+        {
+          "id": "8427",
+          "type": "StandardChoiceOption",
+          "formLabel": "Chimney",
+          "helpText": "Removal, repairs, capping, and sweeping of a chimney or chimney breast",
+          "next": {
+            "id": "2685",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need doing to your chimney?",
+            "options": [
+              {
+                "id": "8431",
+                "type": "StandardChoiceOption",
+                "formLabel": "Capping",
+                "helpText": null,
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Install a wood burner with a flue liner",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "id": "8432",
+                "type": "StandardChoiceOption",
+                "formLabel": "Sweeping",
+                "helpText": null,
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Install a wood burner with a flue liner",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "id": "8433",
+                "type": "StandardChoiceOption",
+                "formLabel": "Removal",
+                "helpText": null,
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Install a wood burner with a flue liner",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "id": "8434",
+                "type": "StandardChoiceOption",
+                "formLabel": "Rebuilding / major alterations",
+                "helpText": null,
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Install a wood burner with a flue liner",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "id": "8435",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repointing / repair",
+                "helpText": null,
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Install a wood burner with a flue liner",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "id": "8436",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Install a wood burner with a flue liner",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                },
+                "placeholder": "Please describe"
+              }
+            ]
+          }
+        },
+        {
+          "id": "8428",
+          "type": "StandardChoiceOption",
+          "formLabel": "Fireplace",
+          "helpText": "Installation or repair of any fireplace (gas, electric, solid fuel, etc.)",
+          "next": {
+            "id": "2695",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of fireplace does this involve?",
+            "options": [
+              {
+                "id": "8440",
+                "type": "StandardChoiceOption",
+                "formLabel": "Gas",
+                "helpText": null,
+                "next": {
+                  "id": "2696",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What needs doing to your gas fireplace?",
+                  "options": [
+                    {
+                      "id": "8443",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Install",
+                      "helpText": null,
+                      "next": {
+                        "id": "2699",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Does this include removal of an old fireplace?",
+                        "options": [
+                          {
+                            "id": "8455",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Yes",
+                            "helpText": null
+                          },
+                          {
+                            "id": "8456",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "No",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "WORK_FOR_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "Who is the work for?",
+                          "options": [
+                            {
+                              "id": "WORK_FOR_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Home",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Rental property I own or manage",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Business or commercial premises",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Development or construction site",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "URGENCY_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": true,
+                            "formLabel": "When do you need this done?",
+                            "options": [
+                              {
+                                "id": "URGENCY_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Emergency – as soon as possible",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Within 2 weeks",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Within 1–3 months",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Flexible – I'm planning ahead",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "BUDGET_QUESTION",
+                              "type": "SelectQuestion",
+                              "required": false,
+                              "formLabel": "What's your budget? (optional)",
+                              "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                              "options": [
+                                {
+                                  "id": "BUDGET_QUESTION-1",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Under £500",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-2",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£500 – £2,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-3",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£2,000 – £10,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-4",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£10,000 – £50,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-5",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Over £50,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-6",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Not sure yet",
+                                  "helpText": null
+                                }
+                              ],
+                              "next": {
+                                "id": "DESCRIPTION_QUESTION",
+                                "type": "TextareaQuestion",
+                                "required": true,
+                                "formLabel": "Add a description to your job",
+                                "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                                "minLength": 20,
+                                "maxLength": 10000,
+                                "next": {
+                                  "id": "TITLE_QUESTION",
+                                  "type": "TitleQuestion",
+                                  "required": true,
+                                  "formLabel": "Give your job a headline",
+                                  "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                  "placeholder": "E.g. Install a wood burner with a flue liner",
+                                  "maxLength": 70,
+                                  "next": {
+                                    "id": "ATTACHMENT_QUESTION",
+                                    "type": "AttachmentQuestion",
+                                    "required": false,
+                                    "formLabel": "Would you like to add any photos or plans?",
+                                    "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                    "next": {
+                                      "id": "POSTCODE_QUESTION",
+                                      "type": "PostalCodeQuestion",
+                                      "required": true,
+                                      "formLabel": "Postcode for the job",
+                                      "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                                    }
+                                  },
+                                  "minLength": 10
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": "8444",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Repair",
+                      "helpText": null,
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Install a wood burner with a flue liner",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": "8445",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Remove",
+                      "helpText": null,
+                      "next": {
+                        "id": "2701",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Does this include installation of a new fireplace?",
+                        "options": [
+                          {
+                            "id": "8457",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Yes",
+                            "helpText": null
+                          },
+                          {
+                            "id": "8458",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "No",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "WORK_FOR_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "Who is the work for?",
+                          "options": [
+                            {
+                              "id": "WORK_FOR_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Home",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Rental property I own or manage",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Business or commercial premises",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Development or construction site",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "URGENCY_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": true,
+                            "formLabel": "When do you need this done?",
+                            "options": [
+                              {
+                                "id": "URGENCY_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Emergency – as soon as possible",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Within 2 weeks",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Within 1–3 months",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Flexible – I'm planning ahead",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "BUDGET_QUESTION",
+                              "type": "SelectQuestion",
+                              "required": false,
+                              "formLabel": "What's your budget? (optional)",
+                              "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                              "options": [
+                                {
+                                  "id": "BUDGET_QUESTION-1",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Under £500",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-2",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£500 – £2,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-3",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£2,000 – £10,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-4",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£10,000 – £50,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-5",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Over £50,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-6",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Not sure yet",
+                                  "helpText": null
+                                }
+                              ],
+                              "next": {
+                                "id": "DESCRIPTION_QUESTION",
+                                "type": "TextareaQuestion",
+                                "required": true,
+                                "formLabel": "Add a description to your job",
+                                "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                                "minLength": 20,
+                                "maxLength": 10000,
+                                "next": {
+                                  "id": "TITLE_QUESTION",
+                                  "type": "TitleQuestion",
+                                  "required": true,
+                                  "formLabel": "Give your job a headline",
+                                  "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                  "placeholder": "E.g. Install a wood burner with a flue liner",
+                                  "maxLength": 70,
+                                  "next": {
+                                    "id": "ATTACHMENT_QUESTION",
+                                    "type": "AttachmentQuestion",
+                                    "required": false,
+                                    "formLabel": "Would you like to add any photos or plans?",
+                                    "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                    "next": {
+                                      "id": "POSTCODE_QUESTION",
+                                      "type": "PostalCodeQuestion",
+                                      "required": true,
+                                      "formLabel": "Postcode for the job",
+                                      "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                                    }
+                                  },
+                                  "minLength": 10
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": "8446",
+                      "type": "TextChoiceOption",
+                      "formLabel": "Other",
+                      "helpText": null,
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Install a wood burner with a flue liner",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "placeholder": "Please describe"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "8441",
+                "type": "StandardChoiceOption",
+                "formLabel": "Electric",
+                "helpText": null,
+                "next": {
+                  "id": "2697",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What needs doing to your electric fireplace?",
+                  "options": [
+                    {
+                      "id": "8447",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Install",
+                      "helpText": null,
+                      "next": {
+                        "id": "2699",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Does this include removal of an old fireplace?",
+                        "options": [
+                          {
+                            "id": "8455",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Yes",
+                            "helpText": null
+                          },
+                          {
+                            "id": "8456",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "No",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "WORK_FOR_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "Who is the work for?",
+                          "options": [
+                            {
+                              "id": "WORK_FOR_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Home",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Rental property I own or manage",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Business or commercial premises",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Development or construction site",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "URGENCY_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": true,
+                            "formLabel": "When do you need this done?",
+                            "options": [
+                              {
+                                "id": "URGENCY_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Emergency – as soon as possible",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Within 2 weeks",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Within 1–3 months",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Flexible – I'm planning ahead",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "BUDGET_QUESTION",
+                              "type": "SelectQuestion",
+                              "required": false,
+                              "formLabel": "What's your budget? (optional)",
+                              "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                              "options": [
+                                {
+                                  "id": "BUDGET_QUESTION-1",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Under £500",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-2",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£500 – £2,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-3",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£2,000 – £10,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-4",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£10,000 – £50,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-5",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Over £50,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-6",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Not sure yet",
+                                  "helpText": null
+                                }
+                              ],
+                              "next": {
+                                "id": "DESCRIPTION_QUESTION",
+                                "type": "TextareaQuestion",
+                                "required": true,
+                                "formLabel": "Add a description to your job",
+                                "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                                "minLength": 20,
+                                "maxLength": 10000,
+                                "next": {
+                                  "id": "TITLE_QUESTION",
+                                  "type": "TitleQuestion",
+                                  "required": true,
+                                  "formLabel": "Give your job a headline",
+                                  "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                  "placeholder": "E.g. Install a wood burner with a flue liner",
+                                  "maxLength": 70,
+                                  "next": {
+                                    "id": "ATTACHMENT_QUESTION",
+                                    "type": "AttachmentQuestion",
+                                    "required": false,
+                                    "formLabel": "Would you like to add any photos or plans?",
+                                    "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                    "next": {
+                                      "id": "POSTCODE_QUESTION",
+                                      "type": "PostalCodeQuestion",
+                                      "required": true,
+                                      "formLabel": "Postcode for the job",
+                                      "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                                    }
+                                  },
+                                  "minLength": 10
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": "8448",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Repair",
+                      "helpText": null,
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Install a wood burner with a flue liner",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": "8449",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Remove",
+                      "helpText": null,
+                      "next": {
+                        "id": "2701",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Does this include installation of a new fireplace?",
+                        "options": [
+                          {
+                            "id": "8457",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Yes",
+                            "helpText": null
+                          },
+                          {
+                            "id": "8458",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "No",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "WORK_FOR_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "Who is the work for?",
+                          "options": [
+                            {
+                              "id": "WORK_FOR_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Home",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Rental property I own or manage",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Business or commercial premises",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Development or construction site",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "URGENCY_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": true,
+                            "formLabel": "When do you need this done?",
+                            "options": [
+                              {
+                                "id": "URGENCY_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Emergency – as soon as possible",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Within 2 weeks",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Within 1–3 months",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Flexible – I'm planning ahead",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "BUDGET_QUESTION",
+                              "type": "SelectQuestion",
+                              "required": false,
+                              "formLabel": "What's your budget? (optional)",
+                              "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                              "options": [
+                                {
+                                  "id": "BUDGET_QUESTION-1",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Under £500",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-2",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£500 – £2,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-3",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£2,000 – £10,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-4",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£10,000 – £50,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-5",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Over £50,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-6",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Not sure yet",
+                                  "helpText": null
+                                }
+                              ],
+                              "next": {
+                                "id": "DESCRIPTION_QUESTION",
+                                "type": "TextareaQuestion",
+                                "required": true,
+                                "formLabel": "Add a description to your job",
+                                "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                                "minLength": 20,
+                                "maxLength": 10000,
+                                "next": {
+                                  "id": "TITLE_QUESTION",
+                                  "type": "TitleQuestion",
+                                  "required": true,
+                                  "formLabel": "Give your job a headline",
+                                  "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                  "placeholder": "E.g. Install a wood burner with a flue liner",
+                                  "maxLength": 70,
+                                  "next": {
+                                    "id": "ATTACHMENT_QUESTION",
+                                    "type": "AttachmentQuestion",
+                                    "required": false,
+                                    "formLabel": "Would you like to add any photos or plans?",
+                                    "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                    "next": {
+                                      "id": "POSTCODE_QUESTION",
+                                      "type": "PostalCodeQuestion",
+                                      "required": true,
+                                      "formLabel": "Postcode for the job",
+                                      "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                                    }
+                                  },
+                                  "minLength": 10
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": "8450",
+                      "type": "TextChoiceOption",
+                      "formLabel": "Other",
+                      "helpText": null,
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Install a wood burner with a flue liner",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "placeholder": "Please describe"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "8442",
+                "type": "StandardChoiceOption",
+                "formLabel": "Solid fuel (wood, coal burning stove etc.)",
+                "helpText": null,
+                "next": {
+                  "id": "2698",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What needs doing to your solid fuel fireplace?",
+                  "options": [
+                    {
+                      "id": "8451",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Install",
+                      "helpText": null,
+                      "next": {
+                        "id": "2699",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Does this include removal of an old fireplace?",
+                        "options": [
+                          {
+                            "id": "8455",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Yes",
+                            "helpText": null
+                          },
+                          {
+                            "id": "8456",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "No",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "WORK_FOR_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "Who is the work for?",
+                          "options": [
+                            {
+                              "id": "WORK_FOR_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Home",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Rental property I own or manage",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Business or commercial premises",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Development or construction site",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "URGENCY_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": true,
+                            "formLabel": "When do you need this done?",
+                            "options": [
+                              {
+                                "id": "URGENCY_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Emergency – as soon as possible",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Within 2 weeks",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Within 1–3 months",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Flexible – I'm planning ahead",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "BUDGET_QUESTION",
+                              "type": "SelectQuestion",
+                              "required": false,
+                              "formLabel": "What's your budget? (optional)",
+                              "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                              "options": [
+                                {
+                                  "id": "BUDGET_QUESTION-1",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Under £500",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-2",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£500 – £2,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-3",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£2,000 – £10,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-4",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£10,000 – £50,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-5",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Over £50,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-6",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Not sure yet",
+                                  "helpText": null
+                                }
+                              ],
+                              "next": {
+                                "id": "DESCRIPTION_QUESTION",
+                                "type": "TextareaQuestion",
+                                "required": true,
+                                "formLabel": "Add a description to your job",
+                                "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                                "minLength": 20,
+                                "maxLength": 10000,
+                                "next": {
+                                  "id": "TITLE_QUESTION",
+                                  "type": "TitleQuestion",
+                                  "required": true,
+                                  "formLabel": "Give your job a headline",
+                                  "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                  "placeholder": "E.g. Install a wood burner with a flue liner",
+                                  "maxLength": 70,
+                                  "next": {
+                                    "id": "ATTACHMENT_QUESTION",
+                                    "type": "AttachmentQuestion",
+                                    "required": false,
+                                    "formLabel": "Would you like to add any photos or plans?",
+                                    "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                    "next": {
+                                      "id": "POSTCODE_QUESTION",
+                                      "type": "PostalCodeQuestion",
+                                      "required": true,
+                                      "formLabel": "Postcode for the job",
+                                      "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                                    }
+                                  },
+                                  "minLength": 10
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": "8452",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Repair",
+                      "helpText": null,
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Install a wood burner with a flue liner",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": "8453",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Remove",
+                      "helpText": null,
+                      "next": {
+                        "id": "2701",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Does this include installation of a new fireplace?",
+                        "options": [
+                          {
+                            "id": "8457",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Yes",
+                            "helpText": null
+                          },
+                          {
+                            "id": "8458",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "No",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "WORK_FOR_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "Who is the work for?",
+                          "options": [
+                            {
+                              "id": "WORK_FOR_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Home",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Rental property I own or manage",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Business or commercial premises",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Development or construction site",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "URGENCY_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": true,
+                            "formLabel": "When do you need this done?",
+                            "options": [
+                              {
+                                "id": "URGENCY_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Emergency – as soon as possible",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Within 2 weeks",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Within 1–3 months",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Flexible – I'm planning ahead",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "BUDGET_QUESTION",
+                              "type": "SelectQuestion",
+                              "required": false,
+                              "formLabel": "What's your budget? (optional)",
+                              "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                              "options": [
+                                {
+                                  "id": "BUDGET_QUESTION-1",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Under £500",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-2",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£500 – £2,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-3",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£2,000 – £10,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-4",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£10,000 – £50,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-5",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Over £50,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-6",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Not sure yet",
+                                  "helpText": null
+                                }
+                              ],
+                              "next": {
+                                "id": "DESCRIPTION_QUESTION",
+                                "type": "TextareaQuestion",
+                                "required": true,
+                                "formLabel": "Add a description to your job",
+                                "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                                "minLength": 20,
+                                "maxLength": 10000,
+                                "next": {
+                                  "id": "TITLE_QUESTION",
+                                  "type": "TitleQuestion",
+                                  "required": true,
+                                  "formLabel": "Give your job a headline",
+                                  "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                  "placeholder": "E.g. Install a wood burner with a flue liner",
+                                  "maxLength": 70,
+                                  "next": {
+                                    "id": "ATTACHMENT_QUESTION",
+                                    "type": "AttachmentQuestion",
+                                    "required": false,
+                                    "formLabel": "Would you like to add any photos or plans?",
+                                    "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                    "next": {
+                                      "id": "POSTCODE_QUESTION",
+                                      "type": "PostalCodeQuestion",
+                                      "required": true,
+                                      "formLabel": "Postcode for the job",
+                                      "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                                    }
+                                  },
+                                  "minLength": 10
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": "8454",
+                      "type": "TextChoiceOption",
+                      "formLabel": "Other",
+                      "helpText": null,
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Install a wood burner with a flue liner",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "placeholder": "Please describe"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "8429",
+          "type": "StandardChoiceOption",
+          "formLabel": "Flue",
+          "helpText": "Installation, alteration or repair",
+          "next": {
+            "id": "2704",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What needs doing to your flue?",
+            "options": [
+              {
+                "id": "8459",
+                "type": "StandardChoiceOption",
+                "formLabel": "Installation or alteration",
+                "helpText": null,
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Install a wood burner with a flue liner",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "id": "8460",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repair",
+                "helpText": null,
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Install a wood burner with a flue liner",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "2683-add1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Chimney sweeping",
+          "helpText": null,
+          "next": {
+            "id": "sweep",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What needs sweeping?",
+            "options": [
+              {
+                "id": "sweep-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Open fire chimney",
+                "helpText": null
+              },
+              {
+                "id": "sweep-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Wood burner or multi-fuel stove",
+                "helpText": null
+              },
+              {
+                "id": "sweep-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Gas fire flue",
+                "helpText": null
+              },
+              {
+                "id": "sweep-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Range cooker or boiler flue",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "sweepCount",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many chimneys or flues?",
+              "options": [
+                {
+                  "id": "sweepCount-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1",
+                  "helpText": null
+                },
+                {
+                  "id": "sweepCount-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2",
+                  "helpText": null
+                },
+                {
+                  "id": "sweepCount-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "3 or more",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "sweepLast",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "When was it last swept?",
+                "options": [
+                  {
+                    "id": "sweepLast-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Within the last year",
+                    "helpText": null
+                  },
+                  {
+                    "id": "sweepLast-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1–3 years ago",
+                    "helpText": null
+                  },
+                  {
+                    "id": "sweepLast-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Over 3 years ago or never",
+                    "helpText": null
+                  },
+                  {
+                    "id": "sweepLast-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Don't know",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Install a wood burner with a flue liner",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "2683-add2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Wood burner or multi-fuel stove",
+          "helpText": null,
+          "next": {
+            "id": "stove",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What stove work do you need?",
+            "options": [
+              {
+                "id": "stove-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Install a new stove",
+                "helpText": null
+              },
+              {
+                "id": "stove-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Replace an existing stove",
+                "helpText": null
+              },
+              {
+                "id": "stove-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repair or service a stove",
+                "helpText": null
+              },
+              {
+                "id": "stove-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Remove a stove",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "stoveChimney",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Do you have an existing chimney?",
+              "options": [
+                {
+                  "id": "stoveChimney-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes, a working chimney",
+                  "helpText": null
+                },
+                {
+                  "id": "stoveChimney-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes, but it needs lining",
+                  "helpText": null
+                },
+                {
+                  "id": "stoveChimney-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No chimney (a twin-wall flue is needed)",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "stoveSupply",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Have you bought the stove?",
+                "options": [
+                  {
+                    "id": "stoveSupply-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stoveSupply-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No, I need the installer to supply it",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Install a wood burner with a flue liner",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "2683-add3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Build a new chimney",
+          "helpText": null,
+          "next": {
+            "id": "build",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need built?",
+            "options": [
+              {
+                "id": "build-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New brick chimney",
+                "helpText": null
+              },
+              {
+                "id": "build-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Rebuild a chimney stack",
+                "helpText": null
+              },
+              {
+                "id": "build-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "New chimney breast",
+                "helpText": null
+              },
+              {
+                "id": "build-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Outdoor or garden chimney",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "storeys",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many storeys is the property?",
+              "options": [
+                {
+                  "id": "storeys-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Single storey",
+                  "helpText": null
+                },
+                {
+                  "id": "storeys-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Two storeys",
+                  "helpText": null
+                },
+                {
+                  "id": "storeys-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Three or more storeys",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include any details the specialist should know (type of fire or stove, chimney condition, number of storeys, roof access, etc.)",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Install a wood burner with a flue liner",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a chimney and fireplace specialist near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 17,
+      "name": "Chimney & Fireplace Specialist",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "chimney-builder": "build",
+    "chimney-repair-specialist": "2685",
+    "chimney-sweep": "sweep",
+    "fireplace-installer": "2695",
+    "flue-installer": "2704",
+    "stove-installer": "stove"
+  }
+}

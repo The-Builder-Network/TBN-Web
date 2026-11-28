@@ -1,0 +1,765 @@
+{
+  "questionTree": {
+    "id": "a3198e2e-90a2-5bcd-ac78-719f86088a5f",
+    "name": "Basement & Cellar Specialist",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Convert an existing basement or cellar",
+          "helpText": null,
+          "next": {
+            "id": "conv",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What will the space be used for?",
+            "options": [
+              {
+                "id": "conv-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Living room or family room",
+                "helpText": null
+              },
+              {
+                "id": "conv-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bedroom",
+                "helpText": null
+              },
+              {
+                "id": "conv-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Home office or gym",
+                "helpText": null
+              },
+              {
+                "id": "conv-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Utility or storage",
+                "helpText": null
+              },
+              {
+                "id": "conv-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Self-contained flat",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "condition",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What condition is the space in now?",
+              "options": [
+                {
+                  "id": "condition-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Dry and usable",
+                  "helpText": null
+                },
+                {
+                  "id": "condition-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Damp",
+                  "helpText": null
+                },
+                {
+                  "id": "condition-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Wet or floods",
+                  "helpText": null
+                },
+                {
+                  "id": "condition-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not accessible",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "headroom",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How much headroom is there?",
+                "options": [
+                  {
+                    "id": "headroom-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Over 2.2 metres",
+                    "helpText": null
+                  },
+                  {
+                    "id": "headroom-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1.8–2.2 metres",
+                    "helpText": null
+                  },
+                  {
+                    "id": "headroom-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Under 1.8 metres (the floor may need lowering)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "headroom-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Don't know",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "plans",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have plans drawn up?",
+                  "options": [
+                    {
+                      "id": "plans-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, approved plans",
+                      "helpText": null
+                    },
+                    {
+                      "id": "plans-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Plans are in progress",
+                      "helpText": null
+                    },
+                    {
+                      "id": "plans-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, not yet",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the specialist should know (the current condition of the space, headroom, access, what you want to use it for, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Convert damp cellar into a family room",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a basement specialist near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Dig out a new basement",
+          "helpText": null,
+          "next": {
+            "id": "dig",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of property is it?",
+            "options": [
+              {
+                "id": "dig-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Detached",
+                "helpText": null
+              },
+              {
+                "id": "dig-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Semi-detached",
+                "helpText": null
+              },
+              {
+                "id": "dig-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Terraced",
+                "helpText": null
+              },
+              {
+                "id": "dig-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ground-floor flat",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "digSize",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Where would the basement go?",
+              "options": [
+                {
+                  "id": "digSize-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under the whole house",
+                  "helpText": null
+                },
+                {
+                  "id": "digSize-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under part of the house",
+                  "helpText": null
+                },
+                {
+                  "id": "digSize-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under the house and garden",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "plans",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Do you have plans drawn up?",
+                "options": [
+                  {
+                    "id": "plans-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, approved plans",
+                    "helpText": null
+                  },
+                  {
+                    "id": "plans-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Plans are in progress",
+                    "helpText": null
+                  },
+                  {
+                    "id": "plans-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No, not yet",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (the current condition of the space, headroom, access, what you want to use it for, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Convert damp cellar into a family room",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a basement specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Waterproofing or tanking",
+          "helpText": null,
+          "next": {
+            "id": "wp",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What is the problem?",
+            "options": [
+              {
+                "id": "wp-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Damp walls",
+                "helpText": null
+              },
+              {
+                "id": "wp-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Water coming in after rain",
+                "helpText": null
+              },
+              {
+                "id": "wp-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Standing water or flooding",
+                "helpText": null
+              },
+              {
+                "id": "wp-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Preparing the space for a conversion",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "wpSystem",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Which waterproofing system would you prefer?",
+              "options": [
+                {
+                  "id": "wpSystem-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Cavity drain membrane system",
+                  "helpText": null
+                },
+                {
+                  "id": "wpSystem-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Cementitious tanking",
+                  "helpText": null
+                },
+                {
+                  "id": "wpSystem-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "I'd like a recommendation",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "wpArea",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How big is the area?",
+                "options": [
+                  {
+                    "id": "wpArea-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Single room",
+                    "helpText": null
+                  },
+                  {
+                    "id": "wpArea-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Several rooms",
+                    "helpText": null
+                  },
+                  {
+                    "id": "wpArea-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Whole basement",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (the current condition of the space, headroom, access, what you want to use it for, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Convert damp cellar into a family room",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a basement specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 8,
+      "name": "Basement & Cellar Specialist",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "basement-conversion-contractor": "start",
+    "basement-waterproofing-specialist": "wp",
+    "cellar-conversion-contractor": "conv",
+    "tanking-specialist": "wp"
+  }
+}
