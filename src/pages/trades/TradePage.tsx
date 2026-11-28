@@ -1,8 +1,7 @@
-import { useParams, Navigate, useNavigate } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
 import { useState } from "react";
-import { trades } from "@/constants/trades";
-import { services } from "@/constants/services";
+import { Link, Navigate, useNavigate, useParams } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
+import { Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   Accordion,
@@ -10,9 +9,24 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import CTASection from "@/components/home/sections/CTASection";
 import PostcodeInput from "@/components/shared/PostcodeInput";
 import PageBreadcrumb from "@/components/shared/Breadcrumb";
+import { Section } from "@/components/shared/ContentBlocks";
+import TaxonomyImage from "@/components/taxonomy/TaxonomyImage";
+import TradeCard from "@/components/taxonomy/TradeCard";
+import NotFound from "@/pages/NotFound";
+import {
+  article,
+  getService,
+  getTrade,
+  legacyTrade,
+  pluralise,
+  serviceUrl,
+  tradeImage,
+  tradesOfService,
+  tradeUrl,
+  useTradeContent,
+} from "@/lib/taxonomy";
 
 const TradePage = () => {
   const { serviceSlug, tradeSlug } = useParams<{
@@ -22,158 +36,180 @@ const TradePage = () => {
   const navigate = useNavigate();
   const [postcode, setPostcode] = useState("");
   const [postcodeValid, setPostcodeValid] = useState(false);
+  const trade = getTrade(tradeSlug);
+  const content = useTradeContent(trade?.slug);
 
-  const trade = trades.find((t) => t.slug === tradeSlug);
-
+  // Unknown trade: a v1 URL redirects to its v2 trade, anything else is a 404
   if (!trade) {
-    return <Navigate to="/404" replace />;
+    const moved = legacyTrade(tradeSlug);
+    return moved ? <Navigate to={tradeUrl(moved)} replace /> : <NotFound />;
+  }
+  // Right trade, wrong service segment → canonical URL
+  if (trade.serviceSlug !== serviceSlug) {
+    return <Navigate to={tradeUrl(trade)} replace />;
   }
 
-  const serviceName =
-    services.find((s) => s.slug === trade.serviceSlug)?.name ??
-    trade.serviceSlug;
+  const service = getService(trade.serviceSlug)!;
+  const plural = pluralise(trade.name);
+  const others = tradesOfService(service.slug).filter((t) => t.slug !== trade.slug);
+  const title = `${plural} near you | The Builder Network`;
+  const description =
+    content?.metaDescription ??
+    `Find trusted ${plural.toLowerCase()} near you. Post a job free on The Builder Network.`;
 
-  const handlePostcodeSubmit = () => {
-    if (postcodeValid && postcode) {
-      navigate(
-        `/post-job?service=${encodeURIComponent(trade.serviceSlug)}&postcode=${encodeURIComponent(postcode)}`,
-      );
-    }
+  const withPostcode = (params: URLSearchParams) => {
+    if (postcodeValid && postcode) params.set("postcode", postcode.trim());
+    return params.toString();
   };
+  const postJob = () =>
+    navigate(`/post-job?${withPostcode(new URLSearchParams({ trade: trade.slug }))}`);
+  const findTrades = () =>
+    navigate(`/search?${withPostcode(new URLSearchParams({ trade: trade.slug }))}`);
+  // Typed but not (yet) valid postcode: let PostcodeInput's message show first
+  const blocked = !!postcode.trim() && !postcodeValid;
 
   return (
     <main className="flex-1">
       <Helmet>
-        <title>{trade.name} in the UK | The Builder Network</title>
-        <meta
-          name="description"
-          content={`Find trusted ${trade.name.toLowerCase()} near you. Compare quotes, read reviews and hire with confidence on Builder Network.`}
-        />
+        <title>{title}</title>
+        <meta name="description" content={description} />
         <meta property="og:type" content="website" />
-        <meta
-          property="og:title"
-          content={`${trade.name} in the UK | The Builder Network`}
-        />
-        <meta
-          property="og:description"
-          content={`Find trusted ${trade.name.toLowerCase()} near you. Compare quotes, read reviews and hire with confidence on Builder Network.`}
-        />
+        <meta property="og:title" content={title} />
+        <meta property="og:description" content={description} />
       </Helmet>
-      {/* Breadcrumb */}
       <PageBreadcrumb
         items={[
-          { label: "Trades", href: "/trades" },
-          { label: serviceName, href: `/services/${trade.serviceSlug}` },
+          { label: "Services", href: "/services" },
+          { label: service.name, href: serviceUrl(service.slug) },
           { label: trade.name },
         ]}
       />
 
-      {/* Hero Section */}
+      {/* Hero */}
       <div className="bg-primary/5">
-        <div className="container py-12 md:py-20">
-          <div className="grid md:grid-cols-5 gap-8 lg:gap-12 items-center">
-            {/* Left Column - Content */}
-            <div className="col-span-3 h-full flex flex-col justify-start">
-              <p className="text-sm font-medium text-primary uppercase tracking-wide mb-2">
-                {serviceName.toLowerCase()}
-              </p>
-              <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-                Find qualified tradespeople for your{" "}
-                <span className="lowercase">{trade.name}</span> jobs
+        <div className="container py-12 md:py-16">
+          <div className="grid items-center gap-8 md:grid-cols-5 lg:gap-12">
+            <div className="md:col-span-3">
+              <Link
+                to={serviceUrl(service.slug)}
+                className="mb-2 inline-block text-sm font-medium uppercase tracking-wide text-primary hover:underline"
+              >
+                {service.name}
+              </Link>
+              <h1 className="mb-4 text-3xl font-bold text-foreground md:text-4xl">
+                {content?.title ?? trade.name}
               </h1>
-              <p className="text-lg text-muted-foreground mb-8">
-                {trade.description}
+              <p className="mb-8 text-lg leading-relaxed text-muted-foreground">
+                {content?.description}
               </p>
-              <span>
-                Enter your postcode to find local {trade.name.toLowerCase()}{" "}
-                specialists
-              </span>
 
-              {/* Postcode Input */}
-              <div className="max-w-sm space-y-3 mt-4">
-                <PostcodeInput
-                  value={postcode}
-                  onChange={setPostcode}
-                  onValidationChange={setPostcodeValid}
-                  className="h-12"
-                />
-                <Button
-                  size="lg"
-                  className="w-full"
-                  disabled={!postcodeValid}
-                  onClick={handlePostcodeSubmit}
-                >
-                  Continue
-                </Button>
-              </div>
+              <form
+                className="max-w-md space-y-3"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  if (!blocked) postJob();
+                }}
+              >
+                <p id="trade-postcode" className="font-medium text-foreground">
+                  Your postcode
+                </p>
+                <div role="group" aria-labelledby="trade-postcode">
+                  <PostcodeInput
+                    value={postcode}
+                    onChange={setPostcode}
+                    onValidationChange={setPostcodeValid}
+                    className="h-12"
+                  />
+                </div>
+                <div className="flex flex-col gap-2 sm:flex-row">
+                  <Button type="submit" size="lg" className="flex-1" disabled={blocked}>
+                    Post {article(trade.name)} {trade.name} job
+                  </Button>
+                  <Button
+                    type="button"
+                    size="lg"
+                    variant="outline"
+                    className="flex-1"
+                    disabled={blocked}
+                    onClick={findTrades}
+                  >
+                    <Search aria-hidden />
+                    Find {plural} near you
+                  </Button>
+                </div>
+              </form>
             </div>
-
-            {/* Right Column - Image */}
-            <div className="order-first md:order-last col-span-2">
-              <div className="aspect-[4/3] rounded-lg overflow-hidden bg-muted">
-                <img
-                  src={trade.imageUrl}
-                  alt={trade.name}
-                  className="w-full h-full object-cover"
-                />
-              </div>
+            <div className="order-first md:order-last md:col-span-2">
+              <TaxonomyImage
+                src={tradeImage(trade.slug)}
+                alt={trade.name}
+                serviceSlug={service.slug}
+                iconClassName="h-20 w-20 md:h-24 md:w-24"
+                eager
+                className="aspect-[21/9] w-full overflow-hidden rounded-lg shadow-lg md:aspect-[4/3]"
+              />
             </div>
           </div>
         </div>
       </div>
 
-      {/* Details Section */}
-      <div className="bg-muted/30 py-16">
-        <div className="container">
-          <div className=" space-y-8">
-            {trade.details.map((detail, index) => (
-              <div key={index}>
-                <h2 className="text-2xl font-semibold text-foreground mb-4">
-                  {detail.sectionTitle}
+      {content && content.details.length > 0 && (
+        <Section>
+          <div className="max-w-3xl space-y-10">
+            {content.details.map((d) => (
+              <div key={d.sectionTitle}>
+                <h2 className="mb-3 text-2xl font-bold tracking-tight text-foreground">
+                  {d.sectionTitle}
                 </h2>
-                <p className="text-muted-foreground leading-relaxed whitespace-pre-line">
-                  {detail.sectionText}
+                <p className="whitespace-pre-line leading-relaxed text-muted-foreground">
+                  {d.sectionText}
                 </p>
               </div>
             ))}
           </div>
-        </div>
-      </div>
-
-      {/* FAQs Section */}
-      {trade.faqs.length > 0 && (
-        <div className="container py-16">
-          <div>
-            <h2 className="text-3xl font-bold text-foreground mb-2">
-              FAQ: Your questions about {trade.name.toLowerCase()} answered
-            </h2>
-            <p className="text-muted-foreground mb-8">
-              Here are some clear answers to common questions about{" "}
-              {trade.name.toLowerCase()}, so you know what to expect for your
-              project.
-            </p>
-
-            <Accordion type="single" collapsible className="space-y-4">
-              {trade.faqs.map((faq, index) => (
-                <AccordionItem
-                  key={index}
-                  value={`item-${index}`}
-                  className="border rounded-lg px-6 bg-background"
-                >
-                  <AccordionTrigger className="text-left font-semibold hover:no-underline">
-                    {faq.question}
-                  </AccordionTrigger>
-                  <AccordionContent className="text-muted-foreground">
-                    {faq.answer}
-                  </AccordionContent>
-                </AccordionItem>
-              ))}
-            </Accordion>
-          </div>
-        </div>
+        </Section>
       )}
-      <CTASection title={`Ready to hire a ${trade.name.toLowerCase()}?`} />
+
+      {content && content.faqs.length > 0 && (
+        <Section title={`${trade.name}: frequently asked questions`} tinted>
+          <Accordion type="single" collapsible className="max-w-3xl space-y-3">
+            {content.faqs.map((faq, i) => (
+              <AccordionItem
+                key={faq.question}
+                value={`faq-${i}`}
+                className="rounded-lg border bg-background px-6"
+              >
+                <AccordionTrigger className="text-left font-semibold hover:no-underline">
+                  {faq.question}
+                </AccordionTrigger>
+                <AccordionContent className="text-muted-foreground">
+                  {faq.answer}
+                </AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
+        </Section>
+      )}
+
+      {others.length > 0 && (
+        <Section title={`Other ${service.name} trades`}>
+          <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {others.map((t) => (
+              <li key={t.slug}>
+                <TradeCard trade={t} />
+              </li>
+            ))}
+          </ul>
+          <Link
+            to={serviceUrl(service.slug)}
+            className="mt-6 inline-block text-sm font-semibold text-primary hover:underline"
+          >
+            About {service.name}
+          </Link>
+        </Section>
+      )}
     </main>
   );
 };
+
 export default TradePage;
