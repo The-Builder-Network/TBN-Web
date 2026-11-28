@@ -1,3 +1,5 @@
+import type { TradeWithService } from "./search";
+
 // ── Shared API types ──────────────────────────────────────────
 
 export interface PaginatedResponse<T> {
@@ -27,6 +29,19 @@ export type LeadStatus =
   | "EXPIRED";
 
 export type LeadTab = "new" | "interested" | "shortlisted" | "hired" | "archived";
+
+/** TRADE = the job's exact trade is on your profile; SERVICE = related trade in the same service. */
+export type LeadMatchType = "TRADE" | "SERVICE";
+
+export interface TradeRef {
+  slug: string;
+  name: string;
+}
+
+export interface ServiceRef {
+  slug: string;
+  name: string;
+}
 
 export type VerificationStatus =
   | "NOT_SUBMITTED"
@@ -101,7 +116,10 @@ export interface JobSummary {
   jobNumber: number;
   title: string;
   status: JobStatus;
+  tradeSlug: string;
   serviceSlug: string;
+  trade: TradeRef;
+  service: ServiceRef;
   postcode: string;
   placeName?: string | null;
   interestedCount: number;
@@ -115,8 +133,10 @@ export interface JobDetail {
   title: string;
   description: string;
   status: JobStatus;
+  tradeSlug: string;
   serviceSlug: string;
-  tradeSlug?: string | null;
+  trade: TradeRef;
+  service: ServiceRef;
   postcode: string;
   placeName?: string | null;
   answers: JobAnswer[];
@@ -145,6 +165,9 @@ export interface JobDetail {
 export interface JobResponse {
   leadId: string;
   leadStatus: LeadStatus;
+  matchType: LeadMatchType;
+  /** The tradesperson lists the job's exact trade. */
+  offersJobTrade: boolean;
   invited: boolean;
   interestMessage: string | null;
   interestedAt: string | null;
@@ -160,6 +183,8 @@ export interface JobResponse {
     avgRating: number;
     reviewCount: number;
     verified: boolean;
+    trades: TradeWithService[];
+    offersJobTrade: boolean;
     /** Only once shortlisted. */
     phone: string | null;
     email: string | null;
@@ -178,6 +203,11 @@ export interface JobResponse {
 export interface LeadSummary {
   id: string;
   status: LeadStatus;
+  matchType: LeadMatchType;
+  tradeSlug: string;
+  serviceSlug: string;
+  trade: TradeRef;
+  service: ServiceRef;
   creditCost: number;
   creditsReserved: number;
   creditsCharged: number;
@@ -200,7 +230,9 @@ export interface LeadSummary {
     title: string;
     description: string;
     serviceSlug: string;
-    tradeSlug?: string | null;
+    tradeSlug: string;
+    trade: TradeRef;
+    service: ServiceRef;
     status: JobStatus;
     placeName?: string | null;
     postcodeDistrict?: string | null;
@@ -264,7 +296,7 @@ export interface QuoteSummary {
 // ── Conversation & Message ─────────────────────────────────────
 export interface ConversationSummary {
   id: string;
-  job: { id: string; title: string; status?: JobStatus };
+  job: { id: string; title: string; status?: JobStatus; tradeSlug?: string };
   leadId?: string | null;
   otherParty: {
     id: string;
@@ -305,6 +337,9 @@ export interface QuestionSummary {
   title: string;
   body: string;
   serviceSlug?: string;
+  tradeSlug?: string;
+  trade: TradeRef | null;
+  service: ServiceRef | null;
   authorName: string;
   answerCount: number;
   hasBestAnswer: boolean;
@@ -332,6 +367,9 @@ export interface QuestionDetail {
   title: string;
   body: string;
   serviceSlug?: string;
+  tradeSlug?: string;
+  trade: TradeRef | null;
+  service: ServiceRef | null;
   authorName: string;
   authorAvatar?: string;
   createdAt: string;
@@ -375,7 +413,6 @@ export interface PublicProfile {
   username: string;
   name: string;
   companyName?: string;
-  trade?: string;
   avatarUrl?: string;
   coverImageUrl?: string;
   bio?: string;
@@ -390,7 +427,8 @@ export interface PublicProfile {
   reviewCount: number;
   completedJobs: number;
   badges: string[];
-  services: string[];
+  /** Sorted by service then trade. */
+  trades: TradeWithService[];
   qualifications: Array<{ name: string; verified: boolean }>;
   insurance: {
     publicLiability?: string;
@@ -415,7 +453,6 @@ export interface OwnTradespersonProfile {
   username: string;
   companyName?: string;
   bio?: string;
-  trade?: string;
   postcode?: string;
   workRadiusMiles: number;
   verificationStatus: VerificationStatus;
@@ -428,6 +465,7 @@ export interface OwnTradespersonProfile {
     idDocumentUploadedAt: string | null;
     checklist: {
       idDocument: boolean;
+      /** Server key kept as "services"; true when the profile has ≥1 trade. */
       services: boolean;
       workArea: boolean;
       phone: boolean;
@@ -442,7 +480,10 @@ export interface OwnTradespersonProfile {
   phone?: string | null;
   /** Email from the User record */
   email?: string | null;
-  services: Array<{ id: string; serviceSlug: string; tradeSlug?: string }>;
+  /** Sorted by service then trade. */
+  trades: TradeWithService[];
+  /** Also receive related jobs in my services (tier-2 matching). */
+  relatedLeads: boolean;
   qualifications: Array<{
     id: string;
     name: string;

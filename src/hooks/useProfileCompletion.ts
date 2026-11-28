@@ -8,7 +8,7 @@ import type { OwnTradespersonProfile } from "@/api/types";
  * 10%  — company description (bio, ≥50 chars)
  * 15%  — portfolio (≥1 image)
  * 10%  — work area (postcode + travel distance saved)
- * 15%  — services (≥5 services)
+ * 15%  — trades (≥1 trade)
  * 30%  — documents (≥1 document uploaded)
  *
  * Total possible: 100%
@@ -74,11 +74,11 @@ export function computeProfileCompletion(
       tab: "work-area",
     },
     {
-      id: "services",
-      label: "Services (add ≥5)",
+      id: "trades",
+      label: "Trades (add at least 1)",
       points: 15,
-      done: (profile.services?.length ?? 0) >= 5,
-      tab: "services",
+      done: (profile.trades?.length ?? 0) >= 1,
+      tab: "trades",
     },
     {
       id: "documents",

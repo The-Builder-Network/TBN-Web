@@ -1,6 +1,7 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { api } from "./client";
 import type { PublicProfile, OwnTradespersonProfile } from "./types";
+import type { TradeWithService } from "./search";
 
 // ── API functions ───────────────────────────────────────────
 
@@ -20,13 +21,11 @@ export async function updateMyProfile(
   data: Partial<{
     companyName: string;
     bio: string;
-    trade: string;
     postcode: string;
     workRadiusMiles: number;
     guarantee: boolean;
     responseTime: string;
-    professions: string[];
-    businessType: string;
+    relatedLeads: boolean;
   }>,
 ): Promise<OwnTradespersonProfile> {
   const res = await api.patch<OwnTradespersonProfile>(
@@ -65,15 +64,14 @@ export async function uploadIdDocument(file: File): Promise<void> {
   });
 }
 
-export async function addService(data: {
-  serviceSlug: string;
-  tradeSlug?: string;
-}): Promise<void> {
-  await api.post("/users/me/services", data);
-}
-
-export async function removeService(id: string): Promise<void> {
-  await api.delete(`/users/me/services/${id}`);
+/** Replaces the whole set of trades; the server backfills matching leads. */
+export async function updateMyTrades(tradeSlugs: string[]) {
+  const res = await api.put<{
+    trades: TradeWithService[];
+    relatedLeads: boolean;
+    leadsCreated: number;
+  }>("/users/me/trades", { tradeSlugs });
+  return res.data;
 }
 
 export async function addQualification(data: {
@@ -189,21 +187,14 @@ export function useUploadIdDocument() {
   });
 }
 
-export function useAddService() {
+export function useUpdateMyTrades() {
   const qc = useQueryClient();
   return useMutation({
-    mutationFn: addService,
-    onSuccess: () =>
-      void qc.invalidateQueries({ queryKey: userKeys.myProfile }),
-  });
-}
-
-export function useRemoveService() {
-  const qc = useQueryClient();
-  return useMutation({
-    mutationFn: removeService,
-    onSuccess: () =>
-      void qc.invalidateQueries({ queryKey: userKeys.myProfile }),
+    mutationFn: updateMyTrades,
+    onSuccess: () => {
+      void qc.invalidateQueries({ queryKey: userKeys.myProfile });
+      void qc.invalidateQueries({ queryKey: ["leads"] });
+    },
   });
 }
 

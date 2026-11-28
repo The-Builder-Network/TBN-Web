@@ -55,12 +55,12 @@ import {
   Shield,
   ShieldAlert,
   FileBadge,
+  AlertTriangle,
 } from "lucide-react";
 import {
   useMyProfile,
   useUpdateMyProfile,
-  useAddService,
-  useRemoveService,
+  useUpdateMyTrades,
   useUploadPortfolio,
   useDeletePortfolioItem,
   useCreateMessageTemplate,
@@ -89,11 +89,12 @@ import { useToast } from "@/hooks/use-toast";
 import { ReviewCard } from "@/components/shared/ReviewCard";
 import { PurchaseCreditsModal } from "@/components/payments/PurchaseCreditsModal";
 import { computeProfileCompletion } from "@/hooks/useProfileCompletion";
-import { services as SERVICE_LIST } from "@/lib/taxonomy";
+import TradeCombobox from "@/components/taxonomy/TradeCombobox";
+import SelectedTrades from "@/components/register/SelectedTrades";
+import NoTradesBanner from "@/components/register/NoTradesBanner";
+import { Switch } from "@/components/ui/switch";
 
 // ── Constants ──────────────────────────────────────────────────
-
-const MIN_SERVICES = 5;
 
 const TABS = [
   {
@@ -153,11 +154,11 @@ const TABS = [
     completionId: ["work-area"],
   },
   {
-    id: "services",
-    label: "Services",
+    id: "trades",
+    label: "Trades",
     icon: Wrench,
     section: "lead",
-    completionId: ["services"],
+    completionId: ["trades"],
   },
   {
     id: "my-message-templates",
@@ -188,10 +189,6 @@ const SECTIONS = [
   { id: "lead", label: "Lead Settings" },
   { id: "payments", label: "Payments" },
 ];
-
-// Look up a service's display name by its slug
-const getServiceName = (slug: string) =>
-  SERVICE_LIST.find((s) => s.slug === slug)?.name ?? slug;
 
 // ── CompanyDetailsTab ──────────────────────────────────────────
 
@@ -818,7 +815,7 @@ const VerificationTab = ({ goTo }: { goTo: (tab: string) => void }) => {
 
   const steps = [
     { done: v.checklist.idDocument, label: "Upload photo ID (passport or driving licence)", action: null },
-    { done: v.checklist.services, label: "Add the services you offer", action: "services" },
+    { done: v.checklist.services, label: "Add at least one trade you offer", action: "trades" },
     { done: v.checklist.workArea, label: "Set your work area", action: "work-area" },
     { done: v.checklist.phone, label: "Add a phone number", action: "contact-details" },
   ];
@@ -1047,153 +1044,115 @@ const WorkAreaTab = ({ initialPostcode }: { initialPostcode?: string }) => {
   );
 };
 
-// ── ServicesTab ────────────────────────────────────────────────
+// ── TradesTab ──────────────────────────────────────────────────
 
-const ServicesTab = () => {
+const sameSet = (a: string[], b: string[]) =>
+  a.length === b.length && a.every((x) => b.includes(x));
+
+const TradesTab = () => {
   const { data: profile } = useMyProfile();
-  const { mutate: addService, isPending: adding } = useAddService();
-  const { mutate: removeService } = useRemoveService();
+  const saveTrades = useUpdateMyTrades();
+  const updateProfile = useUpdateMyProfile();
   const { toast } = useToast();
-  const [showAddDialog, setShowAddDialog] = useState(false);
-  const [searchProfession, setSearchProfession] = useState("");
+  const saved = (profile?.trades ?? []).map((t) => t.slug);
+  const [selected, setSelected] = useState<string[]>(saved);
 
-  const currentSlugs = (profile?.services ?? []).map((s) => s.serviceSlug);
-  const serviceCount = currentSlugs.length;
-  const canRemove = serviceCount > MIN_SERVICES;
-  const filtered = SERVICE_LIST.filter((s) =>
-    s.name.toLowerCase().includes(searchProfession.toLowerCase()),
-  );
+  useEffect(() => {
+    if (profile) setSelected(profile.trades.map((t) => t.slug));
+  }, [profile]);
 
-  function handleAdd(serviceSlug: string) {
-    addService(
-      { serviceSlug },
-      {
-        onSuccess: () => {
-          toast({ title: `${getServiceName(serviceSlug)} added` });
-          setShowAddDialog(false);
-        },
-        onError: () =>
-          toast({ title: "Failed to add service", variant: "destructive" }),
-      },
-    );
-  }
+  const dirty = !sameSet(selected, saved);
 
-  function handleRemove(id: string) {
-    if (!canRemove) {
-      toast({
-        title: "Minimum 5 services required",
-        description: "You need at least 5 services on your profile.",
-      });
-      return;
-    }
-    removeService(id, {
-      onError: () =>
-        toast({ title: "Failed to remove service", variant: "destructive" }),
+  function handleSave() {
+    saveTrades.mutate(selected, {
+      onSuccess: (res) =>
+        toast({
+          title: "Trades saved",
+          description: res.leadsCreated
+            ? `${res.leadsCreated} new lead${res.leadsCreated === 1 ? "" : "s"} matched your trades.`
+            : undefined,
+        }),
+      onError: (err) =>
+        toast({ title: "Failed to save trades", description: extractError(err), variant: "destructive" }),
     });
   }
 
   return (
     <div>
-      <h2 className="text-2xl font-bold mb-2">Services</h2>
+      <h2 className="text-2xl font-bold mb-2">Trades</h2>
       <p className="text-muted-foreground text-sm mb-6">
-        Add at least 5 services to appear in search results and receive leads.{" "}
-        {serviceCount < MIN_SERVICES && (
-          <span className="text-amber-600 font-medium">
-            {MIN_SERVICES - serviceCount} more needed for +15% profile
-            completion.
-          </span>
-        )}
+        Pick every trade you offer. You get leads for jobs in these trades within your work area.
       </p>
 
-      <div className="border-l-4 border-primary bg-primary/5 rounded-r-lg p-4 mb-6">
-        <p className="font-bold">Expand your offering</p>
-        <p className="text-sm text-muted-foreground">
-          More services = more leads.
-        </p>
-        <button
-          onClick={() => setShowAddDialog(true)}
-          className="text-primary font-medium flex items-center gap-1 mt-2 text-sm hover:underline"
-        >
-          Add services <ChevronRight className="h-4 w-4" />
-        </button>
-      </div>
-
-      {(profile?.services ?? []).length === 0 ? (
-        <p className="text-muted-foreground text-sm">
-          No services yet. Click &ldquo;Add services&rdquo; above.
-        </p>
-      ) : (
-        (profile?.services ?? []).map((s) => (
-          <div
-            key={s.id}
-            className="flex items-center justify-between py-4 border-b"
-          >
-            <div>
-              <p className="font-bold text-base">
-                {getServiceName(s.serviceSlug)}
-              </p>
-              <p className="text-xs text-muted-foreground">{s.serviceSlug}</p>
-            </div>
-            <Tooltip>
-              <TooltipTrigger asChild>
-                <button
-                  onClick={() => handleRemove(s.id)}
-                  className={`${
-                    canRemove
-                      ? "text-destructive hover:text-destructive/80"
-                      : "text-muted-foreground/40 cursor-not-allowed"
-                  }`}
-                  aria-label="Remove service"
-                >
-                  <Trash2 className="h-4 w-4" />
-                </button>
-              </TooltipTrigger>
-              {!canRemove && (
-                <TooltipContent>
-                  Minimum {MIN_SERVICES} services required
-                </TooltipContent>
-              )}
-            </Tooltip>
-          </div>
-        ))
+      {selected.length === 0 && (
+        <div className="mb-6 flex gap-2 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
+          <AlertTriangle className="h-4 w-4 shrink-0 mt-0.5" />
+          <p>
+            <span className="font-semibold">You won't receive leads</span> until you add at
+            least one trade.
+          </p>
+        </div>
       )}
 
-      <Dialog open={showAddDialog} onOpenChange={setShowAddDialog}>
-        <DialogContent className="max-w-md max-h-[80vh] flex flex-col">
-          <DialogHeader>
-            <DialogTitle className="text-xl font-bold">Add service</DialogTitle>
-          </DialogHeader>
-          <div className="relative mb-4">
-            <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-            <Input
-              placeholder="Search services"
-              value={searchProfession}
-              onChange={(e) => setSearchProfession(e.target.value)}
-              className="pl-10"
-            />
-          </div>
-          <div className="overflow-y-auto flex-1 space-y-0">
-            {filtered.map((svc) => {
-              const alreadyAdded = currentSlugs.includes(svc.slug);
-              return (
-                <button
-                  key={svc.slug}
-                  disabled={alreadyAdded || adding}
-                  className="w-full flex items-center justify-between py-3 px-2 border-b hover:bg-muted/50 text-left disabled:opacity-50"
-                  onClick={() => !alreadyAdded && handleAdd(svc.slug)}
-                >
-                  <span className="text-primary text-base">{svc.name}</span>
-                  {alreadyAdded ? (
-                    <CheckCircle className="h-4 w-4 text-green-500" />
-                  ) : (
-                    <Plus className="h-4 w-4 text-muted-foreground" />
-                  )}
-                </button>
-              );
-            })}
-          </div>
-        </DialogContent>
-      </Dialog>
+      <div className="mb-6 max-w-md">
+        <Label htmlFor="add-trade" className="mb-1.5 block font-semibold">
+          Add a trade
+        </Label>
+        <TradeCombobox
+          id="add-trade"
+          value=""
+          onChange={(slug) =>
+            slug && setSelected((cur) => (cur.includes(slug) ? cur : [...cur, slug]))
+          }
+          placeholder="Search trades, e.g. boiler, roofer…"
+          triggerClassName="h-11"
+        />
+      </div>
+
+      {selected.length > 0 && (
+        <SelectedTrades
+          slugs={selected}
+          onRemove={(slug) => setSelected((cur) => cur.filter((s) => s !== slug))}
+          disabled={saveTrades.isPending}
+        />
+      )}
+
+      {dirty && (
+        <div className="sticky bottom-0 mt-6 flex gap-2 border-t bg-background py-3">
+          <Button variant="outline" onClick={() => setSelected(saved)} disabled={saveTrades.isPending}>
+            Discard
+          </Button>
+          <Button onClick={handleSave} disabled={saveTrades.isPending}>
+            {saveTrades.isPending ? "Saving…" : "Save trades"}
+          </Button>
+        </div>
+      )}
+
+      <div className="mt-8 flex items-start justify-between gap-4 rounded-lg border p-4">
+        <div>
+          <Label htmlFor="related-leads" className="text-base font-semibold cursor-pointer">
+            Also send me related jobs in my service
+          </Label>
+          <p className="text-sm text-muted-foreground mt-1">
+            When few tradespeople match a job's exact trade, we also offer it to people with other
+            trades in the same service. These leads are marked "Related".
+          </p>
+        </div>
+        <Switch
+          id="related-leads"
+          checked={profile?.relatedLeads ?? true}
+          disabled={!profile || updateProfile.isPending}
+          onCheckedChange={(relatedLeads) =>
+            updateProfile.mutate(
+              { relatedLeads },
+              {
+                onError: (err) =>
+                  toast({ title: "Failed to update", description: extractError(err), variant: "destructive" }),
+              },
+            )
+          }
+        />
+      </div>
     </div>
   );
 };
@@ -1762,8 +1721,9 @@ const TradesProfile = () => {
         return <VerificationTab goTo={setTab} />;
       case "work-area":
         return <WorkAreaTab initialPostcode={initialPostcode} />;
-      case "services":
-        return <ServicesTab />;
+      case "trades":
+      case "services": // old links
+        return <TradesTab />;
       case "my-message-templates":
         return <MessageTemplatesTab />;
       case "my-documents":
@@ -1788,7 +1748,7 @@ const TradesProfile = () => {
         <title>{displayName} — My Profile | The Builder Network</title>
         <meta
           name="description"
-          content="Manage your tradesperson profile, services, work area, reviews and account settings."
+          content="Manage your tradesperson profile, trades, work area, reviews and account settings."
         />
       </Helmet>
       <h1 className="text-4xl font-bold mb-6">Profile</h1>
@@ -1971,7 +1931,10 @@ const TradesProfile = () => {
         </div>
 
         {/* Content */}
-        <div className="overflow-y-auto pb-10">{renderTab()}</div>
+        <div className="overflow-y-auto pb-10">
+          {activeTab !== "trades" && activeTab !== "services" && <NoTradesBanner />}
+          {renderTab()}
+        </div>
       </div>
     </div>
   );
