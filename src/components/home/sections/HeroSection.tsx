@@ -51,7 +51,8 @@ const HeroSection = () => {
           src={HERO_IMAGE}
           alt="Smiling tradesperson standing outside a family home"
           className="h-full w-full object-cover object-[72%_center]"
-          fetchPriority="high"
+          // lowercase: React 18 warns on the camelCase prop
+          {...{ fetchpriority: "high" }}
         />
         <div className="absolute inset-0 bg-gradient-to-r from-background via-background/30 to-transparent" />
       </div>

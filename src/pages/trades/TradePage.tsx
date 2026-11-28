@@ -139,7 +139,10 @@ const TradePage = () => {
                 </div>
               </form>
             </div>
-            <div className="order-first md:order-last md:col-span-2">
+            {/* Icon placeholders add nothing on phones; real photos show everywhere */}
+            <div
+              className={`order-first md:order-last md:col-span-2 ${tradeImage(trade.slug) ? "" : "hidden md:block"}`}
+            >
               <TaxonomyImage
                 src={tradeImage(trade.slug)}
                 alt={trade.name}

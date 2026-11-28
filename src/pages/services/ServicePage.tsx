@@ -127,7 +127,10 @@ const ServicePage = () => {
                 </p>
                 {picker}
               </div>
-              <div className="order-first md:order-last md:col-span-2">
+              {/* Icon placeholders add nothing on phones; real photos show everywhere */}
+              <div
+                className={`order-first md:order-last md:col-span-2 ${serviceImage(service.slug) ? "" : "hidden md:block"}`}
+              >
                 <TaxonomyImage
                   src={serviceImage(service.slug)}
                   alt={service.name}
