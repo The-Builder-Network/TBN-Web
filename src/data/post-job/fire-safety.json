@@ -1,0 +1,1726 @@
+{
+  "questionTree": {
+    "id": "017adef0-e8a7-5d59-afe4-72537e89f014",
+    "name": "Fire Safety",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What fire safety help do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Fire risk assessment",
+          "helpText": null,
+          "next": {
+            "id": "fra",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of assessment do you need?",
+            "options": [
+              {
+                "id": "fra-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fire risk assessment (common parts)",
+                "helpText": null
+              },
+              {
+                "id": "fra-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fire risk assessment including flats",
+                "helpText": null
+              },
+              {
+                "id": "fra-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "External wall assessment (FRAEW)",
+                "helpText": null
+              },
+              {
+                "id": "fra-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Review of an existing assessment",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "premises",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of premises is it?",
+              "options": [
+                {
+                  "id": "premises-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House or flat",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House in multiple occupation (HMO)",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Block of flats",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Shop or retail unit",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Hotel, restaurant or pub",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "School, care home or healthcare building",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-8",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or warehouse",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "floors",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How many floors does the building have?",
+                "options": [
+                  {
+                    "id": "floors-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1 – 2",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "3 – 5",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "6 – 10",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "11 or more",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the fire safety specialist should know (building type and size, number of floors, existing systems, deadlines, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Fire risk assessment for a 3-storey block of flats",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a fire safety specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Fire alarms and detection",
+          "helpText": null,
+          "next": {
+            "id": "alarm",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "alarm-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New fire alarm system",
+                "helpText": null
+              },
+              {
+                "id": "alarm-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Upgrade or extend a system",
+                "helpText": null
+              },
+              {
+                "id": "alarm-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Service and testing",
+                "helpText": null
+              },
+              {
+                "id": "alarm-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fault repair",
+                "helpText": null
+              },
+              {
+                "id": "alarm-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mains-wired smoke and heat alarms for a home",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "premises",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of premises is it?",
+              "options": [
+                {
+                  "id": "premises-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House or flat",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House in multiple occupation (HMO)",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Block of flats",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Shop or retail unit",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Hotel, restaurant or pub",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "School, care home or healthcare building",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-8",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or warehouse",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "floors",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How many floors does the building have?",
+                "options": [
+                  {
+                    "id": "floors-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1 – 2",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "3 – 5",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "6 – 10",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "11 or more",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the fire safety specialist should know (building type and size, number of floors, existing systems, deadlines, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Fire risk assessment for a 3-storey block of flats",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a fire safety specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Fire doors",
+          "helpText": null,
+          "next": {
+            "id": "doors",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "doors-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Install new fire doors",
+                "helpText": null
+              },
+              {
+                "id": "doors-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Inspect or survey fire doors",
+                "helpText": null
+              },
+              {
+                "id": "doors-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repair or adjust doors (closers, seals, gaps)",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "doorCount",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many doors?",
+              "options": [
+                {
+                  "id": "doorCount-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1",
+                  "helpText": null
+                },
+                {
+                  "id": "doorCount-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2 – 5",
+                  "helpText": null
+                },
+                {
+                  "id": "doorCount-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "6 – 20",
+                  "helpText": null
+                },
+                {
+                  "id": "doorCount-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 20",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "premises",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of premises is it?",
+                "options": [
+                  {
+                    "id": "premises-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "House or flat",
+                    "helpText": null
+                  },
+                  {
+                    "id": "premises-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "House in multiple occupation (HMO)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "premises-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Block of flats",
+                    "helpText": null
+                  },
+                  {
+                    "id": "premises-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Office",
+                    "helpText": null
+                  },
+                  {
+                    "id": "premises-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Shop or retail unit",
+                    "helpText": null
+                  },
+                  {
+                    "id": "premises-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Hotel, restaurant or pub",
+                    "helpText": null
+                  },
+                  {
+                    "id": "premises-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "School, care home or healthcare building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "premises-8",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Industrial or warehouse",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "floors",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "How many floors does the building have?",
+                  "options": [
+                    {
+                      "id": "floors-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1 – 2",
+                      "helpText": null
+                    },
+                    {
+                      "id": "floors-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "3 – 5",
+                      "helpText": null
+                    },
+                    {
+                      "id": "floors-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "6 – 10",
+                      "helpText": null
+                    },
+                    {
+                      "id": "floors-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "11 or more",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the fire safety specialist should know (building type and size, number of floors, existing systems, deadlines, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Fire risk assessment for a 3-storey block of flats",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a fire safety specialist near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Fire stopping or passive fire protection",
+          "helpText": null,
+          "next": {
+            "id": "passive",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What work do you need?",
+            "options": [
+              {
+                "id": "passive-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fire stopping around services",
+                "helpText": null
+              },
+              {
+                "id": "passive-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fire-rated boarding or encasement",
+                "helpText": null
+              },
+              {
+                "id": "passive-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Intumescent coating to steel",
+                "helpText": null
+              },
+              {
+                "id": "passive-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Cavity barriers",
+                "helpText": null
+              },
+              {
+                "id": "passive-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Compartmentation survey",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "premises",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of premises is it?",
+              "options": [
+                {
+                  "id": "premises-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House or flat",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House in multiple occupation (HMO)",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Block of flats",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Shop or retail unit",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Hotel, restaurant or pub",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "School, care home or healthcare building",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-8",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or warehouse",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "floors",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How many floors does the building have?",
+                "options": [
+                  {
+                    "id": "floors-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1 – 2",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "3 – 5",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "6 – 10",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "11 or more",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the fire safety specialist should know (building type and size, number of floors, existing systems, deadlines, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Fire risk assessment for a 3-storey block of flats",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a fire safety specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Sprinklers or suppression",
+          "helpText": null,
+          "next": {
+            "id": "sprinkler",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "sprinkler-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New sprinkler system",
+                "helpText": null
+              },
+              {
+                "id": "sprinkler-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Home sprinkler or mist system",
+                "helpText": null
+              },
+              {
+                "id": "sprinkler-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Service and maintenance",
+                "helpText": null
+              },
+              {
+                "id": "sprinkler-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repair or modification",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "premises",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of premises is it?",
+              "options": [
+                {
+                  "id": "premises-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House or flat",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House in multiple occupation (HMO)",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Block of flats",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Shop or retail unit",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Hotel, restaurant or pub",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "School, care home or healthcare building",
+                  "helpText": null
+                },
+                {
+                  "id": "premises-8",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or warehouse",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "floors",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How many floors does the building have?",
+                "options": [
+                  {
+                    "id": "floors-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1 – 2",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "3 – 5",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "6 – 10",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "11 or more",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the fire safety specialist should know (building type and size, number of floors, existing systems, deadlines, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Fire risk assessment for a 3-storey block of flats",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a fire safety specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-6",
+          "type": "StandardChoiceOption",
+          "formLabel": "Fire strategy or fire engineering",
+          "helpText": null,
+          "next": {
+            "id": "strategy",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "strategy-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fire strategy for building regulations",
+                "helpText": null
+              },
+              {
+                "id": "strategy-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fire statement for planning",
+                "helpText": null
+              },
+              {
+                "id": "strategy-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fire engineered solution",
+                "helpText": null
+              },
+              {
+                "id": "strategy-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Higher-risk building (Gateway) submissions",
+                "helpText": null
+              },
+              {
+                "id": "strategy-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Expert review or advice",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "stage",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What stage is the project at?",
+              "options": [
+                {
+                  "id": "stage-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Early ideas or feasibility",
+                  "helpText": null
+                },
+                {
+                  "id": "stage-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Preparing a planning application",
+                  "helpText": null
+                },
+                {
+                  "id": "stage-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Detailed design or building regulations",
+                  "helpText": null
+                },
+                {
+                  "id": "stage-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Tendering or choosing a contractor",
+                  "helpText": null
+                },
+                {
+                  "id": "stage-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under construction",
+                  "helpText": null
+                },
+                {
+                  "id": "stage-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Completed or existing building",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "premises",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of premises is it?",
+                "options": [
+                  {
+                    "id": "premises-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "House or flat",
+                    "helpText": null
+                  },
+                  {
+                    "id": "premises-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "House in multiple occupation (HMO)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "premises-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Block of flats",
+                    "helpText": null
+                  },
+                  {
+                    "id": "premises-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Office",
+                    "helpText": null
+                  },
+                  {
+                    "id": "premises-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Shop or retail unit",
+                    "helpText": null
+                  },
+                  {
+                    "id": "premises-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Hotel, restaurant or pub",
+                    "helpText": null
+                  },
+                  {
+                    "id": "premises-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "School, care home or healthcare building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "premises-8",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Industrial or warehouse",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "floors",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "How many floors does the building have?",
+                  "options": [
+                    {
+                      "id": "floors-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1 – 2",
+                      "helpText": null
+                    },
+                    {
+                      "id": "floors-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "3 – 5",
+                      "helpText": null
+                    },
+                    {
+                      "id": "floors-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "6 – 10",
+                      "helpText": null
+                    },
+                    {
+                      "id": "floors-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "11 or more",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the fire safety specialist should know (building type and size, number of floors, existing systems, deadlines, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Fire risk assessment for a 3-storey block of flats",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a fire safety specialist near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 34,
+      "name": "Fire Safety",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "fire-alarm-engineer": "alarm",
+    "fire-consultant": "start",
+    "fire-door-inspector": "doors",
+    "fire-door-installer": "doors",
+    "fire-engineer": "strategy",
+    "fire-risk-assessor": "fra",
+    "fire-stopping-contractor": "passive",
+    "passive-fire-protection-contractor": "passive",
+    "sprinkler-engineer": "sprinkler"
+  }
+}

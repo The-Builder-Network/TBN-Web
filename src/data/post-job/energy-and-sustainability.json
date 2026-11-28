@@ -1,0 +1,1227 @@
+{
+  "questionTree": {
+    "id": "c37b531c-fcbf-53a8-af67-95d2a3f04c00",
+    "name": "Energy & Sustainability",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "An Energy Performance Certificate (EPC)",
+          "helpText": null,
+          "next": {
+            "id": "epc",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need the EPC for?",
+            "options": [
+              {
+                "id": "epc-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Selling the property",
+                "helpText": null
+              },
+              {
+                "id": "epc-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Letting the property",
+                "helpText": null
+              },
+              {
+                "id": "epc-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Grant or funding application",
+                "helpText": null
+              },
+              {
+                "id": "epc-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "To find out the rating",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "propType",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of property is it?",
+              "options": [
+                {
+                  "id": "propType-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flat",
+                  "helpText": null
+                },
+                {
+                  "id": "propType-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Terraced house",
+                  "helpText": null
+                },
+                {
+                  "id": "propType-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Semi-detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "propType-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "propType-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Bungalow",
+                  "helpText": null
+                },
+                {
+                  "id": "propType-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial building",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include any details the assessor or consultant should know (property type and size, what the assessment is for, deadlines, etc.)",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. EPC for a 3 bed house I'm letting",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find an energy consultant near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "SAP or SBEM calculations",
+          "helpText": "For new builds, conversions and extensions",
+          "next": {
+            "id": "sap",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What calculations do you need?",
+            "options": [
+              {
+                "id": "sap-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Design-stage SAP",
+                "helpText": null
+              },
+              {
+                "id": "sap-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "As-built SAP and EPC",
+                "helpText": null
+              },
+              {
+                "id": "sap-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "SBEM for a commercial building",
+                "helpText": null
+              },
+              {
+                "id": "sap-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Water efficiency calculations",
+                "helpText": null
+              },
+              {
+                "id": "sap-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Overheating assessment (Part O)",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "units",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many dwellings or units?",
+              "options": [
+                {
+                  "id": "units-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1",
+                  "helpText": null
+                },
+                {
+                  "id": "units-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2 – 5",
+                  "helpText": null
+                },
+                {
+                  "id": "units-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "6 – 20",
+                  "helpText": null
+                },
+                {
+                  "id": "units-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 20",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "stage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "stage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Early ideas or feasibility",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Preparing a planning application",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detailed design or building regulations",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Tendering or choosing a contractor",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Under construction",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Completed or existing building",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the assessor or consultant should know (property type and size, what the assessment is for, deadlines, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. EPC for a 3 bed house I'm letting",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an energy consultant near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Retrofit assessment or coordination",
+          "helpText": null,
+          "next": {
+            "id": "retrofit",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "retrofit-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "PAS 2035 retrofit assessment",
+                "helpText": null
+              },
+              {
+                "id": "retrofit-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Retrofit coordination for a funded scheme",
+                "helpText": null
+              },
+              {
+                "id": "retrofit-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Whole-house retrofit plan",
+                "helpText": null
+              },
+              {
+                "id": "retrofit-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Advice on measures (insulation, heat pump, solar)",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "retroType",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of property is it?",
+              "options": [
+                {
+                  "id": "retroType-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flat",
+                  "helpText": null
+                },
+                {
+                  "id": "retroType-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Terraced house",
+                  "helpText": null
+                },
+                {
+                  "id": "retroType-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Semi-detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "retroType-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "retroType-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Bungalow",
+                  "helpText": null
+                },
+                {
+                  "id": "retroType-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial building",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "funding",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Is the work part of a funding scheme?",
+                "options": [
+                  {
+                    "id": "funding-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, ECO or Great British Insulation Scheme",
+                    "helpText": null
+                  },
+                  {
+                    "id": "funding-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, another grant",
+                    "helpText": null
+                  },
+                  {
+                    "id": "funding-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No, self-funded",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the assessor or consultant should know (property type and size, what the assessment is for, deadlines, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. EPC for a 3 bed house I'm letting",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an energy consultant near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "BREEAM or sustainability certification",
+          "helpText": null,
+          "next": {
+            "id": "breeam",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "Which standard are you working to?",
+            "options": [
+              {
+                "id": "breeam-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "BREEAM New Construction",
+                "helpText": null
+              },
+              {
+                "id": "breeam-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "BREEAM Refurbishment or In-Use",
+                "helpText": null
+              },
+              {
+                "id": "breeam-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Home Quality Mark",
+                "helpText": null
+              },
+              {
+                "id": "breeam-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Passivhaus",
+                "helpText": null
+              },
+              {
+                "id": "breeam-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "stage",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What stage is the project at?",
+              "options": [
+                {
+                  "id": "stage-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Early ideas or feasibility",
+                  "helpText": null
+                },
+                {
+                  "id": "stage-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Preparing a planning application",
+                  "helpText": null
+                },
+                {
+                  "id": "stage-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Detailed design or building regulations",
+                  "helpText": null
+                },
+                {
+                  "id": "stage-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Tendering or choosing a contractor",
+                  "helpText": null
+                },
+                {
+                  "id": "stage-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under construction",
+                  "helpText": null
+                },
+                {
+                  "id": "stage-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Completed or existing building",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include any details the assessor or consultant should know (property type and size, what the assessment is for, deadlines, etc.)",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. EPC for a 3 bed house I'm letting",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find an energy consultant near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Energy or carbon consultancy",
+          "helpText": null,
+          "next": {
+            "id": "carbon",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need help with?",
+            "options": [
+              {
+                "id": "carbon-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Energy audit (including ESOS)",
+                "helpText": null
+              },
+              {
+                "id": "carbon-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Net zero or carbon reduction plan",
+                "helpText": null
+              },
+              {
+                "id": "carbon-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Whole-life carbon assessment",
+                "helpText": null
+              },
+              {
+                "id": "carbon-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Reducing energy use and bills",
+                "helpText": null
+              },
+              {
+                "id": "carbon-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Minimum energy standards for lettings (MEES)",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "propType",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of property is it?",
+              "options": [
+                {
+                  "id": "propType-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flat",
+                  "helpText": null
+                },
+                {
+                  "id": "propType-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Terraced house",
+                  "helpText": null
+                },
+                {
+                  "id": "propType-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Semi-detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "propType-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "propType-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Bungalow",
+                  "helpText": null
+                },
+                {
+                  "id": "propType-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial building",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include any details the assessor or consultant should know (property type and size, what the assessment is for, deadlines, etc.)",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. EPC for a 3 bed house I'm letting",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find an energy consultant near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 30,
+      "name": "Energy & Sustainability",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "breeam-consultant": "breeam",
+    "carbon-consultant": "carbon",
+    "domestic-energy-assessor": "epc",
+    "energy-consultant": "carbon",
+    "epc-assessor": "epc",
+    "retrofit-assessor": "retrofit",
+    "retrofit-coordinator": "retrofit",
+    "sap-assessor": "sap",
+    "sustainability-consultant": "start"
+  }
+}

@@ -1,0 +1,763 @@
+{
+  "questionTree": {
+    "id": "6a05b41a-b98c-54c0-af04-2687e499efea",
+    "name": "Irrigation",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What irrigation work do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "New garden irrigation system",
+          "helpText": null,
+          "next": {
+            "id": "garden",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What needs watering?",
+            "options": [
+              {
+                "id": "garden-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Lawn",
+                "helpText": null
+              },
+              {
+                "id": "garden-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Borders and beds",
+                "helpText": null
+              },
+              {
+                "id": "garden-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Pots and containers",
+                "helpText": null
+              },
+              {
+                "id": "garden-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Vegetable garden or greenhouse",
+                "helpText": null
+              },
+              {
+                "id": "garden-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Hedges",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "gardenSize",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How big is the area?",
+              "options": [
+                {
+                  "id": "gardenSize-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small (under 100m²)",
+                  "helpText": null
+                },
+                {
+                  "id": "gardenSize-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Medium (100–500m²)",
+                  "helpText": null
+                },
+                {
+                  "id": "gardenSize-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large (over 500m²)",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "system",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of system would you like?",
+                "options": [
+                  {
+                    "id": "system-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Drip irrigation",
+                    "helpText": null
+                  },
+                  {
+                    "id": "system-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Pop-up sprinklers",
+                    "helpText": null
+                  },
+                  {
+                    "id": "system-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A mix of both",
+                    "helpText": null
+                  },
+                  {
+                    "id": "system-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I'd like advice",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "water",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Where will the water come from?",
+                  "options": [
+                    {
+                      "id": "water-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Mains supply",
+                      "helpText": null
+                    },
+                    {
+                      "id": "water-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rainwater harvesting",
+                      "helpText": null
+                    },
+                    {
+                      "id": "water-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Borehole",
+                      "helpText": null
+                    },
+                    {
+                      "id": "water-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the installer should know (areas to water, water supply, outdoor power, existing system, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Drip irrigation for borders and pots",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find an irrigation specialist near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Large-scale or commercial irrigation",
+          "helpText": "Sports pitches, landscapes, nurseries, farms",
+          "next": {
+            "id": "large",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of site is it?",
+            "options": [
+              {
+                "id": "large-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Sports pitch or golf course",
+                "helpText": null
+              },
+              {
+                "id": "large-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Commercial landscape",
+                "helpText": null
+              },
+              {
+                "id": "large-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Nursery or horticulture",
+                "helpText": null
+              },
+              {
+                "id": "large-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Agricultural",
+                "helpText": null
+              },
+              {
+                "id": "large-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "hectares",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Roughly how big is the area?",
+              "options": [
+                {
+                  "id": "hectares-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under 1 hectare",
+                  "helpText": null
+                },
+                {
+                  "id": "hectares-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1–5 hectares",
+                  "helpText": null
+                },
+                {
+                  "id": "hectares-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Over 5 hectares",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "water",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Where will the water come from?",
+                "options": [
+                  {
+                    "id": "water-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Mains supply",
+                    "helpText": null
+                  },
+                  {
+                    "id": "water-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rainwater harvesting",
+                    "helpText": null
+                  },
+                  {
+                    "id": "water-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Borehole",
+                    "helpText": null
+                  },
+                  {
+                    "id": "water-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I don't know",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the installer should know (areas to water, water supply, outdoor power, existing system, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Drip irrigation for borders and pots",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an irrigation specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Repair or service an existing system",
+          "helpText": null,
+          "next": {
+            "id": "repair",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What's the problem?",
+            "options": [
+              {
+                "id": "repair-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "System won't turn on",
+                "helpText": null
+              },
+              {
+                "id": "repair-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Leaks or burst pipes",
+                "helpText": null
+              },
+              {
+                "id": "repair-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Uneven coverage",
+                "helpText": null
+              },
+              {
+                "id": "repair-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Controller or timer fault",
+                "helpText": null
+              },
+              {
+                "id": "repair-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Seasonal service or winterising",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "existing",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of system is it?",
+              "options": [
+                {
+                  "id": "existing-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Drip irrigation",
+                  "helpText": null
+                },
+                {
+                  "id": "existing-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Sprinklers",
+                  "helpText": null
+                },
+                {
+                  "id": "existing-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Mixed",
+                  "helpText": null
+                },
+                {
+                  "id": "existing-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "I don't know",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include any details the installer should know (areas to water, water supply, outdoor power, existing system, etc.)",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Drip irrigation for borders and pots",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find an irrigation specialist near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 52,
+      "name": "Irrigation",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "garden-irrigation-installer": "garden",
+    "irrigation-contractor": "start",
+    "irrigation-engineer": "repair"
+  }
+}

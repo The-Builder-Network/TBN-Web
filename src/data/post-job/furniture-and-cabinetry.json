@@ -1,0 +1,1911 @@
+{
+  "questionTree": {
+    "id": "d37f8f1f-c5db-59c7-af62-f4eca0e5f1fc",
+    "name": "Furniture & Cabinetry",
+    "schema": {
+      "id": "2905",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What do you need?",
+      "options": [
+        {
+          "id": "8899",
+          "type": "StandardChoiceOption",
+          "formLabel": "I need furniture made (custom / bespoke)",
+          "helpText": null,
+          "next": {
+            "id": "2910",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What kind of furniture do you need made?",
+            "options": [
+              {
+                "id": "8910",
+                "type": "StandardChoiceOption",
+                "formLabel": "Custom kitchen units",
+                "helpText": null,
+                "next": {
+                  "id": "2911",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "How many kitchen units do you need making?",
+                  "options": [
+                    {
+                      "id": "8913",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1 - 5 units",
+                      "helpText": null
+                    },
+                    {
+                      "id": "8914",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "6 - 11 units",
+                      "helpText": null
+                    },
+                    {
+                      "id": "8915",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "12+ units",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the furniture maker should know (sizes, materials, finish, who supplies the furniture, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Fitted wardrobes in the main bedroom",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a furniture maker near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "id": "8911",
+                "type": "StandardChoiceOption",
+                "formLabel": "Custom storage",
+                "helpText": "E.g. Shelving, cupboards, wardrobes, chest of drawers, other storage",
+                "next": {
+                  "id": "2913",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What type of custom storage do you need?",
+                  "options": [
+                    {
+                      "id": "8916",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Shelving",
+                      "helpText": null
+                    },
+                    {
+                      "id": "8917",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Cupboards / cabinets",
+                      "helpText": null
+                    },
+                    {
+                      "id": "8918",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Wardrobes / chest of drawers",
+                      "helpText": null
+                    },
+                    {
+                      "id": "8919",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Other storage",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the furniture maker should know (sizes, materials, finish, who supplies the furniture, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Fitted wardrobes in the main bedroom",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a furniture maker near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "id": "8912",
+                "type": "StandardChoiceOption",
+                "formLabel": "Other custom furniture",
+                "helpText": "E.g. Tables, chairs, bed, other, or multiple items",
+                "next": {
+                  "id": "2914",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What do you need made?",
+                  "options": [
+                    {
+                      "id": "8920",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Tables or chairs",
+                      "helpText": null,
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Include any details the furniture maker should know (sizes, materials, finish, who supplies the furniture, etc.)",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Fitted wardrobes in the main bedroom",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a furniture maker near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": "8921",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Bed",
+                      "helpText": null,
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Include any details the furniture maker should know (sizes, materials, finish, who supplies the furniture, etc.)",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Fitted wardrobes in the main bedroom",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a furniture maker near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": "8922",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Several custom pieces",
+                      "helpText": null,
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Include any details the furniture maker should know (sizes, materials, finish, who supplies the furniture, etc.)",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Fitted wardrobes in the main bedroom",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a furniture maker near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": "8923",
+                      "type": "TextChoiceOption",
+                      "formLabel": "Other",
+                      "helpText": null,
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Include any details the furniture maker should know (sizes, materials, finish, who supplies the furniture, etc.)",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Fitted wardrobes in the main bedroom",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a furniture maker near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "placeholder": "Please describe"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "8900",
+          "type": "StandardChoiceOption",
+          "formLabel": "I need furniture assembled (Ikea, etc.)",
+          "helpText": null,
+          "next": {
+            "id": "WORK_FOR_QUESTION",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "Who is the work for?",
+            "options": [
+              {
+                "id": "WORK_FOR_QUESTION-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Home",
+                "helpText": null
+              },
+              {
+                "id": "WORK_FOR_QUESTION-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Rental property I own or manage",
+                "helpText": null
+              },
+              {
+                "id": "WORK_FOR_QUESTION-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Business or commercial premises",
+                "helpText": null
+              },
+              {
+                "id": "WORK_FOR_QUESTION-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Development or construction site",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "URGENCY_QUESTION",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "When do you need this done?",
+              "options": [
+                {
+                  "id": "URGENCY_QUESTION-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Emergency – as soon as possible",
+                  "helpText": null
+                },
+                {
+                  "id": "URGENCY_QUESTION-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Within 2 weeks",
+                  "helpText": null
+                },
+                {
+                  "id": "URGENCY_QUESTION-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Within 1–3 months",
+                  "helpText": null
+                },
+                {
+                  "id": "URGENCY_QUESTION-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flexible – I'm planning ahead",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "BUDGET_QUESTION",
+                "type": "SelectQuestion",
+                "required": false,
+                "formLabel": "What's your budget? (optional)",
+                "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                "options": [
+                  {
+                    "id": "BUDGET_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Under £500",
+                    "helpText": null
+                  },
+                  {
+                    "id": "BUDGET_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "£500 – £2,000",
+                    "helpText": null
+                  },
+                  {
+                    "id": "BUDGET_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "£2,000 – £10,000",
+                    "helpText": null
+                  },
+                  {
+                    "id": "BUDGET_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "£10,000 – £50,000",
+                    "helpText": null
+                  },
+                  {
+                    "id": "BUDGET_QUESTION-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Over £50,000",
+                    "helpText": null
+                  },
+                  {
+                    "id": "BUDGET_QUESTION-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not sure yet",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "DESCRIPTION_QUESTION",
+                  "type": "TextareaQuestion",
+                  "required": true,
+                  "formLabel": "Add a description to your job",
+                  "placeholder": "Include any details the furniture maker should know (sizes, materials, finish, who supplies the furniture, etc.)",
+                  "minLength": 20,
+                  "maxLength": 10000,
+                  "next": {
+                    "id": "TITLE_QUESTION",
+                    "type": "TitleQuestion",
+                    "required": true,
+                    "formLabel": "Give your job a headline",
+                    "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                    "placeholder": "E.g. Fitted wardrobes in the main bedroom",
+                    "maxLength": 70,
+                    "next": {
+                      "id": "ATTACHMENT_QUESTION",
+                      "type": "AttachmentQuestion",
+                      "required": false,
+                      "formLabel": "Would you like to add any photos or plans?",
+                      "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                      "next": {
+                        "id": "POSTCODE_QUESTION",
+                        "type": "PostalCodeQuestion",
+                        "required": true,
+                        "formLabel": "Postcode for the job",
+                        "helpText": "To find a furniture maker near you we need to know where you are based."
+                      }
+                    },
+                    "minLength": 10
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "8901",
+          "type": "StandardChoiceOption",
+          "formLabel": "I need furniture repaired",
+          "helpText": null,
+          "next": {
+            "id": "2919",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What best describes your repair job?",
+            "options": [
+              {
+                "id": "8924",
+                "type": "StandardChoiceOption",
+                "formLabel": "Simple furniture repair job",
+                "helpText": "A handyman could probably fix it (e.g. wobbly chairs, fix sliding door, repair small drawer of a cabinet)",
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the furniture maker should know (sizes, materials, finish, who supplies the furniture, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Fitted wardrobes in the main bedroom",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a furniture maker near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "id": "8925",
+                "type": "StandardChoiceOption",
+                "formLabel": "Larger furniture repair job",
+                "helpText": "I may need someone skilled in carpentry & joinery (e.g. make a new chair leg, repair solid oak dining table, refurbish built-in wardrobes)",
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the furniture maker should know (sizes, materials, finish, who supplies the furniture, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Fitted wardrobes in the main bedroom",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a furniture maker near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "2905-add1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Fitted wardrobes or built-in storage",
+          "helpText": null,
+          "next": {
+            "id": "fitted",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need fitted?",
+            "options": [
+              {
+                "id": "fitted-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fitted wardrobes",
+                "helpText": null
+              },
+              {
+                "id": "fitted-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Alcove or built-in units",
+                "helpText": null
+              },
+              {
+                "id": "fitted-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Home office furniture",
+                "helpText": null
+              },
+              {
+                "id": "fitted-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Under-stairs storage",
+                "helpText": null
+              },
+              {
+                "id": "fitted-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Media wall or TV unit",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "supply",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Who is supplying the furniture?",
+              "options": [
+                {
+                  "id": "supply-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Made to measure and fitted by the tradesperson",
+                  "helpText": null
+                },
+                {
+                  "id": "supply-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "I've bought it, fitting only",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "fittedRooms",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How many rooms?",
+                "options": [
+                  {
+                    "id": "fittedRooms-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1",
+                    "helpText": null
+                  },
+                  {
+                    "id": "fittedRooms-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2",
+                    "helpText": null
+                  },
+                  {
+                    "id": "fittedRooms-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "3 or more",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the furniture maker should know (sizes, materials, finish, who supplies the furniture, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Fitted wardrobes in the main bedroom",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a furniture maker near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "2905-add2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Restore antique or period furniture",
+          "helpText": null,
+          "next": {
+            "id": "restore",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What needs restoring?",
+            "options": [
+              {
+                "id": "restore-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Table or chairs",
+                "helpText": null
+              },
+              {
+                "id": "restore-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Cabinet, chest or drawers",
+                "helpText": null
+              },
+              {
+                "id": "restore-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Antique or heirloom piece",
+                "helpText": null
+              },
+              {
+                "id": "restore-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Several pieces",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "restoreWork",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "What work is needed?",
+              "helpText": "Please select all that apply",
+              "options": [
+                {
+                  "id": "restoreWork-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "French polishing",
+                  "helpText": null
+                },
+                {
+                  "id": "restoreWork-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Structural repairs (joints, legs)",
+                  "helpText": null
+                },
+                {
+                  "id": "restoreWork-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Veneer repairs",
+                  "helpText": null
+                },
+                {
+                  "id": "restoreWork-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Stripping and refinishing",
+                  "helpText": null
+                },
+                {
+                  "id": "restoreWork-5",
+                  "type": "TextChoiceOption",
+                  "formLabel": "Other",
+                  "helpText": null,
+                  "placeholder": "Please specify..."
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include any details the furniture maker should know (sizes, materials, finish, who supplies the furniture, etc.)",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Fitted wardrobes in the main bedroom",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a furniture maker near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 37,
+      "name": "Furniture & Cabinetry",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "bespoke-furniture-maker": "2910",
+    "cabinet-maker": "2910",
+    "fitted-furniture-installer": "fitted",
+    "furniture-restorer": "restore",
+    "wardrobe-installer": "fitted"
+  }
+}

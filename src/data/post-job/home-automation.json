@@ -1,0 +1,1262 @@
+{
+  "questionTree": {
+    "id": "59740b3d-aa92-5c30-a041-25593c20bd52",
+    "name": "Home Automation",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What would you like to automate?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Whole-home smart system",
+          "helpText": null,
+          "next": {
+            "id": "whole",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "Which systems should be included?",
+            "options": [
+              {
+                "id": "whole-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Lighting",
+                "helpText": null
+              },
+              {
+                "id": "whole-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Heating",
+                "helpText": null
+              },
+              {
+                "id": "whole-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Blinds and curtains",
+                "helpText": null
+              },
+              {
+                "id": "whole-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Audio and video",
+                "helpText": null
+              },
+              {
+                "id": "whole-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Security and cameras",
+                "helpText": null
+              },
+              {
+                "id": "whole-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Door entry",
+                "helpText": null
+              },
+              {
+                "id": "whole-7",
+                "type": "StandardChoiceOption",
+                "formLabel": "Wi-Fi and networking",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "stage",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What stage is the property at?",
+              "options": [
+                {
+                  "id": "stage-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "New build or full renovation (walls open)",
+                  "helpText": null
+                },
+                {
+                  "id": "stage-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Lived-in home, minimal disruption",
+                  "helpText": null
+                },
+                {
+                  "id": "stage-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Extension or single room project",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "platform",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Do you have a preferred platform?",
+                "options": [
+                  {
+                    "id": "platform-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Apple Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "platform-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Google Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "platform-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Amazon Alexa",
+                    "helpText": null
+                  },
+                  {
+                    "id": "platform-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Professional system (e.g. Control4, Loxone)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "platform-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No preference",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the installer should know (rooms involved, devices you already have, Wi-Fi coverage, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Smart lighting and heating for a 3-bed house",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a home automation installer near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Lighting",
+          "helpText": null,
+          "next": {
+            "id": "light",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What lighting work do you need?",
+            "options": [
+              {
+                "id": "light-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Smart bulbs and switches",
+                "helpText": null
+              },
+              {
+                "id": "light-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Smart dimmers and scenes",
+                "helpText": null
+              },
+              {
+                "id": "light-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Garden and outdoor lighting control",
+                "helpText": null
+              },
+              {
+                "id": "light-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Whole-house lighting control",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "rooms",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many rooms are involved?",
+              "options": [
+                {
+                  "id": "rooms-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1–2",
+                  "helpText": null
+                },
+                {
+                  "id": "rooms-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "3–5",
+                  "helpText": null
+                },
+                {
+                  "id": "rooms-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "6 or more",
+                  "helpText": null
+                },
+                {
+                  "id": "rooms-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "The whole property",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "platform",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Do you have a preferred platform?",
+                "options": [
+                  {
+                    "id": "platform-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Apple Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "platform-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Google Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "platform-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Amazon Alexa",
+                    "helpText": null
+                  },
+                  {
+                    "id": "platform-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Professional system (e.g. Control4, Loxone)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "platform-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No preference",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the installer should know (rooms involved, devices you already have, Wi-Fi coverage, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Smart lighting and heating for a 3-bed house",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a home automation installer near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Heating",
+          "helpText": null,
+          "next": {
+            "id": "heat",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What smart heating do you need?",
+            "options": [
+              {
+                "id": "heat-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Smart thermostat",
+                "helpText": null
+              },
+              {
+                "id": "heat-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Smart radiator valves (room by room)",
+                "helpText": null
+              },
+              {
+                "id": "heat-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Underfloor heating controls",
+                "helpText": null
+              },
+              {
+                "id": "heat-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Heat pump controls",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "heatSys",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What heats the property?",
+              "options": [
+                {
+                  "id": "heatSys-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Gas boiler",
+                  "helpText": null
+                },
+                {
+                  "id": "heatSys-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Oil boiler",
+                  "helpText": null
+                },
+                {
+                  "id": "heatSys-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Heat pump",
+                  "helpText": null
+                },
+                {
+                  "id": "heatSys-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Electric",
+                  "helpText": null
+                },
+                {
+                  "id": "heatSys-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "I don't know",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "platform",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Do you have a preferred platform?",
+                "options": [
+                  {
+                    "id": "platform-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Apple Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "platform-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Google Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "platform-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Amazon Alexa",
+                    "helpText": null
+                  },
+                  {
+                    "id": "platform-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Professional system (e.g. Control4, Loxone)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "platform-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No preference",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the installer should know (rooms involved, devices you already have, Wi-Fi coverage, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Smart lighting and heating for a 3-bed house",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a home automation installer near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Blinds and curtains",
+          "helpText": null,
+          "next": {
+            "id": "blinds",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What needs automating?",
+            "options": [
+              {
+                "id": "blinds-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Roller blinds",
+                "helpText": null
+              },
+              {
+                "id": "blinds-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Curtains",
+                "helpText": null
+              },
+              {
+                "id": "blinds-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Venetian blinds",
+                "helpText": null
+              },
+              {
+                "id": "blinds-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Roof or skylight blinds",
+                "helpText": null
+              },
+              {
+                "id": "blinds-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "External shutters or awnings",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "windows",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many windows?",
+              "options": [
+                {
+                  "id": "windows-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1–2",
+                  "helpText": null
+                },
+                {
+                  "id": "windows-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "3–5",
+                  "helpText": null
+                },
+                {
+                  "id": "windows-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "6–10",
+                  "helpText": null
+                },
+                {
+                  "id": "windows-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 10",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "blindSupply",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Do you need the blinds supplied?",
+                "options": [
+                  {
+                    "id": "blindSupply-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Supply and fit new motorised blinds",
+                    "helpText": null
+                  },
+                  {
+                    "id": "blindSupply-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Motorise my existing blinds",
+                    "helpText": null
+                  },
+                  {
+                    "id": "blindSupply-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I'd like advice",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the installer should know (rooms involved, devices you already have, Wi-Fi coverage, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Smart lighting and heating for a 3-bed house",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a home automation installer near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Security, doorbells and locks",
+          "helpText": null,
+          "next": {
+            "id": "sec",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What would you like installed?",
+            "options": [
+              {
+                "id": "sec-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Video doorbell",
+                "helpText": null
+              },
+              {
+                "id": "sec-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Smart locks",
+                "helpText": null
+              },
+              {
+                "id": "sec-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Cameras",
+                "helpText": null
+              },
+              {
+                "id": "sec-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Alarm with app control",
+                "helpText": null
+              },
+              {
+                "id": "sec-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Smart smoke and CO detectors",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "platform",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Do you have a preferred platform?",
+              "options": [
+                {
+                  "id": "platform-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Apple Home",
+                  "helpText": null
+                },
+                {
+                  "id": "platform-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Google Home",
+                  "helpText": null
+                },
+                {
+                  "id": "platform-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Amazon Alexa",
+                  "helpText": null
+                },
+                {
+                  "id": "platform-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Professional system (e.g. Control4, Loxone)",
+                  "helpText": null
+                },
+                {
+                  "id": "platform-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No preference",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include any details the installer should know (rooms involved, devices you already have, Wi-Fi coverage, etc.)",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Smart lighting and heating for a 3-bed house",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a home automation installer near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 48,
+      "name": "Home Automation",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "automated-blind-installer": "blinds",
+    "home-automation-engineer": "start",
+    "smart-heating-installer": "heat",
+    "smart-home-installer": "whole",
+    "smart-lighting-installer": "light"
+  }
+}

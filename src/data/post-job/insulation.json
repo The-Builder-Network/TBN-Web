@@ -1,224 +1,1889 @@
 {
   "questionTree": {
-    "id": "f94d3010-6e16-4515-a08d-8b5295bb15d5",
+    "id": "3a352a86-c08e-51c2-aaeb-410c15b29ccd",
     "name": "Insulation",
     "schema": {
-      "id": "2876",
+      "id": "start",
       "type": "SelectQuestion",
       "required": true,
-      "formLabel": "  What type of insulation do you want?",
+      "formLabel": "What type of insulation do you want?",
       "options": [
         {
-          "id": "8820",
+          "id": "start-1",
           "type": "StandardChoiceOption",
-          "formLabel": "Loft / roof insulation",
+          "formLabel": "Loft insulation",
+          "helpText": null,
           "next": {
-            "id": "2877",
-            "type": "TextareaQuestion",
+            "id": "loft",
+            "type": "SelectQuestion",
             "required": true,
-            "formLabel": "Add a description to your job",
-            "placeholder": "Include any details you think the tradesperson should know (approx. area size, timeframe, etc.)",
-            "minLength": 20,
-            "maxLength": 10000,
-            "next": {
-              "id": "TITLE_QUESTION",
-              "type": "TitleQuestion",
-              "required": true,
-              "formLabel": "Give your job a headline",
-              "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-              "placeholder": "E.g. Install insulation in living room floor/ceiling",
-              "maxLength": 70,
-              "next": {
-                "id": "3154",
-                "type": "AttachmentQuestion",
-                "required": false,
-                "formLabel": "Would you like to add any photos or plans?",
-                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                "next": {
-                  "id": "2882",
-                  "type": "PostalCodeQuestion",
-                  "required": true,
-                  "formLabel": "Postcode for the job",
-                  "helpText": "To find insulation installers near you we need to know where the job is."
-                }
+            "formLabel": "What's in the loft now?",
+            "options": [
+              {
+                "id": "loft-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "No insulation",
+                "helpText": null
               },
-              "minLength": 10
+              {
+                "id": "loft-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Some insulation that needs topping up",
+                "helpText": null
+              },
+              {
+                "id": "loft-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Old insulation that needs removing",
+                "helpText": null
+              },
+              {
+                "id": "loft-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "The loft is boarded",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "boarding",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Do you want the loft boarded for storage?",
+              "options": [
+                {
+                  "id": "boarding-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes",
+                  "helpText": null
+                },
+                {
+                  "id": "boarding-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "ptype",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "ptype-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "age",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Roughly when was the property built?",
+                  "options": [
+                    {
+                      "id": "age-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Before 1920",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1920–1990",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "After 1990",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the installer should know (current insulation, access to the loft or walls, damp issues, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Top up loft insulation in a semi-detached house",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find an insulation installer near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
             }
           }
         },
         {
-          "id": "8821",
+          "id": "start-2",
           "type": "StandardChoiceOption",
-          "formLabel": "Wall insulation",
+          "formLabel": "Roof insulation",
+          "helpText": "Pitched or flat roof, room in the roof",
           "next": {
-            "id": "2878",
+            "id": "roof",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of roof is it?",
+            "options": [
+              {
+                "id": "roof-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Pitched roof (insulate between rafters)",
+                "helpText": null
+              },
+              {
+                "id": "roof-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Room in the roof",
+                "helpText": null
+              },
+              {
+                "id": "roof-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Flat roof",
+                "helpText": null
+              },
+              {
+                "id": "roof-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Warm roof as part of re-roofing",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "ptype",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of property is it?",
+              "options": [
+                {
+                  "id": "ptype-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "ptype-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Semi-detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "ptype-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Terraced house",
+                  "helpText": null
+                },
+                {
+                  "id": "ptype-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Bungalow",
+                  "helpText": null
+                },
+                {
+                  "id": "ptype-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flat",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "age",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly when was the property built?",
+                "options": [
+                  {
+                    "id": "age-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Before 1920",
+                    "helpText": null
+                  },
+                  {
+                    "id": "age-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1920–1990",
+                    "helpText": null
+                  },
+                  {
+                    "id": "age-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "After 1990",
+                    "helpText": null
+                  },
+                  {
+                    "id": "age-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I don't know",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the installer should know (current insulation, access to the loft or walls, damp issues, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Top up loft insulation in a semi-detached house",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an insulation installer near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Cavity wall insulation",
+          "helpText": null,
+          "next": {
+            "id": "cavity",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "cavity-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Insulate empty cavity walls",
+                "helpText": null
+              },
+              {
+                "id": "cavity-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Remove and replace failed cavity insulation",
+                "helpText": null
+              },
+              {
+                "id": "cavity-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "A survey to check whether the walls are suitable",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "ptype",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of property is it?",
+              "options": [
+                {
+                  "id": "ptype-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "ptype-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Semi-detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "ptype-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Terraced house",
+                  "helpText": null
+                },
+                {
+                  "id": "ptype-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Bungalow",
+                  "helpText": null
+                },
+                {
+                  "id": "ptype-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flat",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "age",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly when was the property built?",
+                "options": [
+                  {
+                    "id": "age-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Before 1920",
+                    "helpText": null
+                  },
+                  {
+                    "id": "age-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1920–1990",
+                    "helpText": null
+                  },
+                  {
+                    "id": "age-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "After 1990",
+                    "helpText": null
+                  },
+                  {
+                    "id": "age-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I don't know",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the installer should know (current insulation, access to the loft or walls, damp issues, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Top up loft insulation in a semi-detached house",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an insulation installer near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "External wall insulation",
+          "helpText": null,
+          "next": {
+            "id": "ewi",
             "type": "SelectQuestion",
             "required": true,
             "formLabel": "How many walls need insulating?",
             "options": [
               {
-                "id": "8824",
+                "id": "ewi-1",
                 "type": "StandardChoiceOption",
                 "formLabel": "1 wall",
                 "helpText": null
               },
               {
-                "id": "8825",
+                "id": "ewi-2",
                 "type": "StandardChoiceOption",
                 "formLabel": "Several walls",
                 "helpText": null
               },
               {
-                "id": "8826",
+                "id": "ewi-3",
                 "type": "StandardChoiceOption",
                 "formLabel": "Whole house",
                 "helpText": null
               }
             ],
             "next": {
-              "id": "2880",
-              "type": "TextareaQuestion",
+              "id": "finish",
+              "type": "SelectQuestion",
               "required": true,
-              "formLabel": "Add a description to your job",
-              "placeholder": "Include any details you think the tradesperson should know (insulation type, timeframe, etc.)",
-              "minLength": 20,
-              "maxLength": 10000,
-              "next": {
-                "id": "TITLE_QUESTION",
-                "type": "TitleQuestion",
-                "required": true,
-                "formLabel": "Give your job a headline",
-                "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                "placeholder": "E.g. Install insulation in living room floor/ceiling",
-                "maxLength": 70,
-                "next": {
-                  "id": "3154",
-                  "type": "AttachmentQuestion",
-                  "required": false,
-                  "formLabel": "Would you like to add any photos or plans?",
-                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                  "next": {
-                    "id": "2882",
-                    "type": "PostalCodeQuestion",
-                    "required": true,
-                    "formLabel": "Postcode for the job",
-                    "helpText": "To find insulation installers near you we need to know where the job is."
-                  }
+              "formLabel": "What finish would you like?",
+              "options": [
+                {
+                  "id": "finish-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Render",
+                  "helpText": null
                 },
-                "minLength": 10
+                {
+                  "id": "finish-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Brick-effect",
+                  "helpText": null
+                },
+                {
+                  "id": "finish-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Cladding",
+                  "helpText": null
+                },
+                {
+                  "id": "finish-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not decided yet",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "ptype",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "ptype-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "age",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Roughly when was the property built?",
+                  "options": [
+                    {
+                      "id": "age-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Before 1920",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1920–1990",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "After 1990",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the installer should know (current insulation, access to the loft or walls, damp issues, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Top up loft insulation in a semi-detached house",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find an insulation installer near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
               }
             }
           }
         },
         {
-          "id": "8822",
+          "id": "start-5",
           "type": "StandardChoiceOption",
-          "formLabel": "Floor insulation",
+          "formLabel": "Internal wall insulation",
+          "helpText": null,
           "next": {
-            "id": "2879",
+            "id": "iwi",
             "type": "SelectQuestion",
             "required": true,
             "formLabel": "How many rooms need insulating?",
             "options": [
               {
-                "id": "8827",
+                "id": "iwi-1",
                 "type": "StandardChoiceOption",
-                "formLabel": "1 - 2 rooms",
+                "formLabel": "1 – 2 rooms",
                 "helpText": null
               },
               {
-                "id": "8828",
+                "id": "iwi-2",
                 "type": "StandardChoiceOption",
-                "formLabel": "3 - 4 rooms",
+                "formLabel": "3 – 4 rooms",
                 "helpText": null
               },
               {
-                "id": "8829",
+                "id": "iwi-3",
                 "type": "StandardChoiceOption",
                 "formLabel": "5+ rooms",
+                "helpText": null
+              },
+              {
+                "id": "iwi-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Whole house",
                 "helpText": null
               }
             ],
             "next": {
-              "id": "2880",
-              "type": "TextareaQuestion",
+              "id": "redecorate",
+              "type": "SelectQuestion",
               "required": true,
-              "formLabel": "Add a description to your job",
-              "placeholder": "Include any details you think the tradesperson should know (insulation type, timeframe, etc.)",
-              "minLength": 20,
-              "maxLength": 10000,
-              "next": {
-                "id": "TITLE_QUESTION",
-                "type": "TitleQuestion",
-                "required": true,
-                "formLabel": "Give your job a headline",
-                "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                "placeholder": "E.g. Install insulation in living room floor/ceiling",
-                "maxLength": 70,
-                "next": {
-                  "id": "3154",
-                  "type": "AttachmentQuestion",
-                  "required": false,
-                  "formLabel": "Would you like to add any photos or plans?",
-                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                  "next": {
-                    "id": "2882",
-                    "type": "PostalCodeQuestion",
-                    "required": true,
-                    "formLabel": "Postcode for the job",
-                    "helpText": "To find insulation installers near you we need to know where the job is."
-                  }
+              "formLabel": "What should be included?",
+              "options": [
+                {
+                  "id": "redecorate-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Insulation, plastering and decorating",
+                  "helpText": null
                 },
-                "minLength": 10
+                {
+                  "id": "redecorate-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Insulation and plastering",
+                  "helpText": null
+                },
+                {
+                  "id": "redecorate-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Insulation only",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "ptype",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "ptype-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "age",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Roughly when was the property built?",
+                  "options": [
+                    {
+                      "id": "age-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Before 1920",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1920–1990",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "After 1990",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the installer should know (current insulation, access to the loft or walls, damp issues, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Top up loft insulation in a semi-detached house",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find an insulation installer near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
               }
             }
           }
         },
         {
-          "id": "8823",
+          "id": "start-6",
           "type": "StandardChoiceOption",
-          "formLabel": "Other",
+          "formLabel": "Floor insulation",
+          "helpText": null,
           "next": {
-            "id": "2881",
-            "type": "TextareaQuestion",
+            "id": "floor",
+            "type": "SelectQuestion",
             "required": true,
-            "formLabel": "Describe your insulation job in detail",
-            "helpText": "Good descriptions attract good tradespeople. What type of insulation do you require and where? Include the dimensions of the areas that need insulating.",
-            "placeholder": "E.g. We want to install insulation above the cellar/under the living room floor. The cellar is partly crawl space 9mx3.5m...",
-            "minLength": 20,
-            "maxLength": 10000,
-            "next": {
-              "id": "TITLE_QUESTION",
-              "type": "TitleQuestion",
-              "required": true,
-              "formLabel": "Give your job a headline",
-              "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-              "placeholder": "E.g. Install insulation in living room floor/ceiling",
-              "maxLength": 70,
-              "next": {
-                "id": "3154",
-                "type": "AttachmentQuestion",
-                "required": false,
-                "formLabel": "Would you like to add any photos or plans?",
-                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                "next": {
-                  "id": "2882",
-                  "type": "PostalCodeQuestion",
-                  "required": true,
-                  "formLabel": "Postcode for the job",
-                  "helpText": "To find insulation installers near you we need to know where the job is."
-                }
+            "formLabel": "What type of floor is it?",
+            "options": [
+              {
+                "id": "floor-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Suspended timber floor",
+                "helpText": null
               },
-              "minLength": 10
+              {
+                "id": "floor-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Solid concrete floor",
+                "helpText": null
+              },
+              {
+                "id": "floor-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Floor above a garage or unheated space",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "floorRooms",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many rooms need insulating?",
+              "options": [
+                {
+                  "id": "floorRooms-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1 – 2 rooms",
+                  "helpText": null
+                },
+                {
+                  "id": "floorRooms-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "3 – 4 rooms",
+                  "helpText": null
+                },
+                {
+                  "id": "floorRooms-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "5+ rooms",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "ptype",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "ptype-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "age",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Roughly when was the property built?",
+                  "options": [
+                    {
+                      "id": "age-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Before 1920",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1920–1990",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "After 1990",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the installer should know (current insulation, access to the loft or walls, damp issues, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Top up loft insulation in a semi-detached house",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find an insulation installer near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-7",
+          "type": "StandardChoiceOption",
+          "formLabel": "Soundproofing",
+          "helpText": "Walls, floors or ceilings",
+          "next": {
+            "id": "acoustic",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "Where is the noise coming from?",
+            "options": [
+              {
+                "id": "acoustic-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Neighbours through a party wall",
+                "helpText": null
+              },
+              {
+                "id": "acoustic-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Floor or ceiling between flats",
+                "helpText": null
+              },
+              {
+                "id": "acoustic-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Between rooms in the house",
+                "helpText": null
+              },
+              {
+                "id": "acoustic-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Traffic or outside noise",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "surfaces",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many walls, floors or ceilings need treating?",
+              "options": [
+                {
+                  "id": "surfaces-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1",
+                  "helpText": null
+                },
+                {
+                  "id": "surfaces-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–3",
+                  "helpText": null
+                },
+                {
+                  "id": "surfaces-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "4 or more",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "ptype",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "ptype-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "ptype-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "age",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Roughly when was the property built?",
+                  "options": [
+                    {
+                      "id": "age-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Before 1920",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1920–1990",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "After 1990",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the installer should know (current insulation, access to the loft or walls, damp issues, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Top up loft insulation in a semi-detached house",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find an insulation installer near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
             }
           }
         }
       ]
     },
     "jobFunnel": {
-      "id": 400,
+      "id": 49,
       "name": "Insulation",
-      "type": "CATEGORY"
+      "type": "SERVICE"
     }
+  },
+  "tradeEntry": {
+    "acoustic-insulation-installer": "acoustic",
+    "cavity-wall-insulation-installer": "cavity",
+    "external-wall-insulation-installer": "ewi",
+    "internal-wall-insulation-installer": "iwi",
+    "loft-insulation-installer": "loft",
+    "roof-insulation-installer": "roof"
   }
 }

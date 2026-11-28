@@ -1,0 +1,1407 @@
+{
+  "questionTree": {
+    "id": "f528a082-2375-5c76-a473-70dd533ff707",
+    "name": "Interior Fit-Out",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What type of fit-out do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Office",
+          "helpText": null,
+          "next": {
+            "id": "office",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What does the office fit-out include?",
+            "options": [
+              {
+                "id": "office-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Partitions and meeting rooms",
+                "helpText": null
+              },
+              {
+                "id": "office-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ceilings and lighting",
+                "helpText": null
+              },
+              {
+                "id": "office-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Flooring",
+                "helpText": null
+              },
+              {
+                "id": "office-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mechanical and electrical",
+                "helpText": null
+              },
+              {
+                "id": "office-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Kitchen or breakout area",
+                "helpText": null
+              },
+              {
+                "id": "office-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Washrooms",
+                "helpText": null
+              },
+              {
+                "id": "office-7",
+                "type": "StandardChoiceOption",
+                "formLabel": "Furniture",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "condition",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What condition is the space in now?",
+              "options": [
+                {
+                  "id": "condition-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Shell and core (needs Cat A)",
+                  "helpText": null
+                },
+                {
+                  "id": "condition-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Cat A, needs a Cat B fit-out",
+                  "helpText": null
+                },
+                {
+                  "id": "condition-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Existing fit-out to refurbish",
+                  "helpText": null
+                },
+                {
+                  "id": "condition-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Strip-out and refit",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "area",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly how big is the space?",
+                "options": [
+                  {
+                    "id": "area-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Under 100m²",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "100–500m²",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "500–2,000m²",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Over 2,000m²",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "design",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have designs or drawings?",
+                  "options": [
+                    {
+                      "id": "design-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, a full design",
+                      "helpText": null
+                    },
+                    {
+                      "id": "design-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Concept only – need design and build",
+                      "helpText": null
+                    },
+                    {
+                      "id": "design-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No – need design and build",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the contractor should know (floor area, landlord requirements, programme, drawings, building access, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Cat B office fit-out, 400m² second floor",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a fit-out contractor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Shop or retail unit",
+          "helpText": null,
+          "next": {
+            "id": "retail",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of retail space is it?",
+            "options": [
+              {
+                "id": "retail-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "High street shop",
+                "helpText": null
+              },
+              {
+                "id": "retail-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Shopping centre unit",
+                "helpText": null
+              },
+              {
+                "id": "retail-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Concession",
+                "helpText": null
+              },
+              {
+                "id": "retail-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Showroom",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "condition",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What condition is the space in now?",
+              "options": [
+                {
+                  "id": "condition-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Shell and core (needs Cat A)",
+                  "helpText": null
+                },
+                {
+                  "id": "condition-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Cat A, needs a Cat B fit-out",
+                  "helpText": null
+                },
+                {
+                  "id": "condition-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Existing fit-out to refurbish",
+                  "helpText": null
+                },
+                {
+                  "id": "condition-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Strip-out and refit",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "area",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly how big is the space?",
+                "options": [
+                  {
+                    "id": "area-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Under 100m²",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "100–500m²",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "500–2,000m²",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Over 2,000m²",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "design",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have designs or drawings?",
+                  "options": [
+                    {
+                      "id": "design-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, a full design",
+                      "helpText": null
+                    },
+                    {
+                      "id": "design-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Concept only – need design and build",
+                      "helpText": null
+                    },
+                    {
+                      "id": "design-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No – need design and build",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the contractor should know (floor area, landlord requirements, programme, drawings, building access, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Cat B office fit-out, 400m² second floor",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a fit-out contractor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Restaurant, café or bar",
+          "helpText": null,
+          "next": {
+            "id": "rest",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of venue is it?",
+            "options": [
+              {
+                "id": "rest-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Restaurant",
+                "helpText": null
+              },
+              {
+                "id": "rest-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Café",
+                "helpText": null
+              },
+              {
+                "id": "rest-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bar or pub",
+                "helpText": null
+              },
+              {
+                "id": "rest-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Takeaway",
+                "helpText": null
+              },
+              {
+                "id": "rest-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Hotel restaurant",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "kitchen",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Does it need a commercial kitchen and extraction?",
+              "options": [
+                {
+                  "id": "kitchen-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes, a new kitchen and extraction",
+                  "helpText": null
+                },
+                {
+                  "id": "kitchen-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Upgrade the existing kitchen",
+                  "helpText": null
+                },
+                {
+                  "id": "kitchen-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "condition",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What condition is the space in now?",
+                "options": [
+                  {
+                    "id": "condition-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Shell and core (needs Cat A)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "condition-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Cat A, needs a Cat B fit-out",
+                    "helpText": null
+                  },
+                  {
+                    "id": "condition-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Existing fit-out to refurbish",
+                    "helpText": null
+                  },
+                  {
+                    "id": "condition-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Strip-out and refit",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "area",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Roughly how big is the space?",
+                  "options": [
+                    {
+                      "id": "area-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Under 100m²",
+                      "helpText": null
+                    },
+                    {
+                      "id": "area-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "100–500m²",
+                      "helpText": null
+                    },
+                    {
+                      "id": "area-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "500–2,000m²",
+                      "helpText": null
+                    },
+                    {
+                      "id": "area-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Over 2,000m²",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "design",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Do you have designs or drawings?",
+                    "options": [
+                      {
+                        "id": "design-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Yes, a full design",
+                        "helpText": null
+                      },
+                      {
+                        "id": "design-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Concept only – need design and build",
+                        "helpText": null
+                      },
+                      {
+                        "id": "design-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "No – need design and build",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "WORK_FOR_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Who is the work for?",
+                      "options": [
+                        {
+                          "id": "WORK_FOR_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Home",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Rental property I own or manage",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Business or commercial premises",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Development or construction site",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "URGENCY_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "When do you need this done?",
+                        "options": [
+                          {
+                            "id": "URGENCY_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Emergency – as soon as possible",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 2 weeks",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 1–3 months",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Flexible – I'm planning ahead",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "BUDGET_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": false,
+                          "formLabel": "What's your budget? (optional)",
+                          "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                          "options": [
+                            {
+                              "id": "BUDGET_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Under £500",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£500 – £2,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£2,000 – £10,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£10,000 – £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-5",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Over £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-6",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Not sure yet",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "DESCRIPTION_QUESTION",
+                            "type": "TextareaQuestion",
+                            "required": true,
+                            "formLabel": "Add a description to your job",
+                            "placeholder": "Include any details the contractor should know (floor area, landlord requirements, programme, drawings, building access, etc.)",
+                            "minLength": 20,
+                            "maxLength": 10000,
+                            "next": {
+                              "id": "TITLE_QUESTION",
+                              "type": "TitleQuestion",
+                              "required": true,
+                              "formLabel": "Give your job a headline",
+                              "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                              "placeholder": "E.g. Cat B office fit-out, 400m² second floor",
+                              "maxLength": 70,
+                              "next": {
+                                "id": "ATTACHMENT_QUESTION",
+                                "type": "AttachmentQuestion",
+                                "required": false,
+                                "formLabel": "Would you like to add any photos or plans?",
+                                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                "next": {
+                                  "id": "POSTCODE_QUESTION",
+                                  "type": "PostalCodeQuestion",
+                                  "required": true,
+                                  "formLabel": "Postcode for the job",
+                                  "helpText": "To find a fit-out contractor near you we need to know where you are based."
+                                }
+                              },
+                              "minLength": 10
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Shopfitting",
+          "helpText": "Counters, display units, store joinery",
+          "next": {
+            "id": "shopfit",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What shopfitting do you need?",
+            "options": [
+              {
+                "id": "shopfit-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Counters and tills",
+                "helpText": null
+              },
+              {
+                "id": "shopfit-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Display units and shelving",
+                "helpText": null
+              },
+              {
+                "id": "shopfit-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Shopfront",
+                "helpText": null
+              },
+              {
+                "id": "shopfit-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Full store shopfit",
+                "helpText": null
+              },
+              {
+                "id": "shopfit-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Roll-out across several stores",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "area",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Roughly how big is the space?",
+              "options": [
+                {
+                  "id": "area-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under 100m²",
+                  "helpText": null
+                },
+                {
+                  "id": "area-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "100–500m²",
+                  "helpText": null
+                },
+                {
+                  "id": "area-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "500–2,000m²",
+                  "helpText": null
+                },
+                {
+                  "id": "area-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Over 2,000m²",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "design",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Do you have designs or drawings?",
+                "options": [
+                  {
+                    "id": "design-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, a full design",
+                    "helpText": null
+                  },
+                  {
+                    "id": "design-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Concept only – need design and build",
+                    "helpText": null
+                  },
+                  {
+                    "id": "design-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No – need design and build",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the contractor should know (floor area, landlord requirements, programme, drawings, building access, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Cat B office fit-out, 400m² second floor",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a fit-out contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Other commercial space",
+          "helpText": "Clinic, gym, salon, education",
+          "next": {
+            "id": "comm",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of space is it?",
+            "options": [
+              {
+                "id": "comm-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Clinic or healthcare",
+                "helpText": null
+              },
+              {
+                "id": "comm-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Gym or leisure",
+                "helpText": null
+              },
+              {
+                "id": "comm-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Salon or spa",
+                "helpText": null
+              },
+              {
+                "id": "comm-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Education",
+                "helpText": null
+              },
+              {
+                "id": "comm-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "condition",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What condition is the space in now?",
+              "options": [
+                {
+                  "id": "condition-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Shell and core (needs Cat A)",
+                  "helpText": null
+                },
+                {
+                  "id": "condition-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Cat A, needs a Cat B fit-out",
+                  "helpText": null
+                },
+                {
+                  "id": "condition-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Existing fit-out to refurbish",
+                  "helpText": null
+                },
+                {
+                  "id": "condition-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Strip-out and refit",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "area",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly how big is the space?",
+                "options": [
+                  {
+                    "id": "area-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Under 100m²",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "100–500m²",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "500–2,000m²",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Over 2,000m²",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "design",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have designs or drawings?",
+                  "options": [
+                    {
+                      "id": "design-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, a full design",
+                      "helpText": null
+                    },
+                    {
+                      "id": "design-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Concept only – need design and build",
+                      "helpText": null
+                    },
+                    {
+                      "id": "design-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No – need design and build",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the contractor should know (floor area, landlord requirements, programme, drawings, building access, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Cat B office fit-out, 400m² second floor",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a fit-out contractor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 51,
+      "name": "Interior Fit-Out",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "commercial-fit-out-contractor": "start",
+    "office-fit-out-contractor": "office",
+    "restaurant-fit-out-contractor": "rest",
+    "retail-fit-out-contractor": "retail",
+    "shopfitting-contractor": "shopfit"
+  }
+}

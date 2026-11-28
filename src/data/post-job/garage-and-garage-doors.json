@@ -1,0 +1,1182 @@
+{
+  "questionTree": {
+    "id": "8b0943f0-3d07-545d-a180-15ca721b6dca",
+    "name": "Garage & Garage Doors",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What do you need help with?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Build a new garage",
+          "helpText": null,
+          "next": {
+            "id": "build",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of garage do you want?",
+            "options": [
+              {
+                "id": "build-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Single detached",
+                "helpText": null
+              },
+              {
+                "id": "build-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Double detached",
+                "helpText": null
+              },
+              {
+                "id": "build-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Attached to the house",
+                "helpText": null
+              },
+              {
+                "id": "build-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Sectional or prefab garage",
+                "helpText": null
+              },
+              {
+                "id": "build-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Carport",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "planning",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Is planning permission sorted?",
+              "options": [
+                {
+                  "id": "planning-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes, permission granted",
+                  "helpText": null
+                },
+                {
+                  "id": "planning-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Permitted development, no application needed",
+                  "helpText": null
+                },
+                {
+                  "id": "planning-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not yet",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "drawings",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Do you have drawings or plans?",
+                "options": [
+                  {
+                    "id": "drawings-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, full drawings",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, sketches or outline plans",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No, I need them prepared",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not needed for this job",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (garage size, door type, what you'd like done, planning or plans in place, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Convert integral garage into a home office",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a garage specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Convert a garage",
+          "helpText": null,
+          "next": {
+            "id": "convert",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What will the garage become?",
+            "options": [
+              {
+                "id": "convert-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bedroom, office or living room",
+                "helpText": null
+              },
+              {
+                "id": "convert-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Kitchen or utility room",
+                "helpText": null
+              },
+              {
+                "id": "convert-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Self-contained annexe",
+                "helpText": null
+              },
+              {
+                "id": "convert-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Gym or hobby room",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "attached",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How is the garage connected to the house?",
+              "options": [
+                {
+                  "id": "attached-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Integral (inside the house footprint)",
+                  "helpText": null
+                },
+                {
+                  "id": "attached-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Attached to the side",
+                  "helpText": null
+                },
+                {
+                  "id": "attached-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Detached",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "drawings",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Do you have drawings or plans?",
+                "options": [
+                  {
+                    "id": "drawings-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, full drawings",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, sketches or outline plans",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No, I need them prepared",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not needed for this job",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (garage size, door type, what you'd like done, planning or plans in place, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Convert integral garage into a home office",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a garage specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "A new garage door",
+          "helpText": null,
+          "next": {
+            "id": "door",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "door-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "A new door in a new opening",
+                "helpText": null
+              },
+              {
+                "id": "door-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Replace an existing door",
+                "helpText": null
+              },
+              {
+                "id": "door-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Automate an existing door",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "doorType",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of garage door?",
+              "options": [
+                {
+                  "id": "doorType-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Up and over",
+                  "helpText": null
+                },
+                {
+                  "id": "doorType-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Sectional",
+                  "helpText": null
+                },
+                {
+                  "id": "doorType-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Roller",
+                  "helpText": null
+                },
+                {
+                  "id": "doorType-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Side-hinged",
+                  "helpText": null
+                },
+                {
+                  "id": "doorType-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Happy for the installer to advise",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "doorSize",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What size is the opening?",
+                "options": [
+                  {
+                    "id": "doorSize-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Single",
+                    "helpText": null
+                  },
+                  {
+                    "id": "doorSize-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Double",
+                    "helpText": null
+                  },
+                  {
+                    "id": "doorSize-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Non-standard or I don't know",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the specialist should know (garage size, door type, what you'd like done, planning or plans in place, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Convert integral garage into a home office",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a garage specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Repair a garage door",
+          "helpText": null,
+          "next": {
+            "id": "repair",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What's the problem?",
+            "options": [
+              {
+                "id": "repair-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Door won't open or close",
+                "helpText": null
+              },
+              {
+                "id": "repair-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Broken spring or cable",
+                "helpText": null
+              },
+              {
+                "id": "repair-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Motor or remote not working",
+                "helpText": null
+              },
+              {
+                "id": "repair-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Damaged panels",
+                "helpText": null
+              },
+              {
+                "id": "repair-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Noisy or stiff",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "repairType",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of garage door is it?",
+              "options": [
+                {
+                  "id": "repairType-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Up and over",
+                  "helpText": null
+                },
+                {
+                  "id": "repairType-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Sectional",
+                  "helpText": null
+                },
+                {
+                  "id": "repairType-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Roller",
+                  "helpText": null
+                },
+                {
+                  "id": "repairType-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Side-hinged",
+                  "helpText": null
+                },
+                {
+                  "id": "repairType-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "I don't know",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include any details the specialist should know (garage size, door type, what you'd like done, planning or plans in place, etc.)",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Convert integral garage into a home office",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a garage specialist near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Roller shutters",
+          "helpText": null,
+          "next": {
+            "id": "shutter",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "Where is the roller shutter for?",
+            "options": [
+              {
+                "id": "shutter-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Garage",
+                "helpText": null
+              },
+              {
+                "id": "shutter-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Shopfront",
+                "helpText": null
+              },
+              {
+                "id": "shutter-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Warehouse or industrial door",
+                "helpText": null
+              },
+              {
+                "id": "shutter-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Window security",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "shutterWork",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What do you need?",
+              "options": [
+                {
+                  "id": "shutterWork-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "New installation",
+                  "helpText": null
+                },
+                {
+                  "id": "shutterWork-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Repair",
+                  "helpText": null
+                },
+                {
+                  "id": "shutterWork-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Service",
+                  "helpText": null
+                },
+                {
+                  "id": "shutterWork-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Motorise an existing shutter",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include any details the specialist should know (garage size, door type, what you'd like done, planning or plans in place, etc.)",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Convert integral garage into a home office",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a garage specialist near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 38,
+      "name": "Garage & Garage Doors",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "garage-builder": "build",
+    "garage-conversion-contractor": "convert",
+    "garage-door-installer": "door",
+    "garage-door-repairer": "repair",
+    "roller-shutter-installer": "shutter"
+  }
+}

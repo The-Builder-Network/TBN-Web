@@ -1,0 +1,1327 @@
+{
+  "questionTree": {
+    "id": "4a4d133b-0565-577e-a373-8562d6899a84",
+    "name": "Groundworker",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What groundwork do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Foundations",
+          "helpText": "For an extension, new build, outbuilding or garage",
+          "next": {
+            "id": "fnd",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you want foundations for?",
+            "options": [
+              {
+                "id": "fnd-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New house",
+                "helpText": null
+              },
+              {
+                "id": "fnd-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "House extension",
+                "helpText": null
+              },
+              {
+                "id": "fnd-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Outbuilding or garage",
+                "helpText": null
+              },
+              {
+                "id": "fnd-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Garden room or shed",
+                "helpText": null
+              },
+              {
+                "id": "fnd-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "fndDesign",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Have the foundations been designed?",
+              "options": [
+                {
+                  "id": "fndDesign-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes, engineer's drawings are available",
+                  "helpText": null
+                },
+                {
+                  "id": "fndDesign-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No, I need help with the design",
+                  "helpText": null
+                },
+                {
+                  "id": "fndDesign-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not needed for a small structure",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "access",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Is there access for a mini digger?",
+                "options": [
+                  {
+                    "id": "access-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Restricted access",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No – hand digging only",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I don't know",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "spoil",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Will excavated soil need taking away?",
+                  "options": [
+                    {
+                      "id": "spoil-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes",
+                      "helpText": null
+                    },
+                    {
+                      "id": "spoil-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No – it can stay on site",
+                      "helpText": null
+                    },
+                    {
+                      "id": "spoil-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the groundworker should know (what's being built, ground conditions, access, drawings, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Foundations for a single storey extension",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a groundworker near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Drainage and pipework",
+          "helpText": "Digging trenches and laying new pipes or drains",
+          "next": {
+            "id": "drain",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What drainage work is involved?",
+            "options": [
+              {
+                "id": "drain-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New drainage run",
+                "helpText": null
+              },
+              {
+                "id": "drain-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Connection to the main sewer",
+                "helpText": null
+              },
+              {
+                "id": "drain-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Soakaway",
+                "helpText": null
+              },
+              {
+                "id": "drain-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Land drainage",
+                "helpText": null
+              },
+              {
+                "id": "drain-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Replace damaged drains",
+                "helpText": null
+              },
+              {
+                "id": "drain-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "access",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Is there access for a mini digger?",
+              "options": [
+                {
+                  "id": "access-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes",
+                  "helpText": null
+                },
+                {
+                  "id": "access-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Restricted access",
+                  "helpText": null
+                },
+                {
+                  "id": "access-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No – hand digging only",
+                  "helpText": null
+                },
+                {
+                  "id": "access-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "I don't know",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "spoil",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Will excavated soil need taking away?",
+                "options": [
+                  {
+                    "id": "spoil-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "spoil-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No – it can stay on site",
+                    "helpText": null
+                  },
+                  {
+                    "id": "spoil-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I don't know",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the groundworker should know (what's being built, ground conditions, access, drawings, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Foundations for a single storey extension",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a groundworker near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Kerbs, edging and channels",
+          "helpText": null,
+          "next": {
+            "id": "kerb",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What kerbing or edging do you need?",
+            "options": [
+              {
+                "id": "kerb-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New kerbs to a driveway or road",
+                "helpText": null
+              },
+              {
+                "id": "kerb-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Garden or path edging",
+                "helpText": null
+              },
+              {
+                "id": "kerb-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Dropped kerb",
+                "helpText": null
+              },
+              {
+                "id": "kerb-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Replace damaged kerbs",
+                "helpText": null
+              },
+              {
+                "id": "kerb-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Drainage channels",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "kerbLength",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Roughly how many metres?",
+              "options": [
+                {
+                  "id": "kerbLength-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Up to 10m",
+                  "helpText": null
+                },
+                {
+                  "id": "kerbLength-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "10–50m",
+                  "helpText": null
+                },
+                {
+                  "id": "kerbLength-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Over 50m",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "access",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Is there access for a mini digger?",
+                "options": [
+                  {
+                    "id": "access-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Restricted access",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No – hand digging only",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I don't know",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "spoil",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Will excavated soil need taking away?",
+                  "options": [
+                    {
+                      "id": "spoil-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes",
+                      "helpText": null
+                    },
+                    {
+                      "id": "spoil-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No – it can stay on site",
+                      "helpText": null
+                    },
+                    {
+                      "id": "spoil-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the groundworker should know (what's being built, ground conditions, access, drawings, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Foundations for a single storey extension",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a groundworker near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Site preparation and levelling",
+          "helpText": null,
+          "next": {
+            "id": "siteprep",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What does the site need?",
+            "options": [
+              {
+                "id": "siteprep-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Clearance and topsoil strip",
+                "helpText": null
+              },
+              {
+                "id": "siteprep-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Levelling and grading",
+                "helpText": null
+              },
+              {
+                "id": "siteprep-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Sub-base installation",
+                "helpText": null
+              },
+              {
+                "id": "siteprep-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Setting out for a build",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "siteSize",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How big is the site?",
+              "options": [
+                {
+                  "id": "siteSize-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Garden or small plot",
+                  "helpText": null
+                },
+                {
+                  "id": "siteSize-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Single house plot",
+                  "helpText": null
+                },
+                {
+                  "id": "siteSize-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Several plots or a commercial site",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "access",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Is there access for a mini digger?",
+                "options": [
+                  {
+                    "id": "access-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Restricted access",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No – hand digging only",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I don't know",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "spoil",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Will excavated soil need taking away?",
+                  "options": [
+                    {
+                      "id": "spoil-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes",
+                      "helpText": null
+                    },
+                    {
+                      "id": "spoil-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No – it can stay on site",
+                      "helpText": null
+                    },
+                    {
+                      "id": "spoil-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the groundworker should know (what's being built, ground conditions, access, drawings, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Foundations for a single storey extension",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a groundworker near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Garden earthworks",
+          "helpText": "Levelling, ponds, excavating for patios",
+          "next": {
+            "id": "earth",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What earthworks do you need?",
+            "options": [
+              {
+                "id": "earth-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Level a garden or lawn",
+                "helpText": null
+              },
+              {
+                "id": "earth-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Dig out for a pond or pool",
+                "helpText": null
+              },
+              {
+                "id": "earth-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Excavate for a patio or driveway",
+                "helpText": null
+              },
+              {
+                "id": "earth-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Dig out a basement or lower a floor",
+                "helpText": null
+              },
+              {
+                "id": "earth-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "access",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Is there access for a mini digger?",
+              "options": [
+                {
+                  "id": "access-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes",
+                  "helpText": null
+                },
+                {
+                  "id": "access-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Restricted access",
+                  "helpText": null
+                },
+                {
+                  "id": "access-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No – hand digging only",
+                  "helpText": null
+                },
+                {
+                  "id": "access-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "I don't know",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "spoil",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Will excavated soil need taking away?",
+                "options": [
+                  {
+                    "id": "spoil-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "spoil-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No – it can stay on site",
+                    "helpText": null
+                  },
+                  {
+                    "id": "spoil-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I don't know",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the groundworker should know (what's being built, ground conditions, access, drawings, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Foundations for a single storey extension",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a groundworker near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 42,
+      "name": "Groundworker",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "drainage-groundworker": "drain",
+    "foundation-groundworker": "fnd",
+    "general-groundworker": "start",
+    "kerb-and-edging-groundworker": "kerb",
+    "site-preparation-contractor": "siteprep"
+  }
+}

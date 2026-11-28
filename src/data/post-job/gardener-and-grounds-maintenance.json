@@ -1,0 +1,1073 @@
+{
+  "questionTree": {
+    "id": "f9812369-eeca-54f3-ad03-408d840c9bc3",
+    "name": "Gardener & Grounds Maintenance",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What do you need a gardener for?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "General gardening",
+          "helpText": "Lawn mowing, weeding, pruning, planting, tidying",
+          "next": {
+            "id": "3070",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "Which of the following best describes your gardening job?",
+            "options": [
+              {
+                "id": "9195",
+                "type": "StandardChoiceOption",
+                "formLabel": "One-off small gardening job",
+                "helpText": "E.g. lawn mowing, planting a shrub"
+              },
+              {
+                "id": "9196",
+                "type": "StandardChoiceOption",
+                "formLabel": "One-off large gardening job",
+                "helpText": "E.g. garden clearing, pruning of 5 trees"
+              },
+              {
+                "id": "9197",
+                "type": "StandardChoiceOption",
+                "formLabel": "Small ongoing garden maintenance",
+                "helpText": "E.g. recurrent lawnmowing, periodic weeding"
+              },
+              {
+                "id": "9198",
+                "type": "StandardChoiceOption",
+                "formLabel": "Large ongoing garden maintenance",
+                "helpText": "E.g. repeated garden clearing, pruning, very large lawn mowing"
+              }
+            ],
+            "next": {
+              "id": "3072",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "Please select the tasks you need completing",
+              "options": [
+                {
+                  "id": "9202",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Lawn mowing",
+                  "helpText": null
+                },
+                {
+                  "id": "9203",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Patio/Decking cleaning",
+                  "helpText": null
+                },
+                {
+                  "id": "9204",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Weeding",
+                  "helpText": null
+                },
+                {
+                  "id": "9205",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Pruning",
+                  "helpText": null
+                },
+                {
+                  "id": "9206",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Planting/removing plants",
+                  "helpText": null
+                },
+                {
+                  "id": "9207",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Garden clearing",
+                  "helpText": null
+                },
+                {
+                  "id": "9362",
+                  "type": "TextChoiceOption",
+                  "formLabel": "Other",
+                  "helpText": null,
+                  "placeholder": "Please specify"
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include any details the gardener should know (size of the garden, what needs doing, access, green waste, etc.)",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Fortnightly lawn mowing and weeding",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a gardener near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Hedge cutting",
+          "helpText": "Trimming, cutting back or removing hedges",
+          "next": {
+            "id": "hedge",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What hedge work do you need?",
+            "options": [
+              {
+                "id": "hedge-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Trim and shape",
+                "helpText": null
+              },
+              {
+                "id": "hedge-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Cut back an overgrown hedge",
+                "helpText": null
+              },
+              {
+                "id": "hedge-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Reduce the height",
+                "helpText": null
+              },
+              {
+                "id": "hedge-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Remove a hedge (including roots)",
+                "helpText": null
+              },
+              {
+                "id": "hedge-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Plant a new hedge",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "hedgeLength",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Roughly how long is the hedge?",
+              "options": [
+                {
+                  "id": "hedgeLength-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Up to 10m",
+                  "helpText": null
+                },
+                {
+                  "id": "hedgeLength-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "10–30m",
+                  "helpText": null
+                },
+                {
+                  "id": "hedgeLength-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Over 30m",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "hedgeHeight",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How tall is the hedge?",
+                "options": [
+                  {
+                    "id": "hedgeHeight-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Under 2m",
+                    "helpText": null
+                  },
+                  {
+                    "id": "hedgeHeight-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–4m",
+                    "helpText": null
+                  },
+                  {
+                    "id": "hedgeHeight-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Over 4m",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "waste",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you need the cuttings taken away?",
+                  "options": [
+                    {
+                      "id": "waste-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, please remove all green waste",
+                      "helpText": null
+                    },
+                    {
+                      "id": "waste-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, I'll deal with them",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the gardener should know (size of the garden, what needs doing, access, green waste, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Fortnightly lawn mowing and weeding",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a gardener near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Lawn care",
+          "helpText": "Mowing, scarifying, feeding, moss control",
+          "next": {
+            "id": "lawn",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What lawn care do you need?",
+            "options": [
+              {
+                "id": "lawn-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Regular mowing",
+                "helpText": null
+              },
+              {
+                "id": "lawn-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Scarifying",
+                "helpText": null
+              },
+              {
+                "id": "lawn-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Aeration",
+                "helpText": null
+              },
+              {
+                "id": "lawn-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Feed and weed treatment",
+                "helpText": null
+              },
+              {
+                "id": "lawn-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Moss control",
+                "helpText": null
+              },
+              {
+                "id": "lawn-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Overseeding or repairing patches",
+                "helpText": null
+              },
+              {
+                "id": "lawn-7",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "lawnSize",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How large is the lawn?",
+              "options": [
+                {
+                  "id": "lawnSize-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small",
+                  "helpText": "Up to 50m²"
+                },
+                {
+                  "id": "lawnSize-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Medium",
+                  "helpText": "50m² – 100m²"
+                },
+                {
+                  "id": "lawnSize-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large",
+                  "helpText": "Over 100m²"
+                }
+              ],
+              "next": {
+                "id": "frequency",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How often do you need this done?",
+                "options": [
+                  {
+                    "id": "frequency-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "One-off",
+                    "helpText": null
+                  },
+                  {
+                    "id": "frequency-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Weekly",
+                    "helpText": null
+                  },
+                  {
+                    "id": "frequency-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Fortnightly",
+                    "helpText": null
+                  },
+                  {
+                    "id": "frequency-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Monthly",
+                    "helpText": null
+                  },
+                  {
+                    "id": "frequency-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Seasonally",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the gardener should know (size of the garden, what needs doing, access, green waste, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Fortnightly lawn mowing and weeding",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a gardener near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Grounds maintenance",
+          "helpText": "Commercial sites, estates, communal grounds",
+          "next": {
+            "id": "grounds",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of site needs maintaining?",
+            "options": [
+              {
+                "id": "grounds-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Business or commercial premises",
+                "helpText": null
+              },
+              {
+                "id": "grounds-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Residential estate or communal grounds",
+                "helpText": null
+              },
+              {
+                "id": "grounds-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "School or public building",
+                "helpText": null
+              },
+              {
+                "id": "grounds-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Sports ground or playing fields",
+                "helpText": null
+              },
+              {
+                "id": "grounds-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "groundsTasks",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "Which tasks are needed?",
+              "options": [
+                {
+                  "id": "groundsTasks-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Grass cutting",
+                  "helpText": null
+                },
+                {
+                  "id": "groundsTasks-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Hedge and shrub maintenance",
+                  "helpText": null
+                },
+                {
+                  "id": "groundsTasks-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Weed control",
+                  "helpText": null
+                },
+                {
+                  "id": "groundsTasks-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Leaf clearance",
+                  "helpText": null
+                },
+                {
+                  "id": "groundsTasks-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Litter picking",
+                  "helpText": null
+                },
+                {
+                  "id": "groundsTasks-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Winter gritting",
+                  "helpText": null
+                },
+                {
+                  "id": "groundsTasks-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Planting and bed maintenance",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "groundsArea",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly how big is the site?",
+                "options": [
+                  {
+                    "id": "groundsArea-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Under half an acre",
+                    "helpText": null
+                  },
+                  {
+                    "id": "groundsArea-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Half an acre to 2 acres",
+                    "helpText": null
+                  },
+                  {
+                    "id": "groundsArea-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–5 acres",
+                    "helpText": null
+                  },
+                  {
+                    "id": "groundsArea-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Over 5 acres",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "contract",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What kind of arrangement are you looking for?",
+                  "options": [
+                    {
+                      "id": "contract-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "One-off visit",
+                      "helpText": null
+                    },
+                    {
+                      "id": "contract-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Regular maintenance contract",
+                      "helpText": null
+                    },
+                    {
+                      "id": "contract-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Seasonal programme",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the gardener should know (size of the garden, what needs doing, access, green waste, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Fortnightly lawn mowing and weeding",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a gardener near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 39,
+      "name": "Gardener & Grounds Maintenance",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "garden-maintenance-contractor": "3070",
+    "gardener": "start",
+    "grounds-maintenance-contractor": "grounds",
+    "hedge-cutting-specialist": "hedge",
+    "lawn-care-specialist": "lawn"
+  }
+}

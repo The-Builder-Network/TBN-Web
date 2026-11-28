@@ -1,0 +1,1118 @@
+{
+  "questionTree": {
+    "id": "f741658d-5b57-56e6-ad4d-3d1a2c1e9e13",
+    "name": "Interior Designer",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What kind of space needs designing?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "A home",
+          "helpText": null,
+          "next": {
+            "id": "res",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "Which rooms are involved?",
+            "options": [
+              {
+                "id": "res-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Living room",
+                "helpText": null
+              },
+              {
+                "id": "res-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Kitchen",
+                "helpText": null
+              },
+              {
+                "id": "res-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bedroom(s)",
+                "helpText": null
+              },
+              {
+                "id": "res-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bathroom(s)",
+                "helpText": null
+              },
+              {
+                "id": "res-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Whole home",
+                "helpText": null
+              },
+              {
+                "id": "res-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "scope",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What level of service do you need?",
+              "options": [
+                {
+                  "id": "scope-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Consultation or advice session",
+                  "helpText": null
+                },
+                {
+                  "id": "scope-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Design concept and mood boards",
+                  "helpText": null
+                },
+                {
+                  "id": "scope-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full design with drawings and specifications",
+                  "helpText": null
+                },
+                {
+                  "id": "scope-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full design, sourcing and project management",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "stage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "stage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Just starting to plan",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Building work is planned",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Building work is under way",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Building work is finished, needs furnishing",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the designer should know (the look you want, rooms involved, timescales, inspiration, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Interior design for a 3-bed Victorian terrace",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an interior designer near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Office or workplace",
+          "helpText": null,
+          "next": {
+            "id": "comm",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of workplace is it?",
+            "options": [
+              {
+                "id": "comm-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Office",
+                "helpText": null
+              },
+              {
+                "id": "comm-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Co-working space",
+                "helpText": null
+              },
+              {
+                "id": "comm-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Clinic or healthcare",
+                "helpText": null
+              },
+              {
+                "id": "comm-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Education",
+                "helpText": null
+              },
+              {
+                "id": "comm-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "size",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Roughly how big is the space?",
+              "options": [
+                {
+                  "id": "size-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under 100m²",
+                  "helpText": null
+                },
+                {
+                  "id": "size-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "100–500m²",
+                  "helpText": null
+                },
+                {
+                  "id": "size-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "500–2,000m²",
+                  "helpText": null
+                },
+                {
+                  "id": "size-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Over 2,000m²",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "scope",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What level of service do you need?",
+                "options": [
+                  {
+                    "id": "scope-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Consultation or advice session",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scope-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design concept and mood boards",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scope-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Full design with drawings and specifications",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scope-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Full design, sourcing and project management",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "stage",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What stage is the project at?",
+                  "options": [
+                    {
+                      "id": "stage-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Just starting to plan",
+                      "helpText": null
+                    },
+                    {
+                      "id": "stage-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Building work is planned",
+                      "helpText": null
+                    },
+                    {
+                      "id": "stage-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Building work is under way",
+                      "helpText": null
+                    },
+                    {
+                      "id": "stage-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Building work is finished, needs furnishing",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the designer should know (the look you want, rooms involved, timescales, inspiration, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Interior design for a 3-bed Victorian terrace",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find an interior designer near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Restaurant, bar or hotel",
+          "helpText": null,
+          "next": {
+            "id": "hosp",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of venue is it?",
+            "options": [
+              {
+                "id": "hosp-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Restaurant or café",
+                "helpText": null
+              },
+              {
+                "id": "hosp-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bar or pub",
+                "helpText": null
+              },
+              {
+                "id": "hosp-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Hotel",
+                "helpText": null
+              },
+              {
+                "id": "hosp-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Holiday let or serviced apartment",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "size",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Roughly how big is the space?",
+              "options": [
+                {
+                  "id": "size-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under 100m²",
+                  "helpText": null
+                },
+                {
+                  "id": "size-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "100–500m²",
+                  "helpText": null
+                },
+                {
+                  "id": "size-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "500–2,000m²",
+                  "helpText": null
+                },
+                {
+                  "id": "size-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Over 2,000m²",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "scope",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What level of service do you need?",
+                "options": [
+                  {
+                    "id": "scope-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Consultation or advice session",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scope-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design concept and mood boards",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scope-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Full design with drawings and specifications",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scope-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Full design, sourcing and project management",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "stage",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What stage is the project at?",
+                  "options": [
+                    {
+                      "id": "stage-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Just starting to plan",
+                      "helpText": null
+                    },
+                    {
+                      "id": "stage-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Building work is planned",
+                      "helpText": null
+                    },
+                    {
+                      "id": "stage-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Building work is under way",
+                      "helpText": null
+                    },
+                    {
+                      "id": "stage-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Building work is finished, needs furnishing",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the designer should know (the look you want, rooms involved, timescales, inspiration, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Interior design for a 3-bed Victorian terrace",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find an interior designer near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Shop or showroom",
+          "helpText": null,
+          "next": {
+            "id": "retail",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of retail space is it?",
+            "options": [
+              {
+                "id": "retail-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Single shop",
+                "helpText": null
+              },
+              {
+                "id": "retail-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Concession or pop-up",
+                "helpText": null
+              },
+              {
+                "id": "retail-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Showroom",
+                "helpText": null
+              },
+              {
+                "id": "retail-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Several stores (roll-out)",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "size",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Roughly how big is the space?",
+              "options": [
+                {
+                  "id": "size-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under 100m²",
+                  "helpText": null
+                },
+                {
+                  "id": "size-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "100–500m²",
+                  "helpText": null
+                },
+                {
+                  "id": "size-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "500–2,000m²",
+                  "helpText": null
+                },
+                {
+                  "id": "size-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Over 2,000m²",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "scope",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What level of service do you need?",
+                "options": [
+                  {
+                    "id": "scope-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Consultation or advice session",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scope-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design concept and mood boards",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scope-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Full design with drawings and specifications",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scope-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Full design, sourcing and project management",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "stage",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What stage is the project at?",
+                  "options": [
+                    {
+                      "id": "stage-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Just starting to plan",
+                      "helpText": null
+                    },
+                    {
+                      "id": "stage-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Building work is planned",
+                      "helpText": null
+                    },
+                    {
+                      "id": "stage-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Building work is under way",
+                      "helpText": null
+                    },
+                    {
+                      "id": "stage-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Building work is finished, needs furnishing",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the designer should know (the look you want, rooms involved, timescales, inspiration, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Interior design for a 3-bed Victorian terrace",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find an interior designer near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 50,
+      "name": "Interior Designer",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "commercial-interior-designer": "comm",
+    "hospitality-interior-designer": "hosp",
+    "interior-designer": "start",
+    "residential-interior-designer": "res",
+    "retail-interior-designer": "retail"
+  }
+}
