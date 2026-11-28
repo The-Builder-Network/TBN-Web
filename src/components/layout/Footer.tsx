@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, ArrowUp, Facebook, MapPin, Twitter, Youtube } from "lucide-react";
+import { getService, POPULAR_SERVICE_SLUGS, serviceUrl } from "@/lib/taxonomy";
 
 type FooterLink = { label: string; to: string };
 
@@ -30,6 +31,16 @@ const linkGroups: { title: string; links: FooterLink[] }[] = [
       { label: "Become a Partner", to: "/become-a-partner" },
       { label: "Services", to: "/services" },
       { label: "Contact Us", to: CONTACT_EMAIL },
+    ],
+  },
+  {
+    title: "Popular Services",
+    links: [
+      ...POPULAR_SERVICE_SLUGS.flatMap((slug) => {
+        const service = getService(slug);
+        return service ? [{ label: service.name, to: serviceUrl(slug) }] : [];
+      }),
+      { label: "All Services", to: "/services" },
     ],
   },
   {
@@ -90,8 +101,8 @@ const Footer = () => {
     <footer className="border-t bg-background">
       {/* Brand + link columns */}
       <div className="container py-12 md:py-16">
-        <div className="grid gap-10 lg:grid-cols-[1.35fr_repeat(4,minmax(0,1fr))] lg:gap-0">
-          <div className="lg:pr-10">
+        <div className="grid gap-10 xl:grid-cols-[1.2fr_repeat(5,minmax(0,1fr))] xl:gap-0">
+          <div className="xl:pr-10">
             <Link
               to="/"
               className="inline-block transition-opacity hover:opacity-80"
@@ -122,11 +133,11 @@ const Footer = () => {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-4 lg:col-span-4 lg:gap-0">
+          <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-5 lg:gap-0 xl:col-span-5">
             {linkGroups.map((group) => (
               <div
                 key={group.title}
-                className="lg:border-l lg:px-6 xl:px-8"
+                className="lg:border-l lg:px-6 lg:first:border-l-0 lg:first:pl-0 xl:first:border-l xl:first:pl-6"
               >
                 <h4 className="mb-5 font-semibold text-foreground">
                   {group.title}
@@ -146,8 +157,8 @@ const Footer = () => {
 
       {/* Find tradespeople in your area */}
       <div className="bg-primary/[0.04]">
-        <div className="container flex flex-col gap-6 py-8 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
-          <div className="flex gap-3 lg:max-w-xs">
+        <div className="container flex flex-col gap-6 py-8 xl:flex-row xl:items-center xl:justify-between xl:gap-10">
+          <div className="flex gap-3 xl:max-w-xs">
             <MapPin
               className="mt-0.5 h-5 w-5 shrink-0 fill-primary text-primary [&>circle]:fill-background"
               aria-hidden
@@ -162,7 +173,7 @@ const Footer = () => {
             </div>
           </div>
           {/* last column sizes to "More Locations" so the city pills stay equal width */}
-          <ul className="grid grid-cols-2 gap-2.5 sm:grid-cols-4 lg:max-w-3xl lg:flex-1 lg:grid-cols-[repeat(5,minmax(0,1fr))_auto]">
+          <ul className="grid grid-cols-2 gap-2.5 sm:grid-cols-4 lg:grid-cols-6 xl:max-w-3xl xl:flex-1 xl:grid-cols-[repeat(5,minmax(0,1fr))_auto]">
             {cities.map((city) => (
               <li key={city}>
                 <Link
