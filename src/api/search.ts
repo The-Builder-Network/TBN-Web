@@ -4,6 +4,13 @@ import type { PaginatedResponse, SortOrder } from "./types";
 
 // ── Types ───────────────────────────────────────────────────
 
+export interface TradeWithService {
+  slug: string;
+  name: string;
+  serviceSlug: string;
+  serviceName: string;
+}
+
 export interface TradespersonSearchResult {
   userId: string;
   username: string;
@@ -19,11 +26,16 @@ export interface TradespersonSearchResult {
   verified: boolean;
   guarantee: boolean;
   services: string[];
+  /** v2: the tradesperson's trades, sorted by service then trade */
+  trades?: TradeWithService[];
 }
 
 interface SearchTradespeopleParams {
-  query?: string;
-  serviceSlug?: string;
+  q?: string;
+  /** v2 service slug: any trade in the service */
+  service?: string;
+  /** v2 trade slug */
+  trade?: string;
   postcode?: string;
   radiusMiles?: number;
   guarantee?: boolean;

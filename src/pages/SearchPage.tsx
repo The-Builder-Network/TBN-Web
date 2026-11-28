@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import {
@@ -14,18 +14,41 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Label } from "@/components/ui/label";
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
-import { useSearchTradespeople } from "@/api/search";
-import { services } from "@/constants/services";
+import {
+  useSearchTradespeople,
+  type TradeWithService,
+} from "@/api/search";
+import JobServiceCombobox from "@/components/shared/JobServiceCombobox";
+import TradeCombobox from "@/components/taxonomy/TradeCombobox";
+import {
+  getService,
+  getTrade,
+  legacyService,
+  legacyTrade,
+  pluralise,
+} from "@/lib/taxonomy";
+
+/** A result's trades grouped by service, the filtered trade's group first. */
+function groupTrades(trades: TradeWithService[], activeTrade: string) {
+  const groups = new Map<
+    string,
+    { serviceName: string; trades: TradeWithService[] }
+  >();
+  for (const t of trades) {
+    const g = groups.get(t.serviceSlug) ?? {
+      serviceName: t.serviceName,
+      trades: [],
+    };
+    g.trades.push(t);
+    groups.set(t.serviceSlug, g);
+  }
+  const hasActive = (g: { trades: TradeWithService[] }) =>
+    Number(g.trades.some((t) => t.slug === activeTrade));
+  return [...groups.values()].sort((a, b) => hasActive(b) - hasActive(a));
+}
 
 // ── Card skeleton ─────────────────────────────────────────────
 
@@ -52,88 +75,95 @@ const CardSkeleton = () => (
 const SearchPage = () => {
   const [searchParams, setSearchParams] = useSearchParams();
 
-  const [query, setQuery] = useState(searchParams.get("q") ?? "");
-  const [serviceSlug, setServiceSlug] = useState(
-    searchParams.get("service") ?? "",
-  );
-  const [postcode, setPostcode] = useState(searchParams.get("postcode") ?? "");
-  const [guaranteeOnly, setGuaranteeOnly] = useState(false);
+  // The URL holds the applied filters; local state holds unsaved edits.
+  const urlTrade =
+    getTrade(searchParams.get("trade")) ?? legacyTrade(searchParams.get("trade"));
+  const active = {
+    q: searchParams.get("q") ?? "",
+    trade: urlTrade?.slug ?? "",
+    // a trade implies its service
+    service:
+      urlTrade?.serviceSlug ??
+      (getService(searchParams.get("service")) ??
+        legacyService(searchParams.get("service")))?.slug ??
+      "",
+    postcode: searchParams.get("postcode") ?? "",
+    guarantee: searchParams.get("guarantee") === "1",
+  };
 
-  // Debounced / committed filter values sent to API
-  const [activeQuery, setActiveQuery] = useState(query);
-  const [activeService, setActiveService] = useState(serviceSlug);
-  const [activePostcode, setActivePostcode] = useState(postcode);
-  const [activeGuarantee, setActiveGuarantee] = useState(false);
+  const [query, setQuery] = useState(active.q);
+  const [serviceSlug, setServiceSlug] = useState(active.service);
+  const [tradeSlug, setTradeSlug] = useState(active.trade);
+  const [postcode, setPostcode] = useState(active.postcode);
+  const [guaranteeOnly, setGuaranteeOnly] = useState(active.guarantee);
 
-  const { data, isLoading, isFetching } = useSearchTradespeople({
-    query: activeQuery || undefined,
-    serviceSlug: activeService || undefined,
-    postcode: activePostcode || undefined,
-    guarantee: activeGuarantee || undefined,
-  });
+  const apiParams = {
+    q: active.q || undefined,
+    service: active.service || undefined,
+    trade: active.trade || undefined,
+    postcode: active.postcode || undefined,
+    guarantee: active.guarantee || undefined,
+  };
+  const { data, isLoading, isFetching } = useSearchTradespeople(apiParams);
 
   const hasActiveFilters = !!(
-    activeQuery ||
-    activeService ||
-    activePostcode ||
-    activeGuarantee
+    active.q ||
+    active.service ||
+    active.postcode ||
+    active.guarantee
   );
 
-  // Sync URL → state when params change externally (e.g. navigation)
-  useEffect(() => {
-    const q = searchParams.get("q") ?? "";
-    const svc = searchParams.get("service") ?? "";
-    const pc = searchParams.get("postcode") ?? "";
-    setQuery(q);
-    setServiceSlug(svc);
-    setPostcode(pc);
-    setActiveQuery(q);
-    setActiveService(svc);
-    setActivePostcode(pc);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  // Service → trade cascade: changing service drops a trade from another one
+  const changeService = (slug: string) => {
+    setServiceSlug(slug);
+    if (getTrade(tradeSlug)?.serviceSlug !== slug) setTradeSlug("");
+  };
+  const changeTrade = (slug: string) => {
+    setTradeSlug(slug);
+    const trade = getTrade(slug);
+    if (trade) setServiceSlug(trade.serviceSlug);
+  };
 
   const applyFilters = () => {
-    setActiveQuery(query);
-    setActiveService(serviceSlug);
-    setActivePostcode(postcode);
-    setActiveGuarantee(guaranteeOnly);
-
     const params = new URLSearchParams();
     if (query) params.set("q", query);
     if (serviceSlug) params.set("service", serviceSlug);
+    if (tradeSlug) params.set("trade", tradeSlug);
     if (postcode) params.set("postcode", postcode);
+    if (guaranteeOnly) params.set("guarantee", "1");
     setSearchParams(params, { replace: true });
   };
 
   const handleClear = () => {
     setQuery("");
     setServiceSlug("");
+    setTradeSlug("");
     setPostcode("");
     setGuaranteeOnly(false);
-    setActiveQuery("");
-    setActiveService("");
-    setActivePostcode("");
-    setActiveGuarantee(false);
     setSearchParams({}, { replace: true });
   };
 
   const results = data?.data ?? [];
   const total = data?.meta.total ?? results.length;
   const showSkeleton = isLoading || isFetching;
+  const heading = urlTrade
+    ? `Find ${pluralise(urlTrade.name)}`
+    : active.service
+      ? `Find ${getService(active.service)?.name} professionals`
+      : "Find Tradespeople";
 
   return (
     <>
       <Helmet>
-        <title>Find Tradespeople | The Builder Network</title>
+        <title>{heading} | The Builder Network</title>
         <meta
           name="description"
-          content="Search verified tradespeople near you. Filter by trade, service, and postcode."
+          content="Search verified tradespeople near you. Filter by service, trade and postcode."
         />
       </Helmet>
 
       <div className="container py-8">
-        <h1 className="text-3xl font-bold mb-1">Find Tradespeople</h1>
+        <h1 className="text-3xl font-bold mb-1">{heading}</h1>
         <p className="text-muted-foreground mb-8">
           Browse verified tradespeople near you.
         </p>
@@ -141,7 +171,7 @@ const SearchPage = () => {
         <div className="flex flex-col lg:flex-row gap-8 items-start">
           {/* ── Sidebar ─────────────────────────────────────── */}
           <aside className="w-full lg:w-64 shrink-0">
-            <div className="border rounded-xl p-5 space-y-5 sticky top-24">
+            <div className="border rounded-xl p-5 space-y-5 lg:sticky lg:top-24">
               <div className="flex items-center justify-between">
                 <h2 className="font-semibold text-sm flex items-center gap-2">
                   <SlidersHorizontal className="h-4 w-4" />
@@ -160,62 +190,76 @@ const SearchPage = () => {
 
               <Separator />
 
-              {/* Name / text search */}
-              <div className="space-y-2">
-                <Label className="text-xs font-medium text-muted-foreground uppercase tracking-wide">
-                  Name or trade
-                </Label>
-                <div className="relative">
-                  <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-muted-foreground" />
-                  <Input
-                    value={query}
-                    onChange={(e) => setQuery(e.target.value)}
-                    onKeyDown={(e) => e.key === "Enter" && applyFilters()}
-                    placeholder="Search..."
-                    className="pl-8 h-9 text-sm"
-                  />
-                </div>
-              </div>
-
-              {/* Service */}
+              {/* Service → Trade (cascading) */}
               <div className="space-y-2">
                 <Label className="text-xs font-medium text-muted-foreground uppercase tracking-wide">
                   Service
                 </Label>
-                <Select
-                  value={serviceSlug || "_all"}
-                  onValueChange={(val) =>
-                    setServiceSlug(val === "_all" ? "" : val)
-                  }
+                <JobServiceCombobox
+                  value={serviceSlug}
+                  onChange={changeService}
+                  placeholder="All services"
+                  triggerClassName="h-9 text-sm font-normal"
+                  showAllOption
+                />
+              </div>
+              <div className="space-y-2">
+                <Label
+                  htmlFor="search-trade"
+                  className="text-xs font-medium text-muted-foreground uppercase tracking-wide"
                 >
-                  <SelectTrigger className="h-9 text-sm">
-                    <SelectValue placeholder="All services" />
-                  </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="_all">All services</SelectItem>
-                    {services.map((s) => (
-                      <SelectItem key={s.slug} value={s.slug}>
-                        {s.name}
-                      </SelectItem>
-                    ))}
-                  </SelectContent>
-                </Select>
+                  Trade
+                </Label>
+                <TradeCombobox
+                  id="search-trade"
+                  value={tradeSlug}
+                  onChange={changeTrade}
+                  serviceSlug={serviceSlug || undefined}
+                  placeholder="All trades"
+                  clearLabel="All trades"
+                  triggerClassName="h-9 text-sm"
+                />
               </div>
 
               {/* Postcode */}
               <div className="space-y-2">
-                <Label className="text-xs font-medium text-muted-foreground uppercase tracking-wide">
+                <Label
+                  htmlFor="search-postcode"
+                  className="text-xs font-medium text-muted-foreground uppercase tracking-wide"
+                >
                   Postcode
                 </Label>
                 <div className="relative">
                   <MapPin className="absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-muted-foreground" />
                   <Input
+                    id="search-postcode"
                     value={postcode}
                     onChange={(e) => setPostcode(e.target.value.toUpperCase())}
                     onKeyDown={(e) => e.key === "Enter" && applyFilters()}
                     placeholder="e.g. SW1A 1AA"
                     className="pl-8 h-9 text-sm"
                     maxLength={8}
+                  />
+                </div>
+              </div>
+
+              {/* Name / text search */}
+              <div className="space-y-2">
+                <Label
+                  htmlFor="search-query"
+                  className="text-xs font-medium text-muted-foreground uppercase tracking-wide"
+                >
+                  Name or business
+                </Label>
+                <div className="relative">
+                  <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-muted-foreground" />
+                  <Input
+                    id="search-query"
+                    value={query}
+                    onChange={(e) => setQuery(e.target.value)}
+                    onKeyDown={(e) => e.key === "Enter" && applyFilters()}
+                    placeholder="Search..."
+                    className="pl-8 h-9 text-sm"
                   />
                 </div>
               </div>
@@ -250,7 +294,7 @@ const SearchPage = () => {
           {/* ── Results ─────────────────────────────────────── */}
           <div className="flex-1 min-w-0">
             {/* Result count */}
-            <p className="text-sm text-muted-foreground mb-4">
+            <p className="text-sm text-muted-foreground mb-4" aria-live="polite">
               {showSkeleton ? (
                 <span className="inline-block h-4 w-32 bg-muted rounded animate-pulse" />
               ) : (
@@ -326,11 +370,6 @@ const SearchPage = () => {
                             {tp.companyName}
                           </p>
                         )}
-                        {tp.trade && (
-                          <p className="text-xs text-primary font-medium mt-0.5 truncate">
-                            {tp.trade}
-                          </p>
-                        )}
                       </div>
                     </div>
 
@@ -367,22 +406,43 @@ const SearchPage = () => {
                       </div>
                     )}
 
-                    {/* Services */}
-                    {tp.services.length > 0 && (
-                      <div className="flex flex-wrap gap-1.5 mt-auto">
-                        {tp.services.slice(0, 3).map((svc) => (
-                          <Badge
-                            key={svc}
-                            variant="secondary"
-                            className="text-xs"
-                          >
-                            {svc}
-                          </Badge>
-                        ))}
-                        {tp.services.length > 3 && (
-                          <Badge variant="outline" className="text-xs">
-                            +{tp.services.length - 3}
-                          </Badge>
+                    {/* Trades, grouped by service */}
+                    {tp.trades && tp.trades.length > 0 && (
+                      <div className="mt-auto space-y-2">
+                        {groupTrades(tp.trades, active.trade)
+                          .slice(0, 2)
+                          .map((g) => (
+                            <div key={g.serviceName}>
+                              <p className="text-xs text-muted-foreground">
+                                {g.serviceName}
+                              </p>
+                              <div className="mt-1 flex flex-wrap gap-1.5">
+                                {g.trades.slice(0, 3).map((t) => (
+                                  <Badge
+                                    key={t.slug}
+                                    variant={
+                                      t.slug === active.trade
+                                        ? "default"
+                                        : "secondary"
+                                    }
+                                    className="text-xs font-medium"
+                                  >
+                                    {t.name}
+                                  </Badge>
+                                ))}
+                                {g.trades.length > 3 && (
+                                  <Badge variant="outline" className="text-xs">
+                                    +{g.trades.length - 3}
+                                  </Badge>
+                                )}
+                              </div>
+                            </div>
+                          ))}
+                        {new Set(tp.trades.map((t) => t.serviceSlug)).size >
+                          2 && (
+                          <p className="text-xs text-muted-foreground">
+                            + more services
+                          </p>
                         )}
                       </div>
                     )}
