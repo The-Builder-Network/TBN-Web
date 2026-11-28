@@ -1,0 +1,1713 @@
+{
+  "questionTree": {
+    "id": "ded08b74-9157-5e84-a00c-2a943b804ec9",
+    "name": "Zinc, Lead & Metal Roofing",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What metal roofing or leadwork do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Leadwork",
+          "helpText": "Flashings, valleys, bays, dormers",
+          "next": {
+            "id": "lead",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What leadwork do you need?",
+            "options": [
+              {
+                "id": "lead-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Chimney flashing",
+                "helpText": null
+              },
+              {
+                "id": "lead-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Valleys or gutters",
+                "helpText": null
+              },
+              {
+                "id": "lead-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bay or porch roof",
+                "helpText": null
+              },
+              {
+                "id": "lead-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Dormer cheeks and roof",
+                "helpText": null
+              },
+              {
+                "id": "lead-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Flat lead roof",
+                "helpText": null
+              },
+              {
+                "id": "lead-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Replacing stolen lead",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "work",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Is this new work or a repair?",
+              "options": [
+                {
+                  "id": "work-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "New installation",
+                  "helpText": null
+                },
+                {
+                  "id": "work-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full replacement",
+                  "helpText": null
+                },
+                {
+                  "id": "work-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Repair",
+                  "helpText": null
+                },
+                {
+                  "id": "work-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Inspection and advice",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "area",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly how big is the area?",
+                "options": [
+                  {
+                    "id": "area-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A small detail (flashing or a few metres)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A small roof (porch, bay or dormer)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A medium roof (extension or garage)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A whole roof or large building",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "height",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "How high is the work?",
+                  "options": [
+                    {
+                      "id": "height-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Single storey",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Two storeys",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Three storeys or more",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Scaffolding is already up",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the roof or detail, its size and height, the material you'd like and any leaks or damage.",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Replace lead flashing around chimney",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a metal roofing specialist near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Zinc roofing",
+          "helpText": null,
+          "next": {
+            "id": "zinc",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "Which part of the building?",
+            "options": [
+              {
+                "id": "zinc-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Main roof",
+                "helpText": null
+              },
+              {
+                "id": "zinc-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Extension roof",
+                "helpText": null
+              },
+              {
+                "id": "zinc-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Dormer",
+                "helpText": null
+              },
+              {
+                "id": "zinc-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Balcony or canopy",
+                "helpText": null
+              },
+              {
+                "id": "zinc-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Roof and walls",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "work",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Is this new work or a repair?",
+              "options": [
+                {
+                  "id": "work-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "New installation",
+                  "helpText": null
+                },
+                {
+                  "id": "work-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full replacement",
+                  "helpText": null
+                },
+                {
+                  "id": "work-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Repair",
+                  "helpText": null
+                },
+                {
+                  "id": "work-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Inspection and advice",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "area",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly how big is the area?",
+                "options": [
+                  {
+                    "id": "area-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A small detail (flashing or a few metres)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A small roof (porch, bay or dormer)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A medium roof (extension or garage)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A whole roof or large building",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "height",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "How high is the work?",
+                  "options": [
+                    {
+                      "id": "height-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Single storey",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Two storeys",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Three storeys or more",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Scaffolding is already up",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the roof or detail, its size and height, the material you'd like and any leaks or damage.",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Replace lead flashing around chimney",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a metal roofing specialist near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Copper roofing",
+          "helpText": null,
+          "next": {
+            "id": "copper",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What is the copper roofing for?",
+            "options": [
+              {
+                "id": "copper-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Domed or curved roof",
+                "helpText": null
+              },
+              {
+                "id": "copper-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bay or porch canopy",
+                "helpText": null
+              },
+              {
+                "id": "copper-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Main roof",
+                "helpText": null
+              },
+              {
+                "id": "copper-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Spire, turret or feature",
+                "helpText": null
+              },
+              {
+                "id": "copper-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repairing existing copper",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "work",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Is this new work or a repair?",
+              "options": [
+                {
+                  "id": "work-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "New installation",
+                  "helpText": null
+                },
+                {
+                  "id": "work-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full replacement",
+                  "helpText": null
+                },
+                {
+                  "id": "work-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Repair",
+                  "helpText": null
+                },
+                {
+                  "id": "work-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Inspection and advice",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "area",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly how big is the area?",
+                "options": [
+                  {
+                    "id": "area-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A small detail (flashing or a few metres)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A small roof (porch, bay or dormer)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A medium roof (extension or garage)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A whole roof or large building",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "height",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "How high is the work?",
+                  "options": [
+                    {
+                      "id": "height-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Single storey",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Two storeys",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Three storeys or more",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Scaffolding is already up",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the roof or detail, its size and height, the material you'd like and any leaks or damage.",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Replace lead flashing around chimney",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a metal roofing specialist near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Standing seam metal roof",
+          "helpText": null,
+          "next": {
+            "id": "seam",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "Which material would you like?",
+            "options": [
+              {
+                "id": "seam-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Zinc",
+                "helpText": null
+              },
+              {
+                "id": "seam-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Aluminium",
+                "helpText": null
+              },
+              {
+                "id": "seam-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Steel",
+                "helpText": null
+              },
+              {
+                "id": "seam-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Copper",
+                "helpText": null
+              },
+              {
+                "id": "seam-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Undecided",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "work",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Is this new work or a repair?",
+              "options": [
+                {
+                  "id": "work-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "New installation",
+                  "helpText": null
+                },
+                {
+                  "id": "work-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full replacement",
+                  "helpText": null
+                },
+                {
+                  "id": "work-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Repair",
+                  "helpText": null
+                },
+                {
+                  "id": "work-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Inspection and advice",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "area",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly how big is the area?",
+                "options": [
+                  {
+                    "id": "area-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A small detail (flashing or a few metres)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A small roof (porch, bay or dormer)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A medium roof (extension or garage)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A whole roof or large building",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "height",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "How high is the work?",
+                  "options": [
+                    {
+                      "id": "height-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Single storey",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Two storeys",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Three storeys or more",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Scaffolding is already up",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the roof or detail, its size and height, the material you'd like and any leaks or damage.",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Replace lead flashing around chimney",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a metal roofing specialist near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Profiled metal sheet roofing",
+          "helpText": null,
+          "next": {
+            "id": "sheet",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What building is it?",
+            "options": [
+              {
+                "id": "sheet-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Agricultural barn",
+                "helpText": null
+              },
+              {
+                "id": "sheet-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Industrial or warehouse unit",
+                "helpText": null
+              },
+              {
+                "id": "sheet-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Garage or workshop",
+                "helpText": null
+              },
+              {
+                "id": "sheet-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Home extension or garden room",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "work",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Is this new work or a repair?",
+              "options": [
+                {
+                  "id": "work-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "New installation",
+                  "helpText": null
+                },
+                {
+                  "id": "work-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full replacement",
+                  "helpText": null
+                },
+                {
+                  "id": "work-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Repair",
+                  "helpText": null
+                },
+                {
+                  "id": "work-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Inspection and advice",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "area",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly how big is the area?",
+                "options": [
+                  {
+                    "id": "area-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A small detail (flashing or a few metres)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A small roof (porch, bay or dormer)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A medium roof (extension or garage)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A whole roof or large building",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "height",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "How high is the work?",
+                  "options": [
+                    {
+                      "id": "height-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Single storey",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Two storeys",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Three storeys or more",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Scaffolding is already up",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the roof or detail, its size and height, the material you'd like and any leaks or damage.",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Replace lead flashing around chimney",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a metal roofing specialist near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-6",
+          "type": "StandardChoiceOption",
+          "formLabel": "Zinc wall cladding",
+          "helpText": null,
+          "next": {
+            "id": "cladding",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "Where is the cladding going?",
+            "options": [
+              {
+                "id": "cladding-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "A whole elevation",
+                "helpText": null
+              },
+              {
+                "id": "cladding-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Dormer cheeks",
+                "helpText": null
+              },
+              {
+                "id": "cladding-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Extension walls",
+                "helpText": null
+              },
+              {
+                "id": "cladding-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Feature panels",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "work",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Is this new work or a repair?",
+              "options": [
+                {
+                  "id": "work-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "New installation",
+                  "helpText": null
+                },
+                {
+                  "id": "work-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full replacement",
+                  "helpText": null
+                },
+                {
+                  "id": "work-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Repair",
+                  "helpText": null
+                },
+                {
+                  "id": "work-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Inspection and advice",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "area",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly how big is the area?",
+                "options": [
+                  {
+                    "id": "area-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A small detail (flashing or a few metres)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A small roof (porch, bay or dormer)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A medium roof (extension or garage)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "area-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A whole roof or large building",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "height",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "How high is the work?",
+                  "options": [
+                    {
+                      "id": "height-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Single storey",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Two storeys",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Three storeys or more",
+                      "helpText": null
+                    },
+                    {
+                      "id": "height-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Scaffolding is already up",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the roof or detail, its size and height, the material you'd like and any leaks or damage.",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Replace lead flashing around chimney",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a metal roofing specialist near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 112,
+      "name": "Zinc, Lead & Metal Roofing",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "copper-roofing-specialist": "copper",
+    "leadwork-specialist": "lead",
+    "metal-roofing-contractor": "start",
+    "standing-seam-roofing-specialist": "seam",
+    "zinc-cladding-installer": "cladding",
+    "zinc-roofing-specialist": "zinc"
+  }
+}

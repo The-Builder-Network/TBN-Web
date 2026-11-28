@@ -1,0 +1,1713 @@
+{
+  "questionTree": {
+    "id": "ae7be9c8-a696-5160-a97b-596abb349281",
+    "name": "Utilities",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "Which utility works do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Electricity",
+          "helpText": null,
+          "next": {
+            "id": "elec",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What electricity work do you need?",
+            "options": [
+              {
+                "id": "elec-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New supply connection",
+                "helpText": null
+              },
+              {
+                "id": "elec-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Supply upgrade (e.g. single to three-phase)",
+                "helpText": null
+              },
+              {
+                "id": "elec-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Move the meter or service cable",
+                "helpText": null
+              },
+              {
+                "id": "elec-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Disconnection",
+                "helpText": null
+              },
+              {
+                "id": "elec-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Substation or high-voltage works",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "connections",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many properties or connections?",
+              "options": [
+                {
+                  "id": "connections-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "One property",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–10",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "11–50",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 50",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A commercial or industrial site",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "siteStage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "siteStage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Feasibility or planning",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Planning granted",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Groundworks under way",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Ready for connection",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "road",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Will the works cross a public road or footpath?",
+                  "options": [
+                    {
+                      "id": "road-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes",
+                      "helpText": null
+                    },
+                    {
+                      "id": "road-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No",
+                      "helpText": null
+                    },
+                    {
+                      "id": "road-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the site, the connections or diversions needed, loads or flow rates if known, and any utility company quotes or references.",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. New water and electricity connections for 4 homes",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a utilities contractor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Gas",
+          "helpText": null,
+          "next": {
+            "id": "gas",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What gas work do you need?",
+            "options": [
+              {
+                "id": "gas-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New gas connection",
+                "helpText": null
+              },
+              {
+                "id": "gas-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Supply upgrade",
+                "helpText": null
+              },
+              {
+                "id": "gas-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Move the meter or service pipe",
+                "helpText": null
+              },
+              {
+                "id": "gas-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Disconnection",
+                "helpText": null
+              },
+              {
+                "id": "gas-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Gas main extension",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "connections",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many properties or connections?",
+              "options": [
+                {
+                  "id": "connections-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "One property",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–10",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "11–50",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 50",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A commercial or industrial site",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "siteStage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "siteStage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Feasibility or planning",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Planning granted",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Groundworks under way",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Ready for connection",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "road",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Will the works cross a public road or footpath?",
+                  "options": [
+                    {
+                      "id": "road-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes",
+                      "helpText": null
+                    },
+                    {
+                      "id": "road-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No",
+                      "helpText": null
+                    },
+                    {
+                      "id": "road-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the site, the connections or diversions needed, loads or flow rates if known, and any utility company quotes or references.",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. New water and electricity connections for 4 homes",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a utilities contractor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Water",
+          "helpText": null,
+          "next": {
+            "id": "water",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What water work do you need?",
+            "options": [
+              {
+                "id": "water-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New water supply connection",
+                "helpText": null
+              },
+              {
+                "id": "water-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Replace a lead or old supply pipe",
+                "helpText": null
+              },
+              {
+                "id": "water-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Water main installation or extension",
+                "helpText": null
+              },
+              {
+                "id": "water-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Move a water meter or stopcock",
+                "helpText": null
+              },
+              {
+                "id": "water-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Leak on the supply pipe",
+                "helpText": null
+              },
+              {
+                "id": "water-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Sewer connection",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "connections",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many properties or connections?",
+              "options": [
+                {
+                  "id": "connections-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "One property",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–10",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "11–50",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 50",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A commercial or industrial site",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "siteStage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "siteStage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Feasibility or planning",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Planning granted",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Groundworks under way",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Ready for connection",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "road",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Will the works cross a public road or footpath?",
+                  "options": [
+                    {
+                      "id": "road-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes",
+                      "helpText": null
+                    },
+                    {
+                      "id": "road-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No",
+                      "helpText": null
+                    },
+                    {
+                      "id": "road-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the site, the connections or diversions needed, loads or flow rates if known, and any utility company quotes or references.",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. New water and electricity connections for 4 homes",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a utilities contractor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Telecoms or fibre",
+          "helpText": null,
+          "next": {
+            "id": "telecom",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What telecoms work do you need?",
+            "options": [
+              {
+                "id": "telecom-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fibre for a new development",
+                "helpText": null
+              },
+              {
+                "id": "telecom-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ducting and chambers",
+                "helpText": null
+              },
+              {
+                "id": "telecom-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "New line or broadband connection for a building",
+                "helpText": null
+              },
+              {
+                "id": "telecom-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Moving telecoms cables or poles",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "connections",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many properties or connections?",
+              "options": [
+                {
+                  "id": "connections-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "One property",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–10",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "11–50",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 50",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A commercial or industrial site",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "siteStage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "siteStage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Feasibility or planning",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Planning granted",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Groundworks under way",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Ready for connection",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "road",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Will the works cross a public road or footpath?",
+                  "options": [
+                    {
+                      "id": "road-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes",
+                      "helpText": null
+                    },
+                    {
+                      "id": "road-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No",
+                      "helpText": null
+                    },
+                    {
+                      "id": "road-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the site, the connections or diversions needed, loads or flow rates if known, and any utility company quotes or references.",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. New water and electricity connections for 4 homes",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a utilities contractor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Several utilities (multi-utility)",
+          "helpText": null,
+          "next": {
+            "id": "multi",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "Which utilities do you need?",
+            "options": [
+              {
+                "id": "multi-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Electricity",
+                "helpText": null
+              },
+              {
+                "id": "multi-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Gas",
+                "helpText": null
+              },
+              {
+                "id": "multi-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Water",
+                "helpText": null
+              },
+              {
+                "id": "multi-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Telecoms or fibre",
+                "helpText": null
+              },
+              {
+                "id": "multi-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Sewer connection",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "connections",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many properties or connections?",
+              "options": [
+                {
+                  "id": "connections-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "One property",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–10",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "11–50",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 50",
+                  "helpText": null
+                },
+                {
+                  "id": "connections-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A commercial or industrial site",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "siteStage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "siteStage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Feasibility or planning",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Planning granted",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Groundworks under way",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Ready for connection",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "road",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Will the works cross a public road or footpath?",
+                  "options": [
+                    {
+                      "id": "road-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes",
+                      "helpText": null
+                    },
+                    {
+                      "id": "road-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No",
+                      "helpText": null
+                    },
+                    {
+                      "id": "road-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the site, the connections or diversions needed, loads or flow rates if known, and any utility company quotes or references.",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. New water and electricity connections for 4 homes",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a utilities contractor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-6",
+          "type": "StandardChoiceOption",
+          "formLabel": "Diverting existing utilities",
+          "helpText": null,
+          "next": {
+            "id": "diversion",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What needs diverting?",
+            "options": [
+              {
+                "id": "diversion-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Electricity cables",
+                "helpText": null
+              },
+              {
+                "id": "diversion-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Gas mains or services",
+                "helpText": null
+              },
+              {
+                "id": "diversion-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Water mains",
+                "helpText": null
+              },
+              {
+                "id": "diversion-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Telecoms cables",
+                "helpText": null
+              },
+              {
+                "id": "diversion-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Sewers",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "reason",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Why are the utilities being diverted?",
+              "options": [
+                {
+                  "id": "reason-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Building over them",
+                  "helpText": null
+                },
+                {
+                  "id": "reason-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A new access or road",
+                  "helpText": null
+                },
+                {
+                  "id": "reason-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Extension or basement",
+                  "helpText": null
+                },
+                {
+                  "id": "reason-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Highway scheme",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "siteStage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "siteStage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Feasibility or planning",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Planning granted",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Groundworks under way",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteStage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Ready for connection",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "road",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Will the works cross a public road or footpath?",
+                  "options": [
+                    {
+                      "id": "road-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes",
+                      "helpText": null
+                    },
+                    {
+                      "id": "road-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No",
+                      "helpText": null
+                    },
+                    {
+                      "id": "road-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the site, the connections or diversions needed, loads or flow rates if known, and any utility company quotes or references.",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. New water and electricity connections for 4 homes",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a utilities contractor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 102,
+      "name": "Utilities",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "electricity-utility-contractor": "elec",
+    "gas-utility-contractor": "gas",
+    "multi-utility-contractor": "multi",
+    "telecom-utility-contractor": "telecom",
+    "utility-diversion-contractor": "diversion",
+    "water-main-contractor": "water"
+  }
+}

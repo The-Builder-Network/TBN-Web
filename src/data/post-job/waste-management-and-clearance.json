@@ -1,0 +1,2664 @@
+{
+  "questionTree": {
+    "id": "1bc5fc56-b83a-5f54-a332-efa0822a74ed",
+    "name": "Waste Management & Clearance",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What do you need cleared?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "General rubbish removal",
+          "helpText": null,
+          "next": {
+            "id": "rubbish",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What type of rubbish is it?",
+            "options": [
+              {
+                "id": "rubbish-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Household rubbish",
+                "helpText": null
+              },
+              {
+                "id": "rubbish-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Furniture",
+                "helpText": null
+              },
+              {
+                "id": "rubbish-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Garden waste",
+                "helpText": null
+              },
+              {
+                "id": "rubbish-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "White goods or appliances",
+                "helpText": null
+              },
+              {
+                "id": "rubbish-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mattresses",
+                "helpText": null
+              },
+              {
+                "id": "rubbish-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mixed",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "2679",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How much waste do you need clearing?",
+              "options": [
+                {
+                  "id": "8408",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small van or car load",
+                  "helpText": null
+                },
+                {
+                  "id": "8409",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Medium van load",
+                  "helpText": null
+                },
+                {
+                  "id": "8410",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large van load",
+                  "helpText": null
+                },
+                {
+                  "id": "8411",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full site clearance or more",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "2680",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Are there any hazardous materials that you know of?",
+                "helpText": "e.g. Asbestos, white goods, mattress, CRT TV or monitor, fluorescent tubes, tyres, oil, petrol, diesel, or paint",
+                "options": [
+                  {
+                    "id": "8412",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes",
+                    "helpText": null,
+                    "next": {
+                      "id": "2681",
+                      "type": "CheckboxQuestion",
+                      "required": true,
+                      "formLabel": "Select the hazardous materials that you're aware of:",
+                      "options": [
+                        {
+                          "id": "8415",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Asbestos",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8416",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "White goods",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8417",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Mattress",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8418",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "CRT TV / Monitor",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8419",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Fluorescent tubes",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8420",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Tyres",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8421",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Oil, petrol, diesel or paint",
+                          "helpText": null
+                        },
+                        {
+                          "id": "9333",
+                          "type": "TextChoiceOption",
+                          "formLabel": "Other",
+                          "helpText": null,
+                          "placeholder": "Other hazardous materials"
+                        }
+                      ],
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Describe the waste, roughly how much there is, where it is and how easy it is to load (stairs, parking).",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Clear a garage full of old furniture",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a waste clearance company near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "8413",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No",
+                    "helpText": null,
+                    "next": {
+                      "id": "WORK_FOR_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Who is the work for?",
+                      "options": [
+                        {
+                          "id": "WORK_FOR_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Home",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Rental property I own or manage",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Business or commercial premises",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Development or construction site",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "URGENCY_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "When do you need this done?",
+                        "options": [
+                          {
+                            "id": "URGENCY_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Emergency – as soon as possible",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 2 weeks",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 1–3 months",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Flexible – I'm planning ahead",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "BUDGET_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": false,
+                          "formLabel": "What's your budget? (optional)",
+                          "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                          "options": [
+                            {
+                              "id": "BUDGET_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Under £500",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£500 – £2,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£2,000 – £10,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£10,000 – £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-5",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Over £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-6",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Not sure yet",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "DESCRIPTION_QUESTION",
+                            "type": "TextareaQuestion",
+                            "required": true,
+                            "formLabel": "Add a description to your job",
+                            "placeholder": "Describe the waste, roughly how much there is, where it is and how easy it is to load (stairs, parking).",
+                            "minLength": 20,
+                            "maxLength": 10000,
+                            "next": {
+                              "id": "TITLE_QUESTION",
+                              "type": "TitleQuestion",
+                              "required": true,
+                              "formLabel": "Give your job a headline",
+                              "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                              "placeholder": "E.g. Clear a garage full of old furniture",
+                              "maxLength": 70,
+                              "next": {
+                                "id": "ATTACHMENT_QUESTION",
+                                "type": "AttachmentQuestion",
+                                "required": false,
+                                "formLabel": "Would you like to add any photos or plans?",
+                                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                "next": {
+                                  "id": "POSTCODE_QUESTION",
+                                  "type": "PostalCodeQuestion",
+                                  "required": true,
+                                  "formLabel": "Postcode for the job",
+                                  "helpText": "To find a waste clearance company near you we need to know where you are based."
+                                }
+                              },
+                              "minLength": 10
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "8414",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I am not sure",
+                    "helpText": null,
+                    "next": {
+                      "id": "WORK_FOR_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Who is the work for?",
+                      "options": [
+                        {
+                          "id": "WORK_FOR_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Home",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Rental property I own or manage",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Business or commercial premises",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Development or construction site",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "URGENCY_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "When do you need this done?",
+                        "options": [
+                          {
+                            "id": "URGENCY_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Emergency – as soon as possible",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 2 weeks",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 1–3 months",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Flexible – I'm planning ahead",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "BUDGET_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": false,
+                          "formLabel": "What's your budget? (optional)",
+                          "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                          "options": [
+                            {
+                              "id": "BUDGET_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Under £500",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£500 – £2,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£2,000 – £10,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£10,000 – £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-5",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Over £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-6",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Not sure yet",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "DESCRIPTION_QUESTION",
+                            "type": "TextareaQuestion",
+                            "required": true,
+                            "formLabel": "Add a description to your job",
+                            "placeholder": "Describe the waste, roughly how much there is, where it is and how easy it is to load (stairs, parking).",
+                            "minLength": 20,
+                            "maxLength": 10000,
+                            "next": {
+                              "id": "TITLE_QUESTION",
+                              "type": "TitleQuestion",
+                              "required": true,
+                              "formLabel": "Give your job a headline",
+                              "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                              "placeholder": "E.g. Clear a garage full of old furniture",
+                              "maxLength": 70,
+                              "next": {
+                                "id": "ATTACHMENT_QUESTION",
+                                "type": "AttachmentQuestion",
+                                "required": false,
+                                "formLabel": "Would you like to add any photos or plans?",
+                                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                "next": {
+                                  "id": "POSTCODE_QUESTION",
+                                  "type": "PostalCodeQuestion",
+                                  "required": true,
+                                  "formLabel": "Postcode for the job",
+                                  "helpText": "To find a waste clearance company near you we need to know where you are based."
+                                }
+                              },
+                              "minLength": 10
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Builders' waste",
+          "helpText": null,
+          "next": {
+            "id": "builders",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What builders' waste is it?",
+            "options": [
+              {
+                "id": "builders-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Rubble, bricks or concrete",
+                "helpText": null
+              },
+              {
+                "id": "builders-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Plasterboard",
+                "helpText": null
+              },
+              {
+                "id": "builders-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Timber",
+                "helpText": null
+              },
+              {
+                "id": "builders-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Soil",
+                "helpText": null
+              },
+              {
+                "id": "builders-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Old kitchen or bathroom",
+                "helpText": null
+              },
+              {
+                "id": "builders-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mixed waste",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "2679",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How much waste do you need clearing?",
+              "options": [
+                {
+                  "id": "8408",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small van or car load",
+                  "helpText": null
+                },
+                {
+                  "id": "8409",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Medium van load",
+                  "helpText": null
+                },
+                {
+                  "id": "8410",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large van load",
+                  "helpText": null
+                },
+                {
+                  "id": "8411",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full site clearance or more",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "2680",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Are there any hazardous materials that you know of?",
+                "helpText": "e.g. Asbestos, white goods, mattress, CRT TV or monitor, fluorescent tubes, tyres, oil, petrol, diesel, or paint",
+                "options": [
+                  {
+                    "id": "8412",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes",
+                    "helpText": null,
+                    "next": {
+                      "id": "2681",
+                      "type": "CheckboxQuestion",
+                      "required": true,
+                      "formLabel": "Select the hazardous materials that you're aware of:",
+                      "options": [
+                        {
+                          "id": "8415",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Asbestos",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8416",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "White goods",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8417",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Mattress",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8418",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "CRT TV / Monitor",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8419",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Fluorescent tubes",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8420",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Tyres",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8421",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Oil, petrol, diesel or paint",
+                          "helpText": null
+                        },
+                        {
+                          "id": "9333",
+                          "type": "TextChoiceOption",
+                          "formLabel": "Other",
+                          "helpText": null,
+                          "placeholder": "Other hazardous materials"
+                        }
+                      ],
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Describe the waste, roughly how much there is, where it is and how easy it is to load (stairs, parking).",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Clear a garage full of old furniture",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a waste clearance company near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "8413",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No",
+                    "helpText": null,
+                    "next": {
+                      "id": "WORK_FOR_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Who is the work for?",
+                      "options": [
+                        {
+                          "id": "WORK_FOR_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Home",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Rental property I own or manage",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Business or commercial premises",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Development or construction site",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "URGENCY_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "When do you need this done?",
+                        "options": [
+                          {
+                            "id": "URGENCY_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Emergency – as soon as possible",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 2 weeks",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 1–3 months",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Flexible – I'm planning ahead",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "BUDGET_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": false,
+                          "formLabel": "What's your budget? (optional)",
+                          "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                          "options": [
+                            {
+                              "id": "BUDGET_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Under £500",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£500 – £2,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£2,000 – £10,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£10,000 – £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-5",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Over £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-6",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Not sure yet",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "DESCRIPTION_QUESTION",
+                            "type": "TextareaQuestion",
+                            "required": true,
+                            "formLabel": "Add a description to your job",
+                            "placeholder": "Describe the waste, roughly how much there is, where it is and how easy it is to load (stairs, parking).",
+                            "minLength": 20,
+                            "maxLength": 10000,
+                            "next": {
+                              "id": "TITLE_QUESTION",
+                              "type": "TitleQuestion",
+                              "required": true,
+                              "formLabel": "Give your job a headline",
+                              "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                              "placeholder": "E.g. Clear a garage full of old furniture",
+                              "maxLength": 70,
+                              "next": {
+                                "id": "ATTACHMENT_QUESTION",
+                                "type": "AttachmentQuestion",
+                                "required": false,
+                                "formLabel": "Would you like to add any photos or plans?",
+                                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                "next": {
+                                  "id": "POSTCODE_QUESTION",
+                                  "type": "PostalCodeQuestion",
+                                  "required": true,
+                                  "formLabel": "Postcode for the job",
+                                  "helpText": "To find a waste clearance company near you we need to know where you are based."
+                                }
+                              },
+                              "minLength": 10
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "8414",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I am not sure",
+                    "helpText": null,
+                    "next": {
+                      "id": "WORK_FOR_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Who is the work for?",
+                      "options": [
+                        {
+                          "id": "WORK_FOR_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Home",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Rental property I own or manage",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Business or commercial premises",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Development or construction site",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "URGENCY_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "When do you need this done?",
+                        "options": [
+                          {
+                            "id": "URGENCY_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Emergency – as soon as possible",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 2 weeks",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 1–3 months",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Flexible – I'm planning ahead",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "BUDGET_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": false,
+                          "formLabel": "What's your budget? (optional)",
+                          "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                          "options": [
+                            {
+                              "id": "BUDGET_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Under £500",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£500 – £2,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£2,000 – £10,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£10,000 – £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-5",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Over £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-6",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Not sure yet",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "DESCRIPTION_QUESTION",
+                            "type": "TextareaQuestion",
+                            "required": true,
+                            "formLabel": "Add a description to your job",
+                            "placeholder": "Describe the waste, roughly how much there is, where it is and how easy it is to load (stairs, parking).",
+                            "minLength": 20,
+                            "maxLength": 10000,
+                            "next": {
+                              "id": "TITLE_QUESTION",
+                              "type": "TitleQuestion",
+                              "required": true,
+                              "formLabel": "Give your job a headline",
+                              "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                              "placeholder": "E.g. Clear a garage full of old furniture",
+                              "maxLength": 70,
+                              "next": {
+                                "id": "ATTACHMENT_QUESTION",
+                                "type": "AttachmentQuestion",
+                                "required": false,
+                                "formLabel": "Would you like to add any photos or plans?",
+                                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                "next": {
+                                  "id": "POSTCODE_QUESTION",
+                                  "type": "PostalCodeQuestion",
+                                  "required": true,
+                                  "formLabel": "Postcode for the job",
+                                  "helpText": "To find a waste clearance company near you we need to know where you are based."
+                                }
+                              },
+                              "minLength": 10
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "House clearance",
+          "helpText": null,
+          "next": {
+            "id": "house",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What kind of clearance is it?",
+            "options": [
+              {
+                "id": "house-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Full house clearance",
+                "helpText": null
+              },
+              {
+                "id": "house-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Partial – a few rooms",
+                "helpText": null
+              },
+              {
+                "id": "house-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Loft, garage or shed",
+                "helpText": null
+              },
+              {
+                "id": "house-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Probate or bereavement clearance",
+                "helpText": null
+              },
+              {
+                "id": "house-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "End of tenancy clearance",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "propSize",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How big is the property?",
+              "options": [
+                {
+                  "id": "propSize-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flat",
+                  "helpText": null
+                },
+                {
+                  "id": "propSize-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–3 bedroom house",
+                  "helpText": null
+                },
+                {
+                  "id": "propSize-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "4+ bedroom house",
+                  "helpText": null
+                },
+                {
+                  "id": "propSize-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A single room or area",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "access",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How easy is it to load?",
+                "options": [
+                  {
+                    "id": "access-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Ground floor with parking outside",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Upper floor with a lift",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Upper floor, stairs only",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Restricted parking or access",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "2680",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Are there any hazardous materials that you know of?",
+                  "helpText": "e.g. Asbestos, white goods, mattress, CRT TV or monitor, fluorescent tubes, tyres, oil, petrol, diesel, or paint",
+                  "options": [
+                    {
+                      "id": "8412",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes",
+                      "helpText": null,
+                      "next": {
+                        "id": "2681",
+                        "type": "CheckboxQuestion",
+                        "required": true,
+                        "formLabel": "Select the hazardous materials that you're aware of:",
+                        "options": [
+                          {
+                            "id": "8415",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Asbestos",
+                            "helpText": null
+                          },
+                          {
+                            "id": "8416",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "White goods",
+                            "helpText": null
+                          },
+                          {
+                            "id": "8417",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Mattress",
+                            "helpText": null
+                          },
+                          {
+                            "id": "8418",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "CRT TV / Monitor",
+                            "helpText": null
+                          },
+                          {
+                            "id": "8419",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Fluorescent tubes",
+                            "helpText": null
+                          },
+                          {
+                            "id": "8420",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Tyres",
+                            "helpText": null
+                          },
+                          {
+                            "id": "8421",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Oil, petrol, diesel or paint",
+                            "helpText": null
+                          },
+                          {
+                            "id": "9333",
+                            "type": "TextChoiceOption",
+                            "formLabel": "Other",
+                            "helpText": null,
+                            "placeholder": "Other hazardous materials"
+                          }
+                        ],
+                        "next": {
+                          "id": "WORK_FOR_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "Who is the work for?",
+                          "options": [
+                            {
+                              "id": "WORK_FOR_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Home",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Rental property I own or manage",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Business or commercial premises",
+                              "helpText": null
+                            },
+                            {
+                              "id": "WORK_FOR_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Development or construction site",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "URGENCY_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": true,
+                            "formLabel": "When do you need this done?",
+                            "options": [
+                              {
+                                "id": "URGENCY_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Emergency – as soon as possible",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Within 2 weeks",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Within 1–3 months",
+                                "helpText": null
+                              },
+                              {
+                                "id": "URGENCY_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Flexible – I'm planning ahead",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "BUDGET_QUESTION",
+                              "type": "SelectQuestion",
+                              "required": false,
+                              "formLabel": "What's your budget? (optional)",
+                              "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                              "options": [
+                                {
+                                  "id": "BUDGET_QUESTION-1",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Under £500",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-2",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£500 – £2,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-3",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£2,000 – £10,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-4",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "£10,000 – £50,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-5",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Over £50,000",
+                                  "helpText": null
+                                },
+                                {
+                                  "id": "BUDGET_QUESTION-6",
+                                  "type": "StandardChoiceOption",
+                                  "formLabel": "Not sure yet",
+                                  "helpText": null
+                                }
+                              ],
+                              "next": {
+                                "id": "DESCRIPTION_QUESTION",
+                                "type": "TextareaQuestion",
+                                "required": true,
+                                "formLabel": "Add a description to your job",
+                                "placeholder": "Describe the waste, roughly how much there is, where it is and how easy it is to load (stairs, parking).",
+                                "minLength": 20,
+                                "maxLength": 10000,
+                                "next": {
+                                  "id": "TITLE_QUESTION",
+                                  "type": "TitleQuestion",
+                                  "required": true,
+                                  "formLabel": "Give your job a headline",
+                                  "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                  "placeholder": "E.g. Clear a garage full of old furniture",
+                                  "maxLength": 70,
+                                  "next": {
+                                    "id": "ATTACHMENT_QUESTION",
+                                    "type": "AttachmentQuestion",
+                                    "required": false,
+                                    "formLabel": "Would you like to add any photos or plans?",
+                                    "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                    "next": {
+                                      "id": "POSTCODE_QUESTION",
+                                      "type": "PostalCodeQuestion",
+                                      "required": true,
+                                      "formLabel": "Postcode for the job",
+                                      "helpText": "To find a waste clearance company near you we need to know where you are based."
+                                    }
+                                  },
+                                  "minLength": 10
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": "8413",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No",
+                      "helpText": null,
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Describe the waste, roughly how much there is, where it is and how easy it is to load (stairs, parking).",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Clear a garage full of old furniture",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a waste clearance company near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": "8414",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I am not sure",
+                      "helpText": null,
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Describe the waste, roughly how much there is, where it is and how easy it is to load (stairs, parking).",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Clear a garage full of old furniture",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a waste clearance company near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Bulk or commercial waste",
+          "helpText": null,
+          "next": {
+            "id": "bulk",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "bulk-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "One-off bulk collection",
+                "helpText": null
+              },
+              {
+                "id": "bulk-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Regular commercial waste collection",
+                "helpText": null
+              },
+              {
+                "id": "bulk-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Site clearance waste",
+                "helpText": null
+              },
+              {
+                "id": "bulk-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Recycling (cardboard, glass, electricals)",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "2679",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How much waste do you need clearing?",
+              "options": [
+                {
+                  "id": "8408",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small van or car load",
+                  "helpText": null
+                },
+                {
+                  "id": "8409",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Medium van load",
+                  "helpText": null
+                },
+                {
+                  "id": "8410",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large van load",
+                  "helpText": null
+                },
+                {
+                  "id": "8411",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full site clearance or more",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "2680",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Are there any hazardous materials that you know of?",
+                "helpText": "e.g. Asbestos, white goods, mattress, CRT TV or monitor, fluorescent tubes, tyres, oil, petrol, diesel, or paint",
+                "options": [
+                  {
+                    "id": "8412",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes",
+                    "helpText": null,
+                    "next": {
+                      "id": "2681",
+                      "type": "CheckboxQuestion",
+                      "required": true,
+                      "formLabel": "Select the hazardous materials that you're aware of:",
+                      "options": [
+                        {
+                          "id": "8415",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Asbestos",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8416",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "White goods",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8417",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Mattress",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8418",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "CRT TV / Monitor",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8419",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Fluorescent tubes",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8420",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Tyres",
+                          "helpText": null
+                        },
+                        {
+                          "id": "8421",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Oil, petrol, diesel or paint",
+                          "helpText": null
+                        },
+                        {
+                          "id": "9333",
+                          "type": "TextChoiceOption",
+                          "formLabel": "Other",
+                          "helpText": null,
+                          "placeholder": "Other hazardous materials"
+                        }
+                      ],
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Describe the waste, roughly how much there is, where it is and how easy it is to load (stairs, parking).",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Clear a garage full of old furniture",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a waste clearance company near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "8413",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No",
+                    "helpText": null,
+                    "next": {
+                      "id": "WORK_FOR_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Who is the work for?",
+                      "options": [
+                        {
+                          "id": "WORK_FOR_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Home",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Rental property I own or manage",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Business or commercial premises",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Development or construction site",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "URGENCY_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "When do you need this done?",
+                        "options": [
+                          {
+                            "id": "URGENCY_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Emergency – as soon as possible",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 2 weeks",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 1–3 months",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Flexible – I'm planning ahead",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "BUDGET_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": false,
+                          "formLabel": "What's your budget? (optional)",
+                          "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                          "options": [
+                            {
+                              "id": "BUDGET_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Under £500",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£500 – £2,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£2,000 – £10,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£10,000 – £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-5",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Over £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-6",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Not sure yet",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "DESCRIPTION_QUESTION",
+                            "type": "TextareaQuestion",
+                            "required": true,
+                            "formLabel": "Add a description to your job",
+                            "placeholder": "Describe the waste, roughly how much there is, where it is and how easy it is to load (stairs, parking).",
+                            "minLength": 20,
+                            "maxLength": 10000,
+                            "next": {
+                              "id": "TITLE_QUESTION",
+                              "type": "TitleQuestion",
+                              "required": true,
+                              "formLabel": "Give your job a headline",
+                              "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                              "placeholder": "E.g. Clear a garage full of old furniture",
+                              "maxLength": 70,
+                              "next": {
+                                "id": "ATTACHMENT_QUESTION",
+                                "type": "AttachmentQuestion",
+                                "required": false,
+                                "formLabel": "Would you like to add any photos or plans?",
+                                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                "next": {
+                                  "id": "POSTCODE_QUESTION",
+                                  "type": "PostalCodeQuestion",
+                                  "required": true,
+                                  "formLabel": "Postcode for the job",
+                                  "helpText": "To find a waste clearance company near you we need to know where you are based."
+                                }
+                              },
+                              "minLength": 10
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "8414",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I am not sure",
+                    "helpText": null,
+                    "next": {
+                      "id": "WORK_FOR_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Who is the work for?",
+                      "options": [
+                        {
+                          "id": "WORK_FOR_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Home",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Rental property I own or manage",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Business or commercial premises",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Development or construction site",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "URGENCY_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "When do you need this done?",
+                        "options": [
+                          {
+                            "id": "URGENCY_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Emergency – as soon as possible",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 2 weeks",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 1–3 months",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Flexible – I'm planning ahead",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "BUDGET_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": false,
+                          "formLabel": "What's your budget? (optional)",
+                          "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                          "options": [
+                            {
+                              "id": "BUDGET_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Under £500",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£500 – £2,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£2,000 – £10,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£10,000 – £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-5",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Over £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-6",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Not sure yet",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "DESCRIPTION_QUESTION",
+                            "type": "TextareaQuestion",
+                            "required": true,
+                            "formLabel": "Add a description to your job",
+                            "placeholder": "Describe the waste, roughly how much there is, where it is and how easy it is to load (stairs, parking).",
+                            "minLength": 20,
+                            "maxLength": 10000,
+                            "next": {
+                              "id": "TITLE_QUESTION",
+                              "type": "TitleQuestion",
+                              "required": true,
+                              "formLabel": "Give your job a headline",
+                              "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                              "placeholder": "E.g. Clear a garage full of old furniture",
+                              "maxLength": 70,
+                              "next": {
+                                "id": "ATTACHMENT_QUESTION",
+                                "type": "AttachmentQuestion",
+                                "required": false,
+                                "formLabel": "Would you like to add any photos or plans?",
+                                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                "next": {
+                                  "id": "POSTCODE_QUESTION",
+                                  "type": "PostalCodeQuestion",
+                                  "required": true,
+                                  "formLabel": "Postcode for the job",
+                                  "helpText": "To find a waste clearance company near you we need to know where you are based."
+                                }
+                              },
+                              "minLength": 10
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Skip hire",
+          "helpText": null,
+          "next": {
+            "id": "skip",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What size skip do you need?",
+            "options": [
+              {
+                "id": "skip-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mini skip (2–3 yards)",
+                "helpText": null
+              },
+              {
+                "id": "skip-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Midi skip (4–5 yards)",
+                "helpText": null
+              },
+              {
+                "id": "skip-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Builders skip (6–8 yards)",
+                "helpText": null
+              },
+              {
+                "id": "skip-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Large skip (10–12 yards)",
+                "helpText": null
+              },
+              {
+                "id": "skip-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Roll-on roll-off",
+                "helpText": null
+              },
+              {
+                "id": "skip-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Not sure – I'd like advice",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "skipPlace",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Where will the skip go?",
+              "options": [
+                {
+                  "id": "skipPlace-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "On my driveway or private land",
+                  "helpText": null
+                },
+                {
+                  "id": "skipPlace-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "On the road (permit needed)",
+                  "helpText": null
+                },
+                {
+                  "id": "skipPlace-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Wait-and-load collection instead",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "skipWaste",
+                "type": "CheckboxQuestion",
+                "required": true,
+                "formLabel": "What will go in it?",
+                "options": [
+                  {
+                    "id": "skipWaste-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "General household waste",
+                    "helpText": null
+                  },
+                  {
+                    "id": "skipWaste-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Builders' waste or rubble",
+                    "helpText": null
+                  },
+                  {
+                    "id": "skipWaste-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Garden waste",
+                    "helpText": null
+                  },
+                  {
+                    "id": "skipWaste-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Soil",
+                    "helpText": null
+                  },
+                  {
+                    "id": "skipWaste-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Mixed",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the waste, roughly how much there is, where it is and how easy it is to load (stairs, parking).",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Clear a garage full of old furniture",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a waste clearance company near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 105,
+      "name": "Waste Management & Clearance",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "builders-waste-clearance": "builders",
+    "bulk-waste-removal-contractor": "bulk",
+    "house-clearance-contractor": "house",
+    "rubbish-removal-contractor": "rubbish",
+    "skip-hire-company": "skip"
+  }
+}

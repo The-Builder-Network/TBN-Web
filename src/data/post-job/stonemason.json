@@ -1,0 +1,1135 @@
+{
+  "questionTree": {
+    "id": "971f10ad-1f53-54fa-a42d-851599bcab99",
+    "name": "Stonemason",
+    "schema": {
+      "id": "2762",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What type of masonry service do you require?",
+      "options": [
+        {
+          "id": "8583",
+          "type": "StandardChoiceOption",
+          "formLabel": "Building",
+          "helpText": null,
+          "next": {
+            "id": "2763",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of stonework do you want?",
+            "options": [
+              {
+                "id": "8587",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ashlar",
+                "helpText": "Any type of finely dressed, shaped stone"
+              },
+              {
+                "id": "8588",
+                "type": "StandardChoiceOption",
+                "formLabel": "Random rubble",
+                "helpText": "Irregular shaped, non-dressed stone, built with mortar"
+              },
+              {
+                "id": "8589",
+                "type": "StandardChoiceOption",
+                "formLabel": "Dry stone",
+                "helpText": "Irregular shaped stone boundary walls, built without mortar"
+              },
+              {
+                "id": "8590",
+                "type": "StandardChoiceOption",
+                "formLabel": "Other / I'm not sure",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "2764",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How large is the job?",
+              "options": [
+                {
+                  "id": "8591",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small",
+                  "helpText": "E.g. garden walls, chimney, section of wall, etc."
+                },
+                {
+                  "id": "8592",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Medium",
+                  "helpText": "E.g. single wall, multiple areas, garage or outbuilding, etc."
+                },
+                {
+                  "id": "8593",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large",
+                  "helpText": "Multiple walls"
+                },
+                {
+                  "id": "8594",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "X-large",
+                  "helpText": "Whole property"
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include any details you think the stonemason should know (type of stone, size of the area, condition, etc.)",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Rebuild collapsed dry stone wall",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a stonemason near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "8584",
+          "type": "StandardChoiceOption",
+          "formLabel": "Repairing",
+          "helpText": null,
+          "next": {
+            "id": "2766",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of stonework do you need repaired?",
+            "options": [
+              {
+                "id": "8595",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ashlar",
+                "helpText": "Any type of finely dressed, shaped stone"
+              },
+              {
+                "id": "8596",
+                "type": "StandardChoiceOption",
+                "formLabel": "Random rubble",
+                "helpText": "Irregular shaped, non-dressed stone, built with mortar"
+              },
+              {
+                "id": "8597",
+                "type": "StandardChoiceOption",
+                "formLabel": "Dry stone",
+                "helpText": "Irregular shaped stone boundary walls, built without mortar"
+              },
+              {
+                "id": "8598",
+                "type": "StandardChoiceOption",
+                "formLabel": "Other / I'm not sure",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "2764",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How large is the job?",
+              "options": [
+                {
+                  "id": "8591",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small",
+                  "helpText": "E.g. garden walls, chimney, section of wall, etc."
+                },
+                {
+                  "id": "8592",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Medium",
+                  "helpText": "E.g. single wall, multiple areas, garage or outbuilding, etc."
+                },
+                {
+                  "id": "8593",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large",
+                  "helpText": "Multiple walls"
+                },
+                {
+                  "id": "8594",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "X-large",
+                  "helpText": "Whole property"
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include any details you think the stonemason should know (type of stone, size of the area, condition, etc.)",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Rebuild collapsed dry stone wall",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a stonemason near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "8585",
+          "type": "StandardChoiceOption",
+          "formLabel": "Repointing",
+          "helpText": null,
+          "next": {
+            "id": "2769",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of stonework do you need repointed?",
+            "options": [
+              {
+                "id": "8599",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ashlar",
+                "helpText": "Any type of finely dressed, shaped stone"
+              },
+              {
+                "id": "8600",
+                "type": "StandardChoiceOption",
+                "formLabel": "Random rubble",
+                "helpText": "Irregular shaped, non-dressed stone, built with mortar"
+              },
+              {
+                "id": "8601",
+                "type": "StandardChoiceOption",
+                "formLabel": "Other / I'm not sure",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "2764",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How large is the job?",
+              "options": [
+                {
+                  "id": "8591",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small",
+                  "helpText": "E.g. garden walls, chimney, section of wall, etc."
+                },
+                {
+                  "id": "8592",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Medium",
+                  "helpText": "E.g. single wall, multiple areas, garage or outbuilding, etc."
+                },
+                {
+                  "id": "8593",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large",
+                  "helpText": "Multiple walls"
+                },
+                {
+                  "id": "8594",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "X-large",
+                  "helpText": "Whole property"
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include any details you think the stonemason should know (type of stone, size of the area, condition, etc.)",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Rebuild collapsed dry stone wall",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a stonemason near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "2762-add1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Stone restoration",
+          "helpText": "Cleaning, repairing and replacing worn stone",
+          "next": {
+            "id": "restore",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What restoration work do you need?",
+            "options": [
+              {
+                "id": "restore-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Cleaning stonework",
+                "helpText": null
+              },
+              {
+                "id": "restore-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repairing damaged or eroded stone",
+                "helpText": null
+              },
+              {
+                "id": "restore-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Replacing individual stones",
+                "helpText": null
+              },
+              {
+                "id": "restore-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repointing in lime mortar",
+                "helpText": null
+              },
+              {
+                "id": "restore-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Carving or replacing features",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "2764",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How large is the job?",
+              "options": [
+                {
+                  "id": "8591",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small",
+                  "helpText": "E.g. garden walls, chimney, section of wall, etc."
+                },
+                {
+                  "id": "8592",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Medium",
+                  "helpText": "E.g. single wall, multiple areas, garage or outbuilding, etc."
+                },
+                {
+                  "id": "8593",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large",
+                  "helpText": "Multiple walls"
+                },
+                {
+                  "id": "8594",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "X-large",
+                  "helpText": "Whole property"
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include any details you think the stonemason should know (type of stone, size of the area, condition, etc.)",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Rebuild collapsed dry stone wall",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a stonemason near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "2762-add2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Natural stone installation",
+          "helpText": "Worktops, floors, fireplaces, cladding, steps",
+          "next": {
+            "id": "natural",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What needs installing?",
+            "options": [
+              {
+                "id": "natural-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Kitchen worktops",
+                "helpText": null
+              },
+              {
+                "id": "natural-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Flooring",
+                "helpText": null
+              },
+              {
+                "id": "natural-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fireplace or hearth",
+                "helpText": null
+              },
+              {
+                "id": "natural-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Wall cladding",
+                "helpText": null
+              },
+              {
+                "id": "natural-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Steps or paving",
+                "helpText": null
+              },
+              {
+                "id": "natural-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "What needs installing?"
+              }
+            ],
+            "next": {
+              "id": "stoneType",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Which stone?",
+              "options": [
+                {
+                  "id": "stoneType-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Granite",
+                  "helpText": null
+                },
+                {
+                  "id": "stoneType-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Marble",
+                  "helpText": null
+                },
+                {
+                  "id": "stoneType-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Limestone",
+                  "helpText": null
+                },
+                {
+                  "id": "stoneType-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Sandstone",
+                  "helpText": null
+                },
+                {
+                  "id": "stoneType-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Slate",
+                  "helpText": null
+                },
+                {
+                  "id": "stoneType-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Quartz or engineered stone",
+                  "helpText": null
+                },
+                {
+                  "id": "stoneType-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not decided",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "stoneSupply",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is supplying the stone?",
+                "options": [
+                  {
+                    "id": "stoneSupply-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I'll supply it",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stoneSupply-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "The stonemason should supply it",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details you think the stonemason should know (type of stone, size of the area, condition, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Rebuild collapsed dry stone wall",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a stonemason near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 93,
+      "name": "Stonemason",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "natural-stone-installer": "natural",
+    "stone-restoration-specialist": "restore",
+    "stonemason": "2762"
+  }
+}

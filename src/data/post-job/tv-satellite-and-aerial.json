@@ -1,0 +1,930 @@
+{
+  "questionTree": {
+    "id": "d4b5ef53-b109-5940-a71a-984e46c78ea7",
+    "name": "TV, Satellite & Aerial",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What do you need help with?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "TV aerial",
+          "helpText": "Freeview installation, repair or poor signal",
+          "next": {
+            "id": "aerial",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What needs doing to the aerial?",
+            "options": [
+              {
+                "id": "aerial-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New aerial installation",
+                "helpText": null
+              },
+              {
+                "id": "aerial-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Replace an old aerial",
+                "helpText": null
+              },
+              {
+                "id": "aerial-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fix poor or no signal",
+                "helpText": null
+              },
+              {
+                "id": "aerial-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Realign or re-secure the aerial",
+                "helpText": null
+              },
+              {
+                "id": "aerial-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Loft aerial installation",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "position",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Where is the aerial, or where should it go?",
+              "options": [
+                {
+                  "id": "position-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "On the roof or chimney",
+                  "helpText": null
+                },
+                {
+                  "id": "position-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "On a wall bracket",
+                  "helpText": null
+                },
+                {
+                  "id": "position-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "In the loft",
+                  "helpText": null
+                },
+                {
+                  "id": "position-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not sure – I'd like advice",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "tvs",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How many TVs need a signal?",
+                "options": [
+                  {
+                    "id": "tvs-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1",
+                    "helpText": null
+                  },
+                  {
+                    "id": "tvs-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–3",
+                    "helpText": null
+                  },
+                  {
+                    "id": "tvs-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "4 or more",
+                    "helpText": null
+                  },
+                  {
+                    "id": "tvs-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A communal system for a block of flats",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the problem or what you'd like installed, where the aerial or dish is, and how many TVs need a signal.",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. New TV aerial and two extra TV points",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an aerial installer near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Satellite dish",
+          "helpText": "Sky, Freesat or communal dish",
+          "next": {
+            "id": "sat",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What satellite work do you need?",
+            "options": [
+              {
+                "id": "sat-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New dish installation",
+                "helpText": null
+              },
+              {
+                "id": "sat-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Move or realign a dish",
+                "helpText": null
+              },
+              {
+                "id": "sat-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repair or replace a dish or LNB",
+                "helpText": null
+              },
+              {
+                "id": "sat-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Remove a dish",
+                "helpText": null
+              },
+              {
+                "id": "sat-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Communal satellite system",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "tvs",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many TVs need a signal?",
+              "options": [
+                {
+                  "id": "tvs-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1",
+                  "helpText": null
+                },
+                {
+                  "id": "tvs-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–3",
+                  "helpText": null
+                },
+                {
+                  "id": "tvs-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "4 or more",
+                  "helpText": null
+                },
+                {
+                  "id": "tvs-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A communal system for a block of flats",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Describe the problem or what you'd like installed, where the aerial or dish is, and how many TVs need a signal.",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. New TV aerial and two extra TV points",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find an aerial installer near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Wall-mounting a TV",
+          "helpText": null,
+          "next": {
+            "id": "mount",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What size is the TV?",
+            "options": [
+              {
+                "id": "mount-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Up to 42 inch",
+                "helpText": null
+              },
+              {
+                "id": "mount-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "43–55 inch",
+                "helpText": null
+              },
+              {
+                "id": "mount-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "56–65 inch",
+                "helpText": null
+              },
+              {
+                "id": "mount-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Over 65 inch",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "wall",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of wall is it going on?",
+              "options": [
+                {
+                  "id": "wall-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Brick or block",
+                  "helpText": null
+                },
+                {
+                  "id": "wall-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Plasterboard or stud wall",
+                  "helpText": null
+                },
+                {
+                  "id": "wall-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Over a fireplace or chimney breast",
+                  "helpText": null
+                },
+                {
+                  "id": "wall-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Don't know",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "cables",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Do you want the cables hidden?",
+                "options": [
+                  {
+                    "id": "cables-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes – chased into the wall",
+                    "helpText": null
+                  },
+                  {
+                    "id": "cables-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes – in trunking",
+                    "helpText": null
+                  },
+                  {
+                    "id": "cables-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the problem or what you'd like installed, where the aerial or dish is, and how many TVs need a signal.",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. New TV aerial and two extra TV points",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an aerial installer near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Extra TV points around the home",
+          "helpText": null,
+          "next": {
+            "id": "points",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "How many extra TV points do you need?",
+            "options": [
+              {
+                "id": "points-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "1",
+                "helpText": null
+              },
+              {
+                "id": "points-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "2–3",
+                "helpText": null
+              },
+              {
+                "id": "points-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "4 or more",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "source",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What should the new points carry?",
+              "options": [
+                {
+                  "id": "source-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Freeview (aerial)",
+                  "helpText": null
+                },
+                {
+                  "id": "source-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Satellite",
+                  "helpText": null
+                },
+                {
+                  "id": "source-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Both",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Describe the problem or what you'd like installed, where the aerial or dish is, and how many TVs need a signal.",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. New TV aerial and two extra TV points",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find an aerial installer near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 100,
+      "name": "TV, Satellite & Aerial",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "aerial-installer": "aerial",
+    "satellite-installer": "sat",
+    "tv-aerial-engineer": "start"
+  }
+}

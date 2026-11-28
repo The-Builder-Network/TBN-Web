@@ -1,0 +1,1508 @@
+{
+  "questionTree": {
+    "id": "cf2cef28-f4b5-5d61-a0cb-b4a2fbb5b29b",
+    "name": "Yard, Grounds & Site Clearance",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What clearance do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Overgrown garden or grounds",
+          "helpText": null,
+          "next": {
+            "id": "grounds",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What needs clearing?",
+            "options": [
+              {
+                "id": "grounds-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Overgrown grass and weeds",
+                "helpText": null
+              },
+              {
+                "id": "grounds-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Brambles and shrubs",
+                "helpText": null
+              },
+              {
+                "id": "grounds-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Small trees",
+                "helpText": null
+              },
+              {
+                "id": "grounds-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Rubbish and debris",
+                "helpText": null
+              },
+              {
+                "id": "grounds-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Old sheds or structures",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "size",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How large is the area?",
+              "options": [
+                {
+                  "id": "size-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small garden or yard",
+                  "helpText": null
+                },
+                {
+                  "id": "size-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large garden",
+                  "helpText": null
+                },
+                {
+                  "id": "size-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Up to 1 acre",
+                  "helpText": null
+                },
+                {
+                  "id": "size-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1–5 acres",
+                  "helpText": null
+                },
+                {
+                  "id": "size-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 5 acres",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "waste",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What should happen to the waste?",
+                "options": [
+                  {
+                    "id": "waste-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Take it all away",
+                    "helpText": null
+                  },
+                  {
+                    "id": "waste-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Chip or compost on site",
+                    "helpText": null
+                  },
+                  {
+                    "id": "waste-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Leave it on site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "machines",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Can machinery get to the area?",
+                  "options": [
+                    {
+                      "id": "machines-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes – vehicle access",
+                      "helpText": null
+                    },
+                    {
+                      "id": "machines-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Narrow access only",
+                      "helpText": null
+                    },
+                    {
+                      "id": "machines-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No vehicle access",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the area, what needs clearing, access for machinery and what should happen to the waste.",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Clear an overgrown half-acre plot",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a site clearance contractor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Land or plot clearance",
+          "helpText": null,
+          "next": {
+            "id": "land",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What is the land being cleared for?",
+            "options": [
+              {
+                "id": "land-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "A building plot",
+                "helpText": null
+              },
+              {
+                "id": "land-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Agricultural use",
+                "helpText": null
+              },
+              {
+                "id": "land-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Sale or development",
+                "helpText": null
+              },
+              {
+                "id": "land-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Restoring neglected land",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "landWhat",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "What needs removing?",
+              "options": [
+                {
+                  "id": "landWhat-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Vegetation and scrub",
+                  "helpText": null
+                },
+                {
+                  "id": "landWhat-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Trees and stumps",
+                  "helpText": null
+                },
+                {
+                  "id": "landWhat-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Fly-tipped waste",
+                  "helpText": null
+                },
+                {
+                  "id": "landWhat-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Old structures or foundations",
+                  "helpText": null
+                },
+                {
+                  "id": "landWhat-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Topsoil strip",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "size",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How large is the area?",
+                "options": [
+                  {
+                    "id": "size-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Small garden or yard",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Large garden",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Up to 1 acre",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1–5 acres",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 5 acres",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "waste",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What should happen to the waste?",
+                  "options": [
+                    {
+                      "id": "waste-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Take it all away",
+                      "helpText": null
+                    },
+                    {
+                      "id": "waste-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Chip or compost on site",
+                      "helpText": null
+                    },
+                    {
+                      "id": "waste-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Leave it on site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "machines",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Can machinery get to the area?",
+                    "options": [
+                      {
+                        "id": "machines-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Yes – vehicle access",
+                        "helpText": null
+                      },
+                      {
+                        "id": "machines-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Narrow access only",
+                        "helpText": null
+                      },
+                      {
+                        "id": "machines-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "No vehicle access",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "WORK_FOR_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Who is the work for?",
+                      "options": [
+                        {
+                          "id": "WORK_FOR_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Home",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Rental property I own or manage",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Business or commercial premises",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Development or construction site",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "URGENCY_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "When do you need this done?",
+                        "options": [
+                          {
+                            "id": "URGENCY_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Emergency – as soon as possible",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 2 weeks",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 1–3 months",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Flexible – I'm planning ahead",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "BUDGET_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": false,
+                          "formLabel": "What's your budget? (optional)",
+                          "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                          "options": [
+                            {
+                              "id": "BUDGET_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Under £500",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£500 – £2,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£2,000 – £10,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£10,000 – £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-5",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Over £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-6",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Not sure yet",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "DESCRIPTION_QUESTION",
+                            "type": "TextareaQuestion",
+                            "required": true,
+                            "formLabel": "Add a description to your job",
+                            "placeholder": "Describe the area, what needs clearing, access for machinery and what should happen to the waste.",
+                            "minLength": 20,
+                            "maxLength": 10000,
+                            "next": {
+                              "id": "TITLE_QUESTION",
+                              "type": "TitleQuestion",
+                              "required": true,
+                              "formLabel": "Give your job a headline",
+                              "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                              "placeholder": "E.g. Clear an overgrown half-acre plot",
+                              "maxLength": 70,
+                              "next": {
+                                "id": "ATTACHMENT_QUESTION",
+                                "type": "AttachmentQuestion",
+                                "required": false,
+                                "formLabel": "Would you like to add any photos or plans?",
+                                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                "next": {
+                                  "id": "POSTCODE_QUESTION",
+                                  "type": "PostalCodeQuestion",
+                                  "required": true,
+                                  "formLabel": "Postcode for the job",
+                                  "helpText": "To find a site clearance contractor near you we need to know where you are based."
+                                }
+                              },
+                              "minLength": 10
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Construction site clearance",
+          "helpText": null,
+          "next": {
+            "id": "site",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What site clearance do you need?",
+            "options": [
+              {
+                "id": "site-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Pre-construction clearance",
+                "helpText": null
+              },
+              {
+                "id": "site-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "End-of-build clearance",
+                "helpText": null
+              },
+              {
+                "id": "site-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Demolition debris removal",
+                "helpText": null
+              },
+              {
+                "id": "site-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Removal of contaminated material",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "landWhat",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "What needs removing?",
+              "options": [
+                {
+                  "id": "landWhat-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Vegetation and scrub",
+                  "helpText": null
+                },
+                {
+                  "id": "landWhat-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Trees and stumps",
+                  "helpText": null
+                },
+                {
+                  "id": "landWhat-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Fly-tipped waste",
+                  "helpText": null
+                },
+                {
+                  "id": "landWhat-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Old structures or foundations",
+                  "helpText": null
+                },
+                {
+                  "id": "landWhat-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Topsoil strip",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "size",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How large is the area?",
+                "options": [
+                  {
+                    "id": "size-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Small garden or yard",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Large garden",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Up to 1 acre",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1–5 acres",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 5 acres",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "waste",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What should happen to the waste?",
+                  "options": [
+                    {
+                      "id": "waste-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Take it all away",
+                      "helpText": null
+                    },
+                    {
+                      "id": "waste-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Chip or compost on site",
+                      "helpText": null
+                    },
+                    {
+                      "id": "waste-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Leave it on site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "machines",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Can machinery get to the area?",
+                    "options": [
+                      {
+                        "id": "machines-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Yes – vehicle access",
+                        "helpText": null
+                      },
+                      {
+                        "id": "machines-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Narrow access only",
+                        "helpText": null
+                      },
+                      {
+                        "id": "machines-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "No vehicle access",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "WORK_FOR_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Who is the work for?",
+                      "options": [
+                        {
+                          "id": "WORK_FOR_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Home",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Rental property I own or manage",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Business or commercial premises",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Development or construction site",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "URGENCY_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "When do you need this done?",
+                        "options": [
+                          {
+                            "id": "URGENCY_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Emergency – as soon as possible",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 2 weeks",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 1–3 months",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Flexible – I'm planning ahead",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "BUDGET_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": false,
+                          "formLabel": "What's your budget? (optional)",
+                          "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                          "options": [
+                            {
+                              "id": "BUDGET_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Under £500",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£500 – £2,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£2,000 – £10,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£10,000 – £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-5",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Over £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-6",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Not sure yet",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "DESCRIPTION_QUESTION",
+                            "type": "TextareaQuestion",
+                            "required": true,
+                            "formLabel": "Add a description to your job",
+                            "placeholder": "Describe the area, what needs clearing, access for machinery and what should happen to the waste.",
+                            "minLength": 20,
+                            "maxLength": 10000,
+                            "next": {
+                              "id": "TITLE_QUESTION",
+                              "type": "TitleQuestion",
+                              "required": true,
+                              "formLabel": "Give your job a headline",
+                              "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                              "placeholder": "E.g. Clear an overgrown half-acre plot",
+                              "maxLength": 70,
+                              "next": {
+                                "id": "ATTACHMENT_QUESTION",
+                                "type": "AttachmentQuestion",
+                                "required": false,
+                                "formLabel": "Would you like to add any photos or plans?",
+                                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                "next": {
+                                  "id": "POSTCODE_QUESTION",
+                                  "type": "PostalCodeQuestion",
+                                  "required": true,
+                                  "formLabel": "Postcode for the job",
+                                  "helpText": "To find a site clearance contractor near you we need to know where you are based."
+                                }
+                              },
+                              "minLength": 10
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Vegetation clearance",
+          "helpText": "Brambles, scrub, invasive plants",
+          "next": {
+            "id": "veg",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What vegetation needs clearing?",
+            "options": [
+              {
+                "id": "veg-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Brambles and scrub",
+                "helpText": null
+              },
+              {
+                "id": "veg-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Japanese knotweed or other invasive species",
+                "helpText": null
+              },
+              {
+                "id": "veg-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ivy",
+                "helpText": null
+              },
+              {
+                "id": "veg-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Hedges or saplings",
+                "helpText": null
+              },
+              {
+                "id": "veg-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Reeds or waterways",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "size",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How large is the area?",
+              "options": [
+                {
+                  "id": "size-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small garden or yard",
+                  "helpText": null
+                },
+                {
+                  "id": "size-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large garden",
+                  "helpText": null
+                },
+                {
+                  "id": "size-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Up to 1 acre",
+                  "helpText": null
+                },
+                {
+                  "id": "size-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1–5 acres",
+                  "helpText": null
+                },
+                {
+                  "id": "size-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 5 acres",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "waste",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What should happen to the waste?",
+                "options": [
+                  {
+                    "id": "waste-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Take it all away",
+                    "helpText": null
+                  },
+                  {
+                    "id": "waste-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Chip or compost on site",
+                    "helpText": null
+                  },
+                  {
+                    "id": "waste-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Leave it on site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "machines",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Can machinery get to the area?",
+                  "options": [
+                    {
+                      "id": "machines-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes – vehicle access",
+                      "helpText": null
+                    },
+                    {
+                      "id": "machines-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Narrow access only",
+                      "helpText": null
+                    },
+                    {
+                      "id": "machines-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No vehicle access",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the area, what needs clearing, access for machinery and what should happen to the waste.",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Clear an overgrown half-acre plot",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a site clearance contractor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Ongoing yard or grounds maintenance",
+          "helpText": null,
+          "next": {
+            "id": "yard",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What maintenance do you need?",
+            "options": [
+              {
+                "id": "yard-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "A one-off tidy",
+                "helpText": null
+              },
+              {
+                "id": "yard-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Regular maintenance",
+                "helpText": null
+              },
+              {
+                "id": "yard-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Weed control",
+                "helpText": null
+              },
+              {
+                "id": "yard-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Litter picking",
+                "helpText": null
+              },
+              {
+                "id": "yard-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Sweeping and jet washing",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "yardType",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of site is it?",
+              "options": [
+                {
+                  "id": "yardType-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial yard",
+                  "helpText": null
+                },
+                {
+                  "id": "yardType-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Car park",
+                  "helpText": null
+                },
+                {
+                  "id": "yardType-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Farmyard",
+                  "helpText": null
+                },
+                {
+                  "id": "yardType-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial premises grounds",
+                  "helpText": null
+                },
+                {
+                  "id": "yardType-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Communal grounds of flats",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "size",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How large is the area?",
+                "options": [
+                  {
+                    "id": "size-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Small garden or yard",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Large garden",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Up to 1 acre",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1–5 acres",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 5 acres",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "waste",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What should happen to the waste?",
+                  "options": [
+                    {
+                      "id": "waste-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Take it all away",
+                      "helpText": null
+                    },
+                    {
+                      "id": "waste-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Chip or compost on site",
+                      "helpText": null
+                    },
+                    {
+                      "id": "waste-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Leave it on site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "machines",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Can machinery get to the area?",
+                    "options": [
+                      {
+                        "id": "machines-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Yes – vehicle access",
+                        "helpText": null
+                      },
+                      {
+                        "id": "machines-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Narrow access only",
+                        "helpText": null
+                      },
+                      {
+                        "id": "machines-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "No vehicle access",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "WORK_FOR_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Who is the work for?",
+                      "options": [
+                        {
+                          "id": "WORK_FOR_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Home",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Rental property I own or manage",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Business or commercial premises",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Development or construction site",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "URGENCY_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "When do you need this done?",
+                        "options": [
+                          {
+                            "id": "URGENCY_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Emergency – as soon as possible",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 2 weeks",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 1–3 months",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Flexible – I'm planning ahead",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "BUDGET_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": false,
+                          "formLabel": "What's your budget? (optional)",
+                          "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                          "options": [
+                            {
+                              "id": "BUDGET_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Under £500",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£500 – £2,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£2,000 – £10,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£10,000 – £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-5",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Over £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-6",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Not sure yet",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "DESCRIPTION_QUESTION",
+                            "type": "TextareaQuestion",
+                            "required": true,
+                            "formLabel": "Add a description to your job",
+                            "placeholder": "Describe the area, what needs clearing, access for machinery and what should happen to the waste.",
+                            "minLength": 20,
+                            "maxLength": 10000,
+                            "next": {
+                              "id": "TITLE_QUESTION",
+                              "type": "TitleQuestion",
+                              "required": true,
+                              "formLabel": "Give your job a headline",
+                              "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                              "placeholder": "E.g. Clear an overgrown half-acre plot",
+                              "maxLength": 70,
+                              "next": {
+                                "id": "ATTACHMENT_QUESTION",
+                                "type": "AttachmentQuestion",
+                                "required": false,
+                                "formLabel": "Would you like to add any photos or plans?",
+                                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                "next": {
+                                  "id": "POSTCODE_QUESTION",
+                                  "type": "PostalCodeQuestion",
+                                  "required": true,
+                                  "formLabel": "Postcode for the job",
+                                  "helpText": "To find a site clearance contractor near you we need to know where you are based."
+                                }
+                              },
+                              "minLength": 10
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 111,
+      "name": "Yard, Grounds & Site Clearance",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "grounds-clearance-contractor": "grounds",
+    "land-clearance-contractor": "land",
+    "site-clearance-contractor": "site",
+    "vegetation-clearance-contractor": "veg",
+    "yard-maintenance-contractor": "yard"
+  }
+}

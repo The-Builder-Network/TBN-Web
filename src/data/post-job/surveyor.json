@@ -1,0 +1,2712 @@
+{
+  "questionTree": {
+    "id": "140cd7b2-2b60-5fba-a1ce-ae6013848053",
+    "name": "Surveyor",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What kind of survey or surveying service do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Survey of a home I'm buying or own",
+          "helpText": "RICS Home Survey levels 1–3, condition surveys",
+          "next": {
+            "id": "homebuy",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of survey do you need?",
+            "options": [
+              {
+                "id": "homebuy-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "RICS Home Survey Level 1",
+                "helpText": "Condition report for newer, conventional homes"
+              },
+              {
+                "id": "homebuy-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "RICS Home Survey Level 2",
+                "helpText": "Formerly the HomeBuyer Report"
+              },
+              {
+                "id": "homebuy-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "RICS Home Survey Level 3",
+                "helpText": "Full building survey for older or altered homes"
+              },
+              {
+                "id": "homebuy-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Stock condition survey",
+                "helpText": "For landlords and housing providers with several properties"
+              },
+              {
+                "id": "homebuy-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Not sure – surveyor to advise",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "purpose",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What do you need the survey for?",
+              "options": [
+                {
+                  "id": "purpose-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Buying",
+                  "helpText": null
+                },
+                {
+                  "id": "purpose-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Selling",
+                  "helpText": null
+                },
+                {
+                  "id": "purpose-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Remortgaging",
+                  "helpText": null
+                },
+                {
+                  "id": "purpose-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Planning building work",
+                  "helpText": null
+                },
+                {
+                  "id": "purpose-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A dispute",
+                  "helpText": null
+                },
+                {
+                  "id": "purpose-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "An insurance claim",
+                  "helpText": null
+                },
+                {
+                  "id": "purpose-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Maintenance planning",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "property",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "property-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat or maisonette",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Commercial or mixed-use building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Land or development site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "age",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Roughly how old is the property?",
+                  "options": [
+                    {
+                      "id": "age-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Before 1900",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1900–1945",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1946–1999",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "2000 or newer",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-5",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Not sure",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the property or site, what you need the survey for and any concerns or deadlines (e.g. exchange date)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Level 2 survey on a Victorian terrace I'm buying",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a surveyor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Building, defect or structural survey",
+          "helpText": null,
+          "next": {
+            "id": "building",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need the surveyor to look at?",
+            "options": [
+              {
+                "id": "building-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Full building survey",
+                "helpText": null
+              },
+              {
+                "id": "building-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "A specific defect (cracking, movement, damp)",
+                "helpText": null
+              },
+              {
+                "id": "building-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Structural concerns",
+                "helpText": null
+              },
+              {
+                "id": "building-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Roof condition",
+                "helpText": null
+              },
+              {
+                "id": "building-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "A historic or listed building",
+                "helpText": null
+              },
+              {
+                "id": "building-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Specification and contract administration for building work",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "purpose",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What do you need the survey for?",
+              "options": [
+                {
+                  "id": "purpose-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Buying",
+                  "helpText": null
+                },
+                {
+                  "id": "purpose-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Selling",
+                  "helpText": null
+                },
+                {
+                  "id": "purpose-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Remortgaging",
+                  "helpText": null
+                },
+                {
+                  "id": "purpose-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Planning building work",
+                  "helpText": null
+                },
+                {
+                  "id": "purpose-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A dispute",
+                  "helpText": null
+                },
+                {
+                  "id": "purpose-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "An insurance claim",
+                  "helpText": null
+                },
+                {
+                  "id": "purpose-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Maintenance planning",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "property",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "property-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat or maisonette",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Commercial or mixed-use building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Land or development site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "age",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Roughly how old is the property?",
+                  "options": [
+                    {
+                      "id": "age-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Before 1900",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1900–1945",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1946–1999",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "2000 or newer",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-5",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Not sure",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the property or site, what you need the survey for and any concerns or deadlines (e.g. exchange date)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Level 2 survey on a Victorian terrace I'm buying",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a surveyor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Measured, topographical or 3D survey",
+          "helpText": null,
+          "next": {
+            "id": "measured",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What survey do you need?",
+            "options": [
+              {
+                "id": "measured-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Measured building survey (floor plans, elevations, sections)",
+                "helpText": null
+              },
+              {
+                "id": "measured-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Topographical survey",
+                "helpText": null
+              },
+              {
+                "id": "measured-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "3D laser scan or point cloud",
+                "helpText": null
+              },
+              {
+                "id": "measured-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Drone or aerial survey",
+                "helpText": null
+              },
+              {
+                "id": "measured-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Underground utility survey",
+                "helpText": null
+              },
+              {
+                "id": "measured-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Setting out or engineering survey",
+                "helpText": null
+              },
+              {
+                "id": "measured-7",
+                "type": "StandardChoiceOption",
+                "formLabel": "Land area or boundary mapping",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "deliverable",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "What output do you need?",
+              "options": [
+                {
+                  "id": "deliverable-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2D CAD drawings",
+                  "helpText": null
+                },
+                {
+                  "id": "deliverable-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "3D model or BIM (e.g. Revit)",
+                  "helpText": null
+                },
+                {
+                  "id": "deliverable-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Point cloud",
+                  "helpText": null
+                },
+                {
+                  "id": "deliverable-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Aerial images or orthophoto",
+                  "helpText": null
+                },
+                {
+                  "id": "deliverable-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Written report",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "siteSize",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How big is the site or building?",
+                "options": [
+                  {
+                    "id": "siteSize-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A single room or small plot",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteSize-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A house and garden",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteSize-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A large building or site (up to 1 hectare)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "siteSize-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Over 1 hectare or a long route",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "measPurpose",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What's the survey for?",
+                  "options": [
+                    {
+                      "id": "measPurpose-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "A planning application",
+                      "helpText": null
+                    },
+                    {
+                      "id": "measPurpose-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Architectural design",
+                      "helpText": null
+                    },
+                    {
+                      "id": "measPurpose-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Construction or setting out",
+                      "helpText": null
+                    },
+                    {
+                      "id": "measPurpose-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "A legal or boundary matter",
+                      "helpText": null
+                    },
+                    {
+                      "id": "measPurpose-5",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Asset records",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the property or site, what you need the survey for and any concerns or deadlines (e.g. exchange date)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Level 2 survey on a Victorian terrace I'm buying",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a surveyor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Boundary, party wall or rights of light",
+          "helpText": null,
+          "next": {
+            "id": "boundary",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What's the matter?",
+            "options": [
+              {
+                "id": "boundary-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Boundary dispute",
+                "helpText": null
+              },
+              {
+                "id": "boundary-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Confirming a boundary for a sale or Land Registry",
+                "helpText": null
+              },
+              {
+                "id": "boundary-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Party wall notice for building work",
+                "helpText": null
+              },
+              {
+                "id": "boundary-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Rights of light assessment",
+                "helpText": null
+              },
+              {
+                "id": "boundary-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Right of way or easement",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "role",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What's your role?",
+              "options": [
+                {
+                  "id": "role-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "I'm the owner planning the work",
+                  "helpText": null
+                },
+                {
+                  "id": "role-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "I'm the neighbour affected",
+                  "helpText": null
+                },
+                {
+                  "id": "role-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Developer",
+                  "helpText": null
+                },
+                {
+                  "id": "role-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Solicitor or agent acting for a client",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "property",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "property-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat or maisonette",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Commercial or mixed-use building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Land or development site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "age",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Roughly how old is the property?",
+                  "options": [
+                    {
+                      "id": "age-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Before 1900",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1900–1945",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1946–1999",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "2000 or newer",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-5",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Not sure",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the property or site, what you need the survey for and any concerns or deadlines (e.g. exchange date)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Level 2 survey on a Victorian terrace I'm buying",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a surveyor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Valuation",
+          "helpText": null,
+          "next": {
+            "id": "val",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of valuation do you need?",
+            "options": [
+              {
+                "id": "val-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Market valuation",
+                "helpText": null
+              },
+              {
+                "id": "val-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Probate",
+                "helpText": null
+              },
+              {
+                "id": "val-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Capital gains tax",
+                "helpText": null
+              },
+              {
+                "id": "val-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Matrimonial or family",
+                "helpText": null
+              },
+              {
+                "id": "val-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Shared ownership or staircasing",
+                "helpText": null
+              },
+              {
+                "id": "val-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Insurance reinstatement cost",
+                "helpText": null
+              },
+              {
+                "id": "val-7",
+                "type": "StandardChoiceOption",
+                "formLabel": "Commercial or investment valuation",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "property",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of property is it?",
+              "options": [
+                {
+                  "id": "property-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "property-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Semi-detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "property-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Terraced house",
+                  "helpText": null
+                },
+                {
+                  "id": "property-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Bungalow",
+                  "helpText": null
+                },
+                {
+                  "id": "property-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flat or maisonette",
+                  "helpText": null
+                },
+                {
+                  "id": "property-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial or mixed-use building",
+                  "helpText": null
+                },
+                {
+                  "id": "property-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Land or development site",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "age",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly how old is the property?",
+                "options": [
+                  {
+                    "id": "age-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Before 1900",
+                    "helpText": null
+                  },
+                  {
+                    "id": "age-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1900–1945",
+                    "helpText": null
+                  },
+                  {
+                    "id": "age-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1946–1999",
+                    "helpText": null
+                  },
+                  {
+                    "id": "age-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2000 or newer",
+                    "helpText": null
+                  },
+                  {
+                    "id": "age-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not sure",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the property or site, what you need the survey for and any concerns or deadlines (e.g. exchange date)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Level 2 survey on a Victorian terrace I'm buying",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a surveyor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-6",
+          "type": "StandardChoiceOption",
+          "formLabel": "Commercial property or dilapidations",
+          "helpText": null,
+          "next": {
+            "id": "comm",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "comm-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Pre-acquisition survey",
+                "helpText": null
+              },
+              {
+                "id": "comm-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Dilapidations – acting for the landlord",
+                "helpText": null
+              },
+              {
+                "id": "comm-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Dilapidations – acting for the tenant",
+                "helpText": null
+              },
+              {
+                "id": "comm-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Schedule of condition",
+                "helpText": null
+              },
+              {
+                "id": "comm-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Lease or rent review advice",
+                "helpText": null
+              },
+              {
+                "id": "comm-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Service charge review",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "commProp",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of property is it?",
+              "options": [
+                {
+                  "id": "commProp-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office",
+                  "helpText": null
+                },
+                {
+                  "id": "commProp-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Retail",
+                  "helpText": null
+                },
+                {
+                  "id": "commProp-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or warehouse",
+                  "helpText": null
+                },
+                {
+                  "id": "commProp-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Leisure or hospitality",
+                  "helpText": null
+                },
+                {
+                  "id": "commProp-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Mixed-use",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "commSize",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly how big is it?",
+                "options": [
+                  {
+                    "id": "commSize-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Under 500 m²",
+                    "helpText": null
+                  },
+                  {
+                    "id": "commSize-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "500–2,000 m²",
+                    "helpText": null
+                  },
+                  {
+                    "id": "commSize-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2,000–10,000 m²",
+                    "helpText": null
+                  },
+                  {
+                    "id": "commSize-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Over 10,000 m²",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the property or site, what you need the survey for and any concerns or deadlines (e.g. exchange date)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Level 2 survey on a Victorian terrace I'm buying",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a surveyor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-7",
+          "type": "StandardChoiceOption",
+          "formLabel": "Quantity surveying and cost advice",
+          "helpText": null,
+          "next": {
+            "id": "qs",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need from a quantity surveyor?",
+            "options": [
+              {
+                "id": "qs-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Cost plan or estimate",
+                "helpText": null
+              },
+              {
+                "id": "qs-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bill of quantities",
+                "helpText": null
+              },
+              {
+                "id": "qs-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Tender management",
+                "helpText": null
+              },
+              {
+                "id": "qs-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Interim valuations",
+                "helpText": null
+              },
+              {
+                "id": "qs-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Final account",
+                "helpText": null
+              },
+              {
+                "id": "qs-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Dispute or expert witness",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "qsStage",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What stage is the project at?",
+              "options": [
+                {
+                  "id": "qsStage-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Concept or feasibility",
+                  "helpText": null
+                },
+                {
+                  "id": "qsStage-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Planning",
+                  "helpText": null
+                },
+                {
+                  "id": "qsStage-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Detailed design",
+                  "helpText": null
+                },
+                {
+                  "id": "qsStage-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Tender",
+                  "helpText": null
+                },
+                {
+                  "id": "qsStage-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "On site",
+                  "helpText": null
+                },
+                {
+                  "id": "qsStage-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Completed",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "qsType",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of project is it?",
+                "options": [
+                  {
+                    "id": "qsType-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Extension or renovation",
+                    "helpText": null
+                  },
+                  {
+                    "id": "qsType-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "New build house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "qsType-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Residential development",
+                    "helpText": null
+                  },
+                  {
+                    "id": "qsType-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Commercial building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "qsType-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Infrastructure",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the property or site, what you need the survey for and any concerns or deadlines (e.g. exchange date)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Level 2 survey on a Victorian terrace I'm buying",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a surveyor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-8",
+          "type": "StandardChoiceOption",
+          "formLabel": "Drainage, asbestos or snagging survey",
+          "helpText": null,
+          "next": {
+            "id": "spec",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "Which specialist survey do you need?",
+            "options": [
+              {
+                "id": "spec-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "CCTV drainage survey",
+                "helpText": null
+              },
+              {
+                "id": "spec-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Asbestos or hazardous materials survey",
+                "helpText": null
+              },
+              {
+                "id": "spec-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Snagging inspection of a new home",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "specPurpose",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What's the survey for?",
+              "options": [
+                {
+                  "id": "specPurpose-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Buying or selling",
+                  "helpText": null
+                },
+                {
+                  "id": "specPurpose-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Before building or refurbishment work",
+                  "helpText": null
+                },
+                {
+                  "id": "specPurpose-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A problem or defect",
+                  "helpText": null
+                },
+                {
+                  "id": "specPurpose-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Handover of a new build",
+                  "helpText": null
+                },
+                {
+                  "id": "specPurpose-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Compliance or management plan",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "property",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "property-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat or maisonette",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Commercial or mixed-use building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Land or development site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "age",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Roughly how old is the property?",
+                  "options": [
+                    {
+                      "id": "age-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Before 1900",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1900–1945",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1946–1999",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "2000 or newer",
+                      "helpText": null
+                    },
+                    {
+                      "id": "age-5",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Not sure",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the property or site, what you need the survey for and any concerns or deadlines (e.g. exchange date)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Level 2 survey on a Victorian terrace I'm buying",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a surveyor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-9",
+          "type": "StandardChoiceOption",
+          "formLabel": "Traffic, parking or highway survey",
+          "helpText": null,
+          "next": {
+            "id": "transport",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What survey do you need?",
+            "options": [
+              {
+                "id": "transport-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Parking stress survey",
+                "helpText": null
+              },
+              {
+                "id": "transport-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Automatic traffic counts",
+                "helpText": null
+              },
+              {
+                "id": "transport-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Junction turning counts",
+                "helpText": null
+              },
+              {
+                "id": "transport-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Speed survey",
+                "helpText": null
+              },
+              {
+                "id": "transport-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Pedestrian or cycle counts",
+                "helpText": null
+              },
+              {
+                "id": "transport-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Highway condition or topographical survey",
+                "helpText": null
+              },
+              {
+                "id": "transport-7",
+                "type": "StandardChoiceOption",
+                "formLabel": "Origin–destination survey",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "transPurpose",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What's the survey for?",
+              "options": [
+                {
+                  "id": "transPurpose-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A planning application",
+                  "helpText": null
+                },
+                {
+                  "id": "transPurpose-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Highway works (e.g. Section 278)",
+                  "helpText": null
+                },
+                {
+                  "id": "transPurpose-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A local authority scheme",
+                  "helpText": null
+                },
+                {
+                  "id": "transPurpose-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Development appraisal",
+                  "helpText": null
+                },
+                {
+                  "id": "transPurpose-5",
+                  "type": "TextChoiceOption",
+                  "formLabel": "Other",
+                  "helpText": null,
+                  "placeholder": "What's it for?"
+                }
+              ],
+              "next": {
+                "id": "transDuration",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How long should the survey run?",
+                "options": [
+                  {
+                    "id": "transDuration-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A single day or night",
+                    "helpText": null
+                  },
+                  {
+                    "id": "transDuration-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Weekday and weekend",
+                    "helpText": null
+                  },
+                  {
+                    "id": "transDuration-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1 week",
+                    "helpText": null
+                  },
+                  {
+                    "id": "transDuration-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2 weeks or more",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the property or site, what you need the survey for and any concerns or deadlines (e.g. exchange date)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Level 2 survey on a Victorian terrace I'm buying",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a surveyor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 94,
+      "name": "Surveyor",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "boundary-surveyor": "boundary",
+    "building-pathology-surveyor": "building",
+    "building-surveyor": "building",
+    "chartered-building-surveyor": "building",
+    "commercial-property-surveyor": "comm",
+    "condition-surveyor": "homebuy",
+    "defect-surveyor": "building",
+    "dilapidations-surveyor": "comm",
+    "drainage-condition-surveyor": "spec",
+    "drone-surveyor": "measured",
+    "engineering-surveyor": "measured",
+    "geomatics-surveyor": "measured",
+    "hazardous-materials-surveyor": "spec",
+    "heritage-building-surveyor": "building",
+    "highway-surveyor": "transport",
+    "home-surveyor": "homebuy",
+    "land-surveyor": "measured",
+    "laser-scanning-surveyor": "measured",
+    "measured-building-surveyor": "measured",
+    "neighbourly-matters-surveyor": "boundary",
+    "parking-stress-surveyor": "transport",
+    "property-surveyor": "homebuy",
+    "quantity-surveyor": "qs",
+    "residential-surveyor": "homebuy",
+    "rights-of-light-surveyor": "boundary",
+    "roof-surveyor": "building",
+    "snagging-surveyor": "spec",
+    "stock-condition-surveyor": "homebuy",
+    "structural-survey-specialist": "building",
+    "topographical-surveyor": "measured",
+    "traffic-surveyor": "transport",
+    "transport-survey-specialist": "transport",
+    "underground-utility-surveyor": "measured",
+    "valuation-surveyor": "val"
+  }
+}

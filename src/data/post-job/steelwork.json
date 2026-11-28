@@ -1,0 +1,997 @@
+{
+  "questionTree": {
+    "id": "1569c05c-e860-50f7-ac3f-a0e127a436cc",
+    "name": "Steelwork",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What steelwork do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Supply and fit structural steel",
+          "helpText": "Beams, columns and frames",
+          "next": {
+            "id": "structural",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What's the steel for?",
+            "options": [
+              {
+                "id": "structural-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Beam for a knock-through or opening",
+                "helpText": null
+              },
+              {
+                "id": "structural-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Steel frame for an extension",
+                "helpText": null
+              },
+              {
+                "id": "structural-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Portal frame building",
+                "helpText": null
+              },
+              {
+                "id": "structural-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mezzanine floor",
+                "helpText": null
+              },
+              {
+                "id": "structural-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Goalpost or box frame",
+                "helpText": null
+              },
+              {
+                "id": "structural-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "What's it for?"
+              }
+            ],
+            "next": {
+              "id": "calcs",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Do you have structural calculations and drawings?",
+              "options": [
+                {
+                  "id": "calcs-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes, from an engineer",
+                  "helpText": null
+                },
+                {
+                  "id": "calcs-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Partly",
+                  "helpText": null
+                },
+                {
+                  "id": "calcs-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No – I need an engineer",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "amount",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How much steel is involved?",
+                "options": [
+                  {
+                    "id": "amount-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A single beam",
+                    "helpText": null
+                  },
+                  {
+                    "id": "amount-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–5 beams or columns",
+                    "helpText": null
+                  },
+                  {
+                    "id": "amount-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A full frame",
+                    "helpText": null
+                  },
+                  {
+                    "id": "amount-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A large commercial frame",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the steelwork needed, whether you have an engineer's calculations and drawings, and site access",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Supply and fit steel beam for kitchen knock-through",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a steelwork contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Fabrication only",
+          "helpText": null,
+          "next": {
+            "id": "fab",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need fabricated?",
+            "options": [
+              {
+                "id": "fab-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Beams and columns",
+                "helpText": null
+              },
+              {
+                "id": "fab-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Portal frame",
+                "helpText": null
+              },
+              {
+                "id": "fab-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Connections and plates",
+                "helpText": null
+              },
+              {
+                "id": "fab-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Staircases or platforms",
+                "helpText": null
+              },
+              {
+                "id": "fab-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "What needs fabricating?"
+              }
+            ],
+            "next": {
+              "id": "calcs",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Do you have structural calculations and drawings?",
+              "options": [
+                {
+                  "id": "calcs-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes, from an engineer",
+                  "helpText": null
+                },
+                {
+                  "id": "calcs-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Partly",
+                  "helpText": null
+                },
+                {
+                  "id": "calcs-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No – I need an engineer",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "amount",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How much steel is involved?",
+                "options": [
+                  {
+                    "id": "amount-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A single beam",
+                    "helpText": null
+                  },
+                  {
+                    "id": "amount-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–5 beams or columns",
+                    "helpText": null
+                  },
+                  {
+                    "id": "amount-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A full frame",
+                    "helpText": null
+                  },
+                  {
+                    "id": "amount-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A large commercial frame",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the steelwork needed, whether you have an engineer's calculations and drawings, and site access",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Supply and fit steel beam for kitchen knock-through",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a steelwork contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Erection only",
+          "helpText": null,
+          "next": {
+            "id": "erect",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What needs erecting?",
+            "options": [
+              {
+                "id": "erect-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Beams in a house",
+                "helpText": null
+              },
+              {
+                "id": "erect-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Steel frame building",
+                "helpText": null
+              },
+              {
+                "id": "erect-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mezzanine floor",
+                "helpText": null
+              },
+              {
+                "id": "erect-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Purlins and cladding rails",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "lifting",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How will the steel be lifted?",
+              "options": [
+                {
+                  "id": "lifting-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "By hand or with lifting gear",
+                  "helpText": null
+                },
+                {
+                  "id": "lifting-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A crane or HIAB will be needed",
+                  "helpText": null
+                },
+                {
+                  "id": "lifting-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not sure",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "amount",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How much steel is involved?",
+                "options": [
+                  {
+                    "id": "amount-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A single beam",
+                    "helpText": null
+                  },
+                  {
+                    "id": "amount-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–5 beams or columns",
+                    "helpText": null
+                  },
+                  {
+                    "id": "amount-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A full frame",
+                    "helpText": null
+                  },
+                  {
+                    "id": "amount-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A large commercial frame",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the steelwork needed, whether you have an engineer's calculations and drawings, and site access",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Supply and fit steel beam for kitchen knock-through",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a steelwork contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Reinforcement (rebar) fixing",
+          "helpText": null,
+          "next": {
+            "id": "rebar",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What rebar work do you need?",
+            "options": [
+              {
+                "id": "rebar-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Foundations or ground slab",
+                "helpText": null
+              },
+              {
+                "id": "rebar-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Walls or columns",
+                "helpText": null
+              },
+              {
+                "id": "rebar-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Suspended slabs",
+                "helpText": null
+              },
+              {
+                "id": "rebar-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Basement",
+                "helpText": null
+              },
+              {
+                "id": "rebar-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Precast elements",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "tonnage",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Roughly how much reinforcement?",
+              "options": [
+                {
+                  "id": "tonnage-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under 5 tonnes",
+                  "helpText": null
+                },
+                {
+                  "id": "tonnage-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "5–20 tonnes",
+                  "helpText": null
+                },
+                {
+                  "id": "tonnage-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "20–100 tonnes",
+                  "helpText": null
+                },
+                {
+                  "id": "tonnage-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Over 100 tonnes",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "schedules",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Do you have bar bending schedules?",
+                "options": [
+                  {
+                    "id": "schedules-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "schedules-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the steelwork needed, whether you have an engineer's calculations and drawings, and site access",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Supply and fit steel beam for kitchen knock-through",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a steelwork contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 92,
+      "name": "Steelwork",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "steel-erector": "erect",
+    "steel-fixer": "rebar",
+    "structural-steel-contractor": "structural",
+    "structural-steelwork-fabricator": "fab"
+  }
+}
