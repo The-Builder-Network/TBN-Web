@@ -41,6 +41,7 @@ export function useLeadsCount(postcode: string, radiusMiles: number) {
 export interface GetLeadsParams {
   tab?: LeadTab;
   serviceSlug?: string;
+  tradeSlug?: string;
   maxDistanceMiles?: number;
   page?: number;
   perPage?: number;

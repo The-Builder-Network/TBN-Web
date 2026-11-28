@@ -21,6 +21,8 @@ import {
   Star,
   Undo2,
   ShieldCheck,
+  Building2,
+  Timer,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -49,7 +51,9 @@ import { useBalance } from "@/api/payments";
 import { useToast } from "@/hooks/use-toast";
 import { extractError } from "@/api/client";
 import { PurchaseCreditsModal } from "@/components/payments/PurchaseCreditsModal";
-import type { CreditRequestReason, LeadDetail as Lead } from "@/api/types";
+import TradeServiceLabel from "@/components/taxonomy/TradeServiceLabel";
+import MatchTypeBadge from "@/components/register/MatchTypeBadge";
+import type { CreditRequestReason, JobAnswer, LeadDetail as Lead } from "@/api/types";
 
 function formatDate(iso: string) {
   return new Date(iso).toLocaleDateString("en-GB", {
@@ -82,6 +86,55 @@ const CREDIT_REASONS: { value: CreditRequestReason; label: string }[] = [
   { value: "DUPLICATE_SHORTLIST", label: "I was shortlisted twice for the same job" },
   { value: "OTHER", label: "Something else" },
 ];
+
+/** Funnel questions every job asks; shown as tiles above the other answers. */
+const KEY_ANSWERS = [
+  { match: /^who is the work for/i, label: "Work is for", icon: Building2 },
+  { match: /^when do you need/i, label: "When", icon: Timer },
+  { match: /budget/i, label: "Budget", icon: PoundSterling },
+];
+
+function JobAnswers({ answers }: { answers: JobAnswer[] }) {
+  const key = KEY_ANSWERS.map((k) => ({
+    ...k,
+    answer: answers.find((a) => k.match.test(a.question)),
+  })).filter((k) => k.answer);
+  const rest = answers.filter((a) => !key.some((k) => k.answer === a));
+  if (!answers.length) return null;
+  return (
+    <div className="px-5 py-4 space-y-4">
+      {key.length > 0 && (
+        <div className="grid gap-2 sm:grid-cols-3">
+          {key.map(({ label, icon: Icon, answer }) => {
+            const urgent = label === "When" && /emergency|urgent/i.test(answer!.answer);
+            return (
+              <div
+                key={label}
+                className={`rounded-lg border p-3 ${urgent ? "border-red-200 bg-red-50 text-red-900" : "bg-muted/30"}`}
+              >
+                <p className="flex items-center gap-1.5 text-xs text-muted-foreground">
+                  <Icon className="h-3.5 w-3.5" />
+                  {label}
+                </p>
+                <p className="mt-0.5 text-sm font-semibold">{answer!.answer}</p>
+              </div>
+            );
+          })}
+        </div>
+      )}
+      {rest.length > 0 && (
+        <dl className="grid gap-3 sm:grid-cols-2">
+          {rest.map((a, i) => (
+            <div key={i}>
+              <dt className="text-xs text-muted-foreground">{a.question}</dt>
+              <dd className="text-sm font-medium">{a.answer}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+    </div>
+  );
+}
 
 /** Where the lead is in its life, from the tradesperson's side. */
 function StatusPanel({ lead }: { lead: Lead }) {
@@ -242,9 +295,8 @@ const LeadDetail = () => {
       {/* ── Header ── */}
       <div className="mb-6">
         <div className="flex flex-wrap items-center gap-2 mb-3">
-          <Badge variant="outline" className="capitalize text-xs">
-            {lead.job.serviceSlug.replace(/-/g, " ")}
-          </Badge>
+          <TradeServiceLabel tradeSlug={lead.tradeSlug} links />
+          <MatchTypeBadge matchType={lead.matchType} />
           {lead.invited && <Badge className="bg-highlight text-white text-xs">Invited by customer</Badge>}
           {lead.status === "AVAILABLE" && lead.expiresAt && (
             <span className="flex items-center gap-1 text-xs text-muted-foreground">
@@ -255,6 +307,15 @@ const LeadDetail = () => {
         </div>
         <h1 className="text-2xl font-bold">{lead.job.title}</h1>
         <p className="text-sm text-muted-foreground mt-1">Job #{lead.job.jobNumber}</p>
+        {lead.matchType === "SERVICE" && (
+          <p className="mt-3 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
+            <span className="font-semibold">Related lead:</span> this {lead.trade.name} job is in{" "}
+            {lead.service.name}, one of your services, but {lead.trade.name} isn't on your profile.{" "}
+            <Link to="/tradesperson/profile?tab=trades" className="font-medium underline">
+              Edit your trades
+            </Link>
+          </p>
+        )}
       </div>
 
       <StatusPanel lead={lead} />
@@ -350,16 +411,7 @@ const LeadDetail = () => {
           <p className="text-base whitespace-pre-line">{lead.job.description}</p>
         </div>
 
-        {lead.job.answers.length > 0 && (
-          <dl className="px-5 py-4 grid gap-3 sm:grid-cols-2">
-            {lead.job.answers.map((a, i) => (
-              <div key={i}>
-                <dt className="text-xs text-muted-foreground">{a.question}</dt>
-                <dd className="text-sm font-medium">{a.answer}</dd>
-              </div>
-            ))}
-          </dl>
-        )}
+        <JobAnswers answers={lead.job.answers} />
 
         {lead.job.attachments.length > 0 && (
           <div className="px-5 py-4">
