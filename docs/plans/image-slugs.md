@@ -193,12 +193,12 @@ tbn-images/
 
 ## Cladding & Façade Specialist
 
-- **Service:** `services/cladding-and-fa-ade-specialist.jpg`
+- **Service:** `services/cladding-and-facade-specialist.jpg`
 - Aluminium Cladding Installer: `trades/aluminium-cladding-installer.jpg`
 - Cladding Contractor: `trades/cladding-contractor.jpg`
 - Curtain Walling Specialist: `trades/curtain-walling-specialist.jpg`
-- Façade Consultant: `trades/fa-ade-consultant.jpg`
-- Façade Installer: `trades/fa-ade-installer.jpg`
+- Façade Consultant: `trades/facade-consultant.jpg`
+- Façade Installer: `trades/facade-installer.jpg`
 - Rainscreen Cladding Installer: `trades/rainscreen-cladding-installer.jpg`
 
 ## Cleaner
@@ -328,7 +328,7 @@ tbn-images/
 - Electrical Engineer: `trades/electrical-engineer.jpg`
 - Energy Engineer: `trades/energy-engineer.jpg`
 - Environmental Engineer: `trades/environmental-engineer.jpg`
-- Façade Engineer: `trades/fa-ade-engineer.jpg`
+- Façade Engineer: `trades/facade-engineer.jpg`
 - Fire Protection Engineer: `trades/fire-protection-engineer.jpg`
 - Flood Risk Engineer: `trades/flood-risk-engineer.jpg`
 - Forensic Engineer: `trades/forensic-engineer.jpg`
