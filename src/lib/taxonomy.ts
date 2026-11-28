@@ -279,6 +279,10 @@ export async function getServiceContent(serviceSlug: string) {
         merge(fallbackTradeContent(t), file.trades?.[t.slug]),
       ]),
     ) as Record<string, TradeContent>,
+    /** Trade one-liners written in the content file (fallbacks excluded). */
+    tradeBlurbs: Object.fromEntries(
+      Object.entries(file.trades ?? {}).map(([slug, t]) => [slug, t.description]),
+    ) as Record<string, string | undefined>,
   };
 }
 

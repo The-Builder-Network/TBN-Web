@@ -1,56 +1,106 @@
-import { useParams, Navigate, useNavigate, Link } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
 import { useState } from "react";
-import { services } from "@/constants/services";
-import { trades } from "@/constants/trades";
+import { Navigate, useNavigate, useParams } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
+import { BadgeCheck, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import CTASection from "@/components/home/sections/CTASection";
-import PostcodeInput from "@/components/shared/PostcodeInput";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 import PageBreadcrumb from "@/components/shared/Breadcrumb";
+import { Section } from "@/components/shared/ContentBlocks";
+import TaxonomyImage from "@/components/taxonomy/TaxonomyImage";
+import TradeCard from "@/components/taxonomy/TradeCard";
+import TradeCombobox from "@/components/taxonomy/TradeCombobox";
+import ServiceCard from "@/components/taxonomy/ServiceCard";
+import NotFound from "@/pages/NotFound";
+import {
+  article,
+  getService,
+  legacyService,
+  POPULAR_SERVICE_SLUGS,
+  serviceImage,
+  services,
+  serviceUrl,
+  tradesOfService,
+  useServiceContent,
+  type Service,
+} from "@/lib/taxonomy";
+
+// ponytail: "related" = services sharing a distinctive name word, padded with
+// popular services. Replace with curated links if the content files add them.
+const GENERIC = new Set(["and", "specialist", "services", "service", "contractor", "engineer", "works", "&"]);
+const words = (s: Service) =>
+  s.name.toLowerCase().split(/[\s,&]+/).filter((w) => w.length > 2 && !GENERIC.has(w));
+
+function relatedServices(service: Service, n = 4): Service[] {
+  const mine = new Set(words(service));
+  const sharing = services.filter(
+    (s) => s.slug !== service.slug && words(s).some((w) => mine.has(w)),
+  );
+  const popular = POPULAR_SERVICE_SLUGS.flatMap((slug) => getService(slug) ?? []);
+  const seen = new Set<string>([service.slug]);
+  return [...sharing, ...popular]
+    .filter((s) => !seen.has(s.slug) && seen.add(s.slug))
+    .slice(0, n);
+}
 
 const ServicePage = () => {
   const { serviceSlug } = useParams<{ serviceSlug: string }>();
   const navigate = useNavigate();
-  const [postcode, setPostcode] = useState("");
-  const [postcodeValid, setPostcodeValid] = useState(false);
-
-  const service = services.find((s) => s.slug === serviceSlug);
+  const [tradeSlug, setTradeSlug] = useState("");
+  const service = getService(serviceSlug);
+  const content = useServiceContent(service?.slug);
 
   if (!service) {
-    return <Navigate to="/404" replace />;
+    // v1 URL → its v2 service
+    const moved = legacyService(serviceSlug);
+    return moved ? <Navigate to={serviceUrl(moved.slug)} replace /> : <NotFound />;
   }
 
-  // Get all trade objects belonging to this service
-  const serviceTrades = trades.filter((t) => t.serviceSlug === service.slug);
+  const serviceTrades = tradesOfService(service.slug);
+  const lower = service.name.toLowerCase();
+  const title = `${service.name} near you | The Builder Network`;
+  const description =
+    content?.service.metaDescription ??
+    `Find trusted ${lower} professionals near you. Post a job free on The Builder Network.`;
 
-  const handleContinue = () => {
-    if (postcodeValid && postcode) {
-      navigate(
-        `/post-job?service=${encodeURIComponent(service.slug)}&postcode=${encodeURIComponent(postcode)}`,
-      );
-    }
-  };
+  const postJob = () =>
+    navigate(
+      tradeSlug
+        ? `/post-job?trade=${encodeURIComponent(tradeSlug)}`
+        : "/post-job",
+    );
+
+  const picker = (
+    <div className="flex max-w-xl flex-col gap-2 sm:flex-row">
+      <div className="min-w-0 flex-1">
+        <TradeCombobox
+          value={tradeSlug}
+          onChange={setTradeSlug}
+          serviceSlug={service.slug}
+          placeholder="Choose a trade"
+          aria-label={`Choose ${article(service.name)} ${lower} trade`}
+        />
+      </div>
+      <Button size="lg" className="h-12" onClick={postJob} disabled={!tradeSlug}>
+        Post a job
+      </Button>
+    </div>
+  );
 
   return (
     <>
       <Helmet>
-        <title>{service.name} | The Builder Network</title>
-        <meta
-          name="description"
-          content={`Find trusted ${service.name.toLowerCase()} professionals near you. Post a job free and get matched with verified tradespeople on Builder Network.`}
-        />
+        <title>{title}</title>
+        <meta name="description" content={description} />
         <meta property="og:type" content="website" />
-        <meta
-          property="og:title"
-          content={`${service.name} | The Builder Network`}
-        />
-        <meta
-          property="og:description"
-          content={`Find trusted ${service.name.toLowerCase()} professionals near you. Post a job free and get matched with verified tradespeople on Builder Network.`}
-        />
+        <meta property="og:title" content={title} />
+        <meta property="og:description" content={description} />
       </Helmet>
       <main className="flex-1">
-        {/* Breadcrumb */}
         <PageBreadcrumb
           items={[
             { label: "Services", href: "/services" },
@@ -58,102 +108,158 @@ const ServicePage = () => {
           ]}
         />
 
-        {/* Hero Section */}
+        {/* Hero */}
         <div className="bg-primary/5">
-          <div className="container py-12 md:py-20">
-            <div className="grid md:grid-cols-5 gap-8 lg:gap-12 items-center">
-              {/* Left Column - Content */}
-              <div className="col-span-3">
-                <p className="text-sm font-medium text-primary uppercase tracking-wide mb-2">
-                  service
+          <div className="container py-12 md:py-16">
+            <div className="grid items-center gap-8 md:grid-cols-5 lg:gap-12">
+              <div className="md:col-span-3">
+                <p className="mb-2 text-sm font-medium uppercase tracking-wide text-primary">
+                  Service
                 </p>
-                <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-                  Find qualified tradespeople for your{" "}
-                  <span className="lowercase">{service.name}</span> jobs
+                <h1 className="mb-4 text-3xl font-bold text-foreground md:text-4xl">
+                  {service.name}
                 </h1>
-                <p className="text-lg text-muted-foreground mb-8">
-                  Get matched with screened and reviewed{" "}
-                  {service.name.toLowerCase()} specialists near you. Compare
-                  quotes, read reviews, and hire with confidence.
+                <p className="mb-8 text-lg leading-relaxed text-muted-foreground">
+                  {content?.service.intro}
                 </p>
-                <span>
-                  Enter your postcode to find local {service.name.toLowerCase()}{" "}
-                  specialists
-                </span>
-
-                {/* Postcode Input */}
-                <div className="max-w-sm space-y-3 mt-4">
-                  <PostcodeInput
-                    value={postcode}
-                    onChange={setPostcode}
-                    onValidationChange={setPostcodeValid}
-                    className="h-12"
-                  />
-                  <Button
-                    size="lg"
-                    className="w-full"
-                    disabled={!postcodeValid}
-                    onClick={handleContinue}
-                  >
-                    Continue
-                  </Button>
-                </div>
+                <p className="mb-3 font-medium text-foreground">
+                  Which trade do you need?
+                </p>
+                {picker}
               </div>
-
-              {/* Right Column - Image */}
-              <div className="order-first md:order-last col-span-2">
-                <div className="aspect-[4/3] rounded-lg overflow-hidden bg-muted shadow-lg">
-                  <img
-                    src={service.imageUrl}
-                    alt={service.name}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
+              <div className="order-first md:order-last md:col-span-2">
+                <TaxonomyImage
+                  src={serviceImage(service.slug)}
+                  alt={service.name}
+                  serviceSlug={service.slug}
+                  iconClassName="h-20 w-20 md:h-24 md:w-24"
+                  eager
+                  className="aspect-[21/9] w-full overflow-hidden rounded-lg shadow-lg md:aspect-[4/3]"
+                />
               </div>
             </div>
           </div>
         </div>
 
-        {/* Trades under this service */}
-        {serviceTrades.length > 0 && (
-          <div className="container py-12">
-            <h2 className="text-2xl font-semibold mb-6">
-              Trades in {service.name}
-            </h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {serviceTrades.map((trade) => (
-                <Link
-                  key={trade.slug}
-                  to={`/${service.slug}/${trade.slug}`}
-                  className="group flex overflow-hidden rounded-lg border bg-card hover:border-highlight transition-all hover:shadow-md h-24"
-                >
-                  <div className="w-1/4 h-full relative">
-                    <img
-                      src={trade.imageUrl}
-                      alt={trade.name}
-                      className="w-full h-full object-cover transition-transform duration-500"
-                    />
+        {content && (
+          <Section title={`${service.name}: what the work involves`}>
+            <p className="max-w-3xl leading-relaxed text-muted-foreground">
+              {content.service.whatTheyDo}
+            </p>
+          </Section>
+        )}
+
+        <Section title={`${service.name} trades`} tinted>
+          <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {serviceTrades.map((t) => (
+              <li key={t.slug}>
+                <TradeCard
+                  trade={t}
+                  description={content?.tradeBlurbs[t.slug]}
+                />
+              </li>
+            ))}
+          </ul>
+        </Section>
+
+        {content &&
+          (content.service.typicalJobs.length > 0 ||
+            content.service.costFactors.length > 0) && (
+            <Section>
+              <div className="grid gap-10 md:grid-cols-2">
+                {content.service.typicalJobs.length > 0 && (
+                  <div>
+                    <h2 className="mb-4 text-2xl font-bold tracking-tight text-foreground">
+                      Typical jobs
+                    </h2>
+                    <BulletList items={content.service.typicalJobs} />
                   </div>
-                  <div className="w-3/4 p-3 flex flex-col justify-center">
-                    <span className="font-semibold text-foreground group-hover:text-highlight transition-colors mb-1 line-clamp-1">
-                      {trade.name}
-                    </span>
-                    <p className="text-xs text-muted-foreground line-clamp-2">
-                      {trade.description}
+                )}
+                {content.service.costFactors.length > 0 && (
+                  <div>
+                    <h2 className="mb-4 text-2xl font-bold tracking-tight text-foreground">
+                      What affects the cost
+                    </h2>
+                    <BulletList items={content.service.costFactors} />
+                  </div>
+                )}
+              </div>
+            </Section>
+          )}
+
+        {content && content.service.accreditations.length > 0 && (
+          <Section title="Accreditations to look for" tinted>
+            <ul className="grid gap-4 sm:grid-cols-2">
+              {content.service.accreditations.map((a) => (
+                <li key={a.name} className="flex gap-3 rounded-xl border bg-card p-5">
+                  <BadgeCheck className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden />
+                  <div>
+                    <h3 className="font-semibold text-foreground">{a.name}</h3>
+                    <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                      {a.note}
                     </p>
                   </div>
-                </Link>
+                </li>
               ))}
-            </div>
-          </div>
+            </ul>
+          </Section>
         )}
-      </main>
 
-      <CTASection
-        title={`Ready to hire a ${service.name.toLowerCase()} specialist?`}
-      />
+        {content && content.service.faqs.length > 0 && (
+          <Section title={`${service.name}: frequently asked questions`}>
+            <Accordion type="single" collapsible className="max-w-3xl space-y-3">
+              {content.service.faqs.map((faq, i) => (
+                <AccordionItem
+                  key={faq.question}
+                  value={`faq-${i}`}
+                  className="rounded-lg border bg-background px-6"
+                >
+                  <AccordionTrigger className="text-left font-semibold hover:no-underline">
+                    {faq.question}
+                  </AccordionTrigger>
+                  <AccordionContent className="text-muted-foreground">
+                    {faq.answer}
+                  </AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </Section>
+        )}
+
+        <Section title="Related services" tinted>
+          <ul className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-4">
+            {relatedServices(service).map((s) => (
+              <li key={s.slug}>
+                <ServiceCard service={s} />
+              </li>
+            ))}
+          </ul>
+        </Section>
+        <section className="bg-muted py-14 md:py-20">
+          <div className="container">
+            <h2 className="mb-3 text-3xl font-bold text-foreground md:text-4xl">
+              Post your {service.name} job
+            </h2>
+            <p className="mb-6 text-muted-foreground">
+              Pick the trade that fits your job. Posting is free.
+            </p>
+            {picker}
+          </div>
+        </section>
+      </main>
     </>
   );
 };
+
+const BulletList = ({ items }: { items: string[] }) => (
+  <ul className="space-y-3">
+    {items.map((item) => (
+      <li key={item} className="flex gap-3 text-foreground">
+        <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden />
+        <span>{item}</span>
+      </li>
+    ))}
+  </ul>
+);
 
 export default ServicePage;
