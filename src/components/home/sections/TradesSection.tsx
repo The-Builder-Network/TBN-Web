@@ -1,31 +1,32 @@
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
-import { trades } from "@/constants/trades";
+import ServiceCard from "@/components/taxonomy/ServiceCard";
+import { getService, POPULAR_SERVICE_SLUGS, serviceImage } from "@/lib/taxonomy";
 
 const IMG = "/images/new-images/";
 
-// Display copy for the homepage; destinations come from the real trade taxonomy.
-const popular = [
-  { slug: "builder", label: "Builders", description: "Extensions, renovations and more", image: "Builders.png" },
-  { slug: "plumber", label: "Plumbers", description: "Repairs, installations and leaks", image: "plumber.png" },
-  { slug: "electrician", label: "Electricians", description: "Installations, repairs and electrical checks", image: "Electricians.png" },
-  { slug: "painter-decorator", label: "Painters & Decorators", description: "Interior and exterior work", image: "Painters & Decorators.png" },
-  { slug: "carpenter-joiner", label: "Carpenters", description: "Custom woodwork and repairs", image: "Carpenters.png" },
-  { slug: "roofer", label: "Roofers", description: "Repairs, new roofs and maintenance", image: "Roofers.png" },
-  { slug: "heating-engineer", label: "Heating Engineers", description: "Boilers, heating systems and servicing", image: "Heating Engineers.png" },
-  { slug: "gardener", label: "Gardeners", description: "Garden maintenance and landscaping", image: "Gardeners.png" },
-  { slug: "cleaner", label: "Cleaners", description: "Home and commercial cleaning", image: "9.png" },
-  { slug: "security-system-installer", label: "Security & CCTV", description: "Security systems and installations", image: "Security & CCTV.png" },
-].flatMap((item) => {
-  const trade = trades.find((t) => t.slug === item.slug);
-  return trade
-    ? [{ ...item, to: `/${trade.serviceSlug}/${trade.slug}`, image: encodeURI(IMG + item.image) }]
-    : [];
+// Homepage copy for the six popular services (D29). Local images are only a
+// fallback until images.json has an Unsplash photo for the service.
+const copy: Record<string, { description: string; image?: string }> = {
+  "builder-and-general-contractor": { description: "Extensions, renovations and building work", image: "Builders.png" },
+  plumber: { description: "Repairs, installations and leaks", image: "plumber.png" },
+  electrician: { description: "Installations, rewiring and electrical checks", image: "Electricians.png" },
+  roofer: { description: "Repairs, new roofs and maintenance", image: "Roofers.png" },
+  "painter-and-decorator": { description: "Interior and exterior painting", image: "Painters & Decorators.png" },
+  "kitchen-specialist": { description: "Kitchen design, fitting and worktops" },
+};
+
+const popular = POPULAR_SERVICE_SLUGS.flatMap((slug) => {
+  const service = getService(slug);
+  if (!service) return [];
+  const { description, image } = copy[slug] ?? {};
+  const local = image ? { url: encodeURI(IMG + image), alt: "" } : undefined;
+  return [{ service, description, image: serviceImage(slug) ?? local }];
 });
 
 const ViewAllLink = ({ className = "" }: { className?: string }) => (
   <Link
-    to="/trades"
+    to="/services"
     className={`inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline ${className}`}
   >
     View all services
@@ -49,32 +50,14 @@ const TradesSection = () => {
           <ViewAllLink className="hidden sm:inline-flex" />
         </div>
 
-        {/* Tablet uses compact horizontal cards so 10 items don't orphan or run tall */}
-        <ul className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5">
-          {popular.map(({ slug, label, description, image, to }) => (
-            <li key={slug} className="reveal">
-              <Link
-                to={to}
-                className="group flex h-full flex-col overflow-hidden rounded-xl border bg-card transition-all hover:border-primary/40 hover:shadow-card-hover motion-safe:hover:-translate-y-0.5 sm:flex-row lg:flex-col"
-              >
-                <div className="aspect-[8/5] shrink-0 overflow-hidden bg-muted sm:aspect-auto sm:w-2/5 lg:aspect-[8/5] lg:w-auto">
-                  <img
-                    src={image}
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                    className="h-full w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-105"
-                  />
-                </div>
-                <div className="flex-1 p-3 sm:self-center sm:p-4 lg:self-auto">
-                  <h3 className="text-sm font-semibold text-foreground transition-colors group-hover:text-primary sm:text-base">
-                    {label}
-                  </h3>
-                  <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-muted-foreground sm:text-sm">
-                    {description}
-                  </p>
-                </div>
-              </Link>
+        <ul className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3">
+          {popular.map(({ service, description, image }) => (
+            <li key={service.slug} className="reveal">
+              <ServiceCard
+                service={service}
+                description={description}
+                image={image}
+              />
             </li>
           ))}
         </ul>

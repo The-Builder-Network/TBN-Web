@@ -3,23 +3,20 @@ import { Link, useNavigate } from "react-router-dom";
 import { MapPin, Search, ShieldCheck, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import JobServiceCombobox from "@/components/shared/JobServiceCombobox";
+import TradeCombobox from "@/components/taxonomy/TradeCombobox";
 import { StarRating } from "@/components/shared/StarRating";
 import { useFeaturedReviews } from "@/api/reviews";
-import { trades } from "@/constants/trades";
+import { getTrade } from "@/lib/taxonomy";
 
 const HERO_IMAGE = "/images/new-images/hero-home.webp";
 
 const popularSearches = [
-  { label: "Plumber", slug: "plumber" },
-  { label: "Electrician", slug: "electrician" },
-  { label: "Painter", slug: "painter-decorator" },
-  { label: "Builder", slug: "builder" },
-  { label: "Cleaner", slug: "cleaner" },
-].flatMap(({ label, slug }) => {
-  const trade = trades.find((t) => t.slug === slug);
-  return trade ? [{ label, service: trade.serviceSlug }] : [];
-});
+  { label: "Plumber", slug: "domestic-plumber" },
+  { label: "Electrician", slug: "domestic-electrician" },
+  { label: "Painter", slug: "painter" },
+  { label: "Builder", slug: "general-builder" },
+  { label: "Cleaner", slug: "domestic-cleaner" },
+].filter(({ slug }) => getTrade(slug));
 
 const trustPoints = [
   { icon: ShieldCheck, label: "Trusted professionals" },
@@ -27,23 +24,23 @@ const trustPoints = [
   { icon: MapPin, label: "Local to your area" },
 ];
 
-/** Builds the existing post-job URL (PostJobPage reads ?service and ?postcode). */
-function postJobUrl(service: string, postcode: string) {
+/** Post-a-job URL for a trade (D35): /post-job?trade=&postcode= */
+function postJobUrl(trade: string, postcode: string) {
   const params = new URLSearchParams();
-  if (service) params.set("service", service);
+  if (trade) params.set("trade", trade);
   if (postcode.trim()) params.set("postcode", postcode.trim());
   const qs = params.toString();
   return qs ? `/post-job?${qs}` : "/post-job";
 }
 
 const HeroSection = () => {
-  const [selectedService, setSelectedService] = useState("");
+  const [selectedTrade, setSelectedTrade] = useState("");
   const [postcode, setPostcode] = useState("");
   const navigate = useNavigate();
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
-    navigate(postJobUrl(selectedService, postcode));
+    navigate(postJobUrl(selectedTrade, postcode));
   };
 
   return (
@@ -81,10 +78,11 @@ const HeroSection = () => {
                 className="pointer-events-none absolute left-3 top-1/2 z-10 h-4 w-4 -translate-y-1/2 text-muted-foreground"
                 aria-hidden
               />
-              <JobServiceCombobox
-                value={selectedService}
-                onChange={setSelectedService}
-                placeholder="What service do you need?"
+              <TradeCombobox
+                value={selectedTrade}
+                onChange={setSelectedTrade}
+                placeholder="What trade do you need?"
+                aria-label="What trade do you need?"
                 triggerClassName="h-12 border-0 pl-9 text-base font-normal shadow-none"
               />
             </div>
@@ -111,10 +109,10 @@ const HeroSection = () => {
 
           <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">
             <span className="mr-1 text-muted-foreground">Popular:</span>
-            {popularSearches.map(({ label, service }) => (
+            {popularSearches.map(({ label, slug }) => (
               <Link
-                key={service}
-                to={postJobUrl(service, postcode)}
+                key={slug}
+                to={postJobUrl(slug, postcode)}
                 className="rounded-full border bg-card px-3 py-1 font-medium text-foreground transition-colors hover:border-primary hover:text-primary"
               >
                 {label}

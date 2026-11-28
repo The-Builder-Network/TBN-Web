@@ -2,8 +2,7 @@ import type { ReactNode } from "react";
 import { BadgeCheck, LayoutGrid, PoundSterling, Wrench } from "lucide-react";
 import Counter from "@/components/shared/Counter";
 import { useSearchTradespeople } from "@/api/search";
-import { services } from "@/constants/services";
-import { trades } from "@/constants/trades";
+import { serviceCount, tradeCount } from "@/lib/taxonomy";
 
 interface Stat {
   icon: typeof BadgeCheck;
@@ -28,12 +27,12 @@ const StatsSection = () => {
       : []),
     {
       icon: LayoutGrid,
-      value: <Counter to={services.length} />,
+      value: <Counter to={serviceCount} />,
       label: "Service categories",
     },
     {
       icon: Wrench,
-      value: <Counter to={trades.length} />,
+      value: <Counter to={tradeCount} />,
       label: "Trade specialisms",
     },
     { icon: PoundSterling, value: "Free", label: "To post your job" },
