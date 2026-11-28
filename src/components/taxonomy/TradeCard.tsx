@@ -23,8 +23,9 @@ const TradeCard = ({
   >
     <div className="w-24 shrink-0 overflow-hidden bg-muted sm:w-28">
       <TaxonomyImage
-        image={tradeImage(trade.slug)}
-        width={300}
+        src={tradeImage(trade.slug)}
+        serviceSlug={trade.serviceSlug}
+        iconClassName="h-8 w-8"
         className="h-full w-full transition-transform duration-500 motion-safe:group-hover:scale-105"
       />
     </div>

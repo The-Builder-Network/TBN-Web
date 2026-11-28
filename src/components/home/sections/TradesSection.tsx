@@ -1,28 +1,19 @@
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import ServiceCard from "@/components/taxonomy/ServiceCard";
-import { getService, POPULAR_SERVICE_SLUGS, serviceImage } from "@/lib/taxonomy";
+import { getService, POPULAR_SERVICE_SLUGS } from "@/lib/taxonomy";
 
-const IMG = "/images/new-images/";
-
-// Homepage copy for the six popular services (D29). Local images are only a
-// fallback until images.json has an Unsplash photo for the service.
-const copy: Record<string, { description: string; image?: string }> = {
-  "builder-and-general-contractor": { description: "Extensions, renovations and building work", image: "Builders.png" },
-  plumber: { description: "Repairs, installations and leaks", image: "plumber.png" },
-  electrician: { description: "Installations, rewiring and electrical checks", image: "Electricians.png" },
-  roofer: { description: "Repairs, new roofs and maintenance", image: "Roofers.png" },
-  "painter-and-decorator": { description: "Interior and exterior painting", image: "Painters & Decorators.png" },
-  "kitchen-specialist": { description: "Kitchen design, fitting and worktops" },
+// Homepage copy for the six popular services (D29).
+const descriptions: Record<string, string> = {
+  "builder-and-general-contractor": "Extensions, renovations and building work",
+  plumber: "Repairs, installations and leaks",
+  electrician: "Installations, rewiring and electrical checks",
+  roofer: "Repairs, new roofs and maintenance",
+  "painter-and-decorator": "Interior and exterior painting",
+  "kitchen-specialist": "Kitchen design, fitting and worktops",
 };
 
-const popular = POPULAR_SERVICE_SLUGS.flatMap((slug) => {
-  const service = getService(slug);
-  if (!service) return [];
-  const { description, image } = copy[slug] ?? {};
-  const local = image ? { url: encodeURI(IMG + image), alt: "" } : undefined;
-  return [{ service, description, image: serviceImage(slug) ?? local }];
-});
+const popular = POPULAR_SERVICE_SLUGS.flatMap((slug) => getService(slug) ?? []);
 
 const ViewAllLink = ({ className = "" }: { className?: string }) => (
   <Link
@@ -51,12 +42,11 @@ const TradesSection = () => {
         </div>
 
         <ul className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3">
-          {popular.map(({ service, description, image }) => (
+          {popular.map((service) => (
             <li key={service.slug} className="reveal">
               <ServiceCard
                 service={service}
-                description={description}
-                image={image}
+                description={descriptions[service.slug]}
               />
             </li>
           ))}

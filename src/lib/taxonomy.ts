@@ -2,12 +2,14 @@
  * Typed access to the v2 taxonomy (112 services, 672 trades).
  *
  * Data comes from `src/data/taxonomy/` (synced from TBN-Server, never hand-edit).
- * `images.json` and `content/<service>.json` are optional: every getter
- * falls back to copy generated from the names when they are missing.
+ * `content/<service>.json` is optional: content getters fall back to copy
+ * generated from the names. Images come from CloudFront only for slugs in
+ * `image-manifest.json`; otherwise callers show the service icon.
  */
 import { useQuery } from "@tanstack/react-query";
 import taxonomy from "@/data/taxonomy/taxonomy.json";
 import legacy from "@/data/taxonomy/taxonomy-legacy.json";
+import imageManifest from "@/data/taxonomy/image-manifest.json";
 
 // ── Types ───────────────────────────────────────────────────
 
@@ -22,14 +24,6 @@ export interface Trade {
   name: string;
   serviceSlug: string;
   leadFeeCredits: number;
-}
-
-export interface TaxonomyImage {
-  url: string;
-  unsplashId?: string;
-  alt: string;
-  photographer?: string;
-  photographerUrl?: string;
 }
 
 export interface Faq {
@@ -58,11 +52,6 @@ export interface TradeContent {
 interface ContentFile {
   service?: Partial<ServiceContent>;
   trades?: Record<string, Partial<TradeContent>>;
-}
-
-interface ImagesFile {
-  services?: Record<string, TaxonomyImage>;
-  trades?: Record<string, TaxonomyImage>;
 }
 
 // ── Core data ───────────────────────────────────────────────
@@ -164,20 +153,25 @@ export function pluralise(name: string) {
 /** "an" before vowel sounds, for "Hire an Electrician". */
 export const article = (name: string) => (/^[aeiou]/i.test(name) ? "an" : "a");
 
-// ── Images ──────────────────────────────────────────────────
+// ── Images ──────────────────────────────────────────────
 
-const imageFiles = import.meta.glob<ImagesFile>(
-  "../data/taxonomy/images.json",
-  { eager: true, import: "default" },
-);
-const images: ImagesFile = Object.values(imageFiles)[0] ?? {};
+// CloudFront base, e.g. https://dxxxx.cloudfront.net (unset → no images yet)
+const IMAGE_BASE = String(import.meta.env.VITE_TAXONOMY_IMAGE_BASE ?? "").replace(/\/+$/, "");
+const imageSlugs = {
+  services: new Set<string>(imageManifest.services),
+  trades: new Set<string>(imageManifest.trades),
+};
+const imageUrl = (kind: "services" | "trades", slug: string) =>
+  IMAGE_BASE && imageSlugs[kind].has(slug)
+    ? `${IMAGE_BASE}/taxonomy/${kind}/${slug}.webp`
+    : null;
 
-/** Image for a service, or undefined (render a placeholder). */
-export const serviceImage = (slug: string): TaxonomyImage | undefined =>
-  images.services?.[slug];
-/** Image for a trade, falling back to its service's image. */
-export const tradeImage = (slug: string): TaxonomyImage | undefined =>
-  images.trades?.[slug] ?? serviceImage(getTrade(slug)?.serviceSlug ?? "");
+/** Service image URL, or null (render the icon placeholder). */
+export const serviceImage = (slug: string): string | null =>
+  imageUrl("services", slug);
+/** Trade image URL, falling back to its service's image, or null. */
+export const tradeImage = (slug: string): string | null =>
+  imageUrl("trades", slug) ?? serviceImage(getTrade(slug)?.serviceSlug ?? "");
 
 // ── Content ─────────────────────────────────────────────────
 

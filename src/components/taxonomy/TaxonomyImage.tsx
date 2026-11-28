@@ -1,52 +1,53 @@
 import { useState } from "react";
-import { Hammer } from "lucide-react";
-import type { TaxonomyImage as Img } from "@/lib/taxonomy";
+import { serviceIcon } from "@/lib/taxonomy-icons";
 import { cn } from "@/lib/utils";
 
-/** Unsplash width param so cards don't pull the 1200px hero size. */
-const sized = (url: string, w: number) =>
-  url.includes("images.unsplash.com")
-    ? url.replace(/([?&])w=\d+/, `$1w=${w}`)
-    : url;
-
 /**
- * Service/trade image. Missing or broken images render a neutral
- * placeholder tile instead of a broken <img>.
+ * Service/trade image. With no image (or a broken one) it renders a
+ * brand-tinted panel with the service's icon, never a broken <img>.
  */
 const TaxonomyImage = ({
-  image,
-  width = 800,
+  src,
+  alt = "",
+  serviceSlug,
   className,
+  iconClassName = "h-10 w-10",
   eager = false,
 }: {
-  image?: Img | { url: string; alt: string };
-  width?: number;
+  src?: string | null;
+  alt?: string;
+  /** Picks the placeholder icon */
+  serviceSlug: string;
   className?: string;
+  iconClassName?: string;
   eager?: boolean;
 }) => {
-  const [failedUrl, setFailedUrl] = useState<string>();
+  const [failedSrc, setFailedSrc] = useState<string>();
 
-  if (!image?.url || failedUrl === image.url) {
+  if (!src || failedSrc === src) {
+    const Icon = serviceIcon(serviceSlug);
     return (
       <div
         className={cn(
-          "flex items-center justify-center bg-gradient-to-br from-primary/10 to-muted text-primary/40",
+          "flex items-center justify-center bg-gradient-to-br from-primary/15 via-primary/5 to-accent/15 text-primary",
           className,
         )}
-        aria-hidden
+        role={alt ? "img" : undefined}
+        aria-label={alt || undefined}
+        aria-hidden={alt ? undefined : true}
       >
-        <Hammer className="h-1/4 max-h-12 w-1/4 max-w-12" />
+        <Icon className={cn("opacity-80", iconClassName)} strokeWidth={1.5} />
       </div>
     );
   }
 
   return (
     <img
-      src={sized(image.url, width)}
-      alt={image.alt}
+      src={src}
+      alt={alt}
       loading={eager ? "eager" : "lazy"}
       decoding="async"
-      onError={() => setFailedUrl(image.url)}
+      onError={() => setFailedSrc(src)}
       className={cn("object-cover", className)}
     />
   );

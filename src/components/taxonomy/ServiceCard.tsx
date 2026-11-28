@@ -4,20 +4,16 @@ import {
   serviceUrl,
   tradesOfService,
   type Service,
-  type TaxonomyImage as Img,
 } from "@/lib/taxonomy";
 import TaxonomyImage from "./TaxonomyImage";
 
-/** Vertical service card: image, name, trade count. */
+/** Vertical service card: image (or icon), name, trade count. */
 const ServiceCard = ({
   service,
   description,
-  image,
 }: {
   service: Service;
   description?: string;
-  /** Overrides the taxonomy image (e.g. a local homepage image) */
-  image?: Img;
 }) => {
   const count = tradesOfService(service.slug).length;
   return (
@@ -27,8 +23,8 @@ const ServiceCard = ({
     >
       <div className="aspect-[8/5] overflow-hidden bg-muted">
         <TaxonomyImage
-          image={image ?? serviceImage(service.slug)}
-          width={600}
+          src={serviceImage(service.slug)}
+          serviceSlug={service.slug}
           className="h-full w-full transition-transform duration-500 motion-safe:group-hover:scale-105"
         />
       </div>
