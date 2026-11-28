@@ -11,6 +11,7 @@ import { Button } from "@/components/ui/button";
 import AskQuestionModal from "@/components/modals/AskQuestionModal";
 import { Helmet } from "react-helmet-async";
 import { useQuestions } from "@/api/questions";
+import TradeServiceLabel from "@/components/taxonomy/TradeServiceLabel";
 import { Skeleton } from "boneyard-js/react";
 
 const HomeownerMyQuestionsPage = () => {
@@ -81,10 +82,14 @@ const HomeownerMyQuestionsPage = () => {
                 <p className="text-xs text-muted-foreground mb-0.5">
                   #{q.questionNumber}
                 </p>
-                {q.serviceSlug && (
-                  <p className="text-sm text-primary font-medium mb-1 capitalize">
-                    {q.serviceSlug.replace(/-/g, " ")}
-                  </p>
+                {q.trade ? (
+                  <TradeServiceLabel tradeSlug={q.trade.slug} className="mb-1" />
+                ) : (
+                  q.service && (
+                    <p className="text-sm text-primary font-medium mb-1">
+                      {q.service.name}
+                    </p>
+                  )
                 )}
                 <h3 className="font-semibold text-lg mb-1">{q.title}</h3>
                 <p className="text-muted-foreground text-sm line-clamp-2 mb-3">

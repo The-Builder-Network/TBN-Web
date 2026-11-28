@@ -11,7 +11,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Loader2, Info } from "lucide-react";
-import JobServiceCombobox from "../shared/JobServiceCombobox";
+import TradeCombobox from "@/components/taxonomy/TradeCombobox";
 import { toast } from "@/hooks/use-toast";
 import { useCreateQuestion } from "@/api/questions";
 import { useAuth } from "@/hooks/useAuth";
@@ -19,13 +19,17 @@ import { useAuth } from "@/hooks/useAuth";
 interface AskQuestionModalProps {
   open: boolean;
   onOpenChange: (open: boolean) => void;
+  /** Pre-selected trade (optional, D28) */
+  initialTrade?: string;
+  /** Service to tag the question with when no trade is picked */
   initialService?: string;
 }
 
 const AskQuestionModal = ({
   open,
   onOpenChange,
-  initialService = "",
+  initialTrade = "",
+  initialService,
 }: AskQuestionModalProps) => {
   const { user, isTradesperson } = useAuth();
   const navigate = useNavigate();
@@ -33,12 +37,12 @@ const AskQuestionModal = ({
 
   const [title, setTitle] = useState("");
   const [body, setBody] = useState("");
-  const [service, setService] = useState(initialService);
+  const [trade, setTrade] = useState(initialTrade);
   const MAX_TITLE = 100;
 
   useEffect(() => {
-    setService(initialService);
-  }, [initialService, open]);
+    setTrade(initialTrade);
+  }, [initialTrade, open]);
 
   // Reset form on close
   useEffect(() => {
@@ -69,7 +73,7 @@ const AskQuestionModal = ({
       {
         title: title.trim(),
         body: body.trim(),
-        serviceSlug: service || undefined,
+        ...(trade ? { tradeSlug: trade } : { serviceSlug: initialService || undefined }),
       },
       {
         onSuccess: (data) => {
@@ -129,12 +133,19 @@ const AskQuestionModal = ({
         {/* Homeowner form */}
         {user && !isTradesperson && (
           <form className="space-y-4" onSubmit={handleSubmit}>
-            <JobServiceCombobox
-              value={service}
-              onChange={setService}
-              placeholder="Select a service related to your question"
-              triggerClassName=""
-            />
+            <div>
+              <label htmlFor="ask-question-trade" className="text-sm font-medium block mb-2">
+                Trade <span className="font-normal text-muted-foreground">(optional)</span>
+              </label>
+              <TradeCombobox
+                id="ask-question-trade"
+                value={trade}
+                onChange={setTrade}
+                placeholder="Which trade is your question about?"
+                clearLabel="No specific trade"
+                triggerClassName=""
+              />
+            </div>
 
             <div>
               <label className="text-sm font-medium block mb-2">Title</label>

@@ -4,6 +4,9 @@ import { ChevronRight, MessageSquare, Filter } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "boneyard-js/react";
 import JobServiceCombobox from "@/components/shared/JobServiceCombobox";
+import TradeCombobox from "@/components/taxonomy/TradeCombobox";
+import TradeServiceLabel from "@/components/taxonomy/TradeServiceLabel";
+import { getService, getTrade, legacyService } from "@/lib/taxonomy";
 import SortOptionsModal from "@/components/modals/SortOptionsModal";
 import AskQuestionModal from "@/components/modals/AskQuestionModal";
 import {
@@ -48,7 +51,11 @@ const QuestionsPage = () => {
   const navigate = useNavigate();
   const { isTradesperson, isAuthenticated } = useAuth();
 
-  const serviceSlug = searchParams.get("service") ?? undefined;
+  const tradeSlug = getTrade(searchParams.get("trade"))?.slug;
+  const serviceParam = searchParams.get("service");
+  const serviceSlug =
+    getTrade(tradeSlug)?.serviceSlug ??
+    (getService(serviceParam) ?? legacyService(serviceParam))?.slug;
   const sortKey = searchParams.get("sort") ?? "recent";
   const page = Math.max(1, Number(searchParams.get("page")) || 1);
 
@@ -56,7 +63,8 @@ const QuestionsPage = () => {
     SORT_OPTIONS.find((o) => o.value === sortKey) ?? SORT_OPTIONS[0];
 
   const { data, isLoading, error } = useQuestions({
-    serviceSlug,
+    service: serviceSlug,
+    trade: tradeSlug,
     sort: activeSort.sort,
     order: activeSort.order,
     page,
@@ -67,18 +75,27 @@ const QuestionsPage = () => {
   const totalPages = data?.meta.totalPages ?? 1;
   const total = data?.meta.total ?? 0;
 
-  const handleServiceChange = (slug: string) => {
+  /** Service → trade cascade: a trade implies its service; a new service clears the trade. */
+  const setFilter = (service: string, trade: string) => {
     setSearchParams((prev) => {
       const next = new URLSearchParams(prev);
-      if (slug) {
-        next.set("service", slug);
-      } else {
-        next.delete("service");
-      }
+      if (service) next.set("service", service);
+      else next.delete("service");
+      if (trade) next.set("trade", trade);
+      else next.delete("trade");
       next.delete("page");
       return next;
     });
   };
+  const handleServiceChange = (slug: string) =>
+    setFilter(slug, getTrade(tradeSlug)?.serviceSlug === slug ? tradeSlug! : "");
+  const handleTradeChange = (slug: string) =>
+    setFilter(getTrade(slug)?.serviceSlug ?? serviceSlug ?? "", slug);
+  const postJobUrl = tradeSlug
+    ? `/post-job?trade=${tradeSlug}`
+    : serviceSlug
+      ? `/post-job?service=${serviceSlug}`
+      : "/post-job";
 
   const handleSortApply = (newSortKey: string) => {
     setSearchParams((prev) => {
@@ -118,18 +135,31 @@ const QuestionsPage = () => {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
         <div className="md:col-span-2">
           {/* Filter */}
-          <div className="flex items-center gap-2 mb-2">
-            <p className="text-sm text-muted-foreground">Filter by Service</p>
-          </div>
-
-          <div className="mb-4">
-            <JobServiceCombobox
-              value={serviceSlug ?? ""}
-              onChange={handleServiceChange}
-              placeholder="All services"
-              triggerClassName="bg-background w-full"
-              showAllOption
-            />
+          <div className="mb-4 grid gap-3 sm:grid-cols-2">
+            <div>
+              <p className="text-sm text-muted-foreground mb-2">Filter by service</p>
+              <JobServiceCombobox
+                value={serviceSlug ?? ""}
+                onChange={handleServiceChange}
+                placeholder="All services"
+                triggerClassName="bg-background w-full"
+                showAllOption
+              />
+            </div>
+            <div>
+              <label htmlFor="questions-trade" className="text-sm text-muted-foreground mb-2 block">
+                Trade
+              </label>
+              <TradeCombobox
+                id="questions-trade"
+                value={tradeSlug ?? ""}
+                onChange={handleTradeChange}
+                serviceSlug={serviceSlug}
+                placeholder="All trades"
+                clearLabel="All trades"
+                triggerClassName="bg-background"
+              />
+            </div>
           </div>
 
           <div className="flex items-center justify-between my-4">
@@ -168,7 +198,7 @@ const QuestionsPage = () => {
                 <p className="font-medium mb-1">No questions found</p>
                 <p className="text-sm text-muted-foreground mb-4">
                   Be the first to ask a question
-                  {serviceSlug ? " in this category" : ""}.
+                  {serviceSlug || tradeSlug ? " in this category" : ""}.
                 </p>
                 <Button onClick={() => setAskModalOpen(true)}>
                   Ask a question
@@ -190,10 +220,17 @@ const QuestionsPage = () => {
                         <p className="text-xs text-muted-foreground mb-0.5">
                           #{q.questionNumber}
                         </p>
-                        {q.serviceSlug && (
-                          <p className="text-sm text-highlight font-medium mb-1 capitalize">
-                            {q.serviceSlug.replace(/-/g, " ")}
-                          </p>
+                        {q.trade ? (
+                          <TradeServiceLabel
+                            tradeSlug={q.trade.slug}
+                            className="mb-1"
+                          />
+                        ) : (
+                          q.service && (
+                            <p className="text-sm text-highlight font-medium mb-1">
+                              {q.service.name}
+                            </p>
+                          )
                         )}
                         <h3 className="font-bold text-lg">{q.title}</h3>
                         <p className="text-sm text-muted-foreground my-0.5">
@@ -368,13 +405,7 @@ const QuestionsPage = () => {
                   to speak to.
                 </p>
                 {!isAuthenticated ? (
-                  <Link
-                    to={
-                      serviceSlug
-                        ? `/post-job?service=${serviceSlug}`
-                        : "/post-job"
-                    }
-                  >
+                  <Link to={postJobUrl}>
                     <Button
                       variant="outline"
                       className="w-full hover:bg-secondary transition-colors font-medium border-primary text-primary hover:text-primary"
@@ -383,13 +414,7 @@ const QuestionsPage = () => {
                     </Button>
                   </Link>
                 ) : (
-                  <Link
-                    to={
-                      serviceSlug
-                        ? `/post-job?service=${serviceSlug}`
-                        : "/post-job"
-                    }
-                  >
+                  <Link to={postJobUrl}>
                     <Button
                       variant="outline"
                       className="w-full hover:bg-secondary transition-colors font-medium border-primary text-primary hover:text-primary"
@@ -415,7 +440,8 @@ const QuestionsPage = () => {
       <AskQuestionModal
         open={askModalOpen}
         onOpenChange={setAskModalOpen}
-        initialService={serviceSlug ?? ""}
+        initialTrade={tradeSlug}
+        initialService={serviceSlug}
       />
     </div>
   );

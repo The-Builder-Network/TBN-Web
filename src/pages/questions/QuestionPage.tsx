@@ -24,6 +24,8 @@ import {
   useDeleteAnswer,
 } from "@/api/questions";
 import { useAuth } from "@/hooks/useAuth";
+import TradeServiceLabel from "@/components/taxonomy/TradeServiceLabel";
+import { article, getTrade, serviceUrl, tradeUrl } from "@/lib/taxonomy";
 
 const TRUNCATE_LENGTH = 180;
 
@@ -33,6 +35,7 @@ const QuestionDetail = () => {
   const { user, isTradesperson } = useAuth();
 
   const { data: question, isLoading, error } = useQuestion(questionId!);
+  const trade = getTrade(question?.trade?.slug);
   const createAnswerMutation = useCreateAnswer();
   const likeMutation = useToggleAnswerLike();
   const markBestMutation = useMarkBestAnswer();
@@ -199,10 +202,17 @@ const QuestionDetail = () => {
         {question && (
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-4">
             <div className="md:col-span-2">
-              {question.serviceSlug && (
-                <p className="text-sm text-primary font-medium mb-1 capitalize">
-                  {question.serviceSlug.replace(/-/g, " ")}
-                </p>
+              {question.trade ? (
+                <TradeServiceLabel tradeSlug={question.trade.slug} links className="mb-1" />
+              ) : (
+                question.service && (
+                  <Link
+                    to={serviceUrl(question.service.slug)}
+                    className="block text-sm text-primary font-medium mb-1 hover:underline"
+                  >
+                    {question.service.name}
+                  </Link>
+                )
               )}
               <h1 className="text-2xl font-bold mb-1">{question.title}</h1>
               <p className="text-sm text-muted-foreground mb-4">
@@ -317,8 +327,8 @@ const QuestionDetail = () => {
                             )}
                           </p>
                           {a.authorTrade && (
-                            <p className="text-sm text-muted-foreground capitalize">
-                              {a.authorTrade.replace(/-/g, " ")}
+                            <p className="text-sm text-muted-foreground">
+                              {a.authorTrade}
                             </p>
                           )}
                         </div>
@@ -530,9 +540,19 @@ const QuestionDetail = () => {
                       Post your job in minutes, browse real reviews and choose
                       who to speak to.
                     </p>
-                    <Link to="/post-job">
-                      <Button className="w-full">Post a job</Button>
+                    <Link to={trade ? `/post-job?trade=${trade.slug}` : "/post-job"}>
+                      <Button className="w-full">
+                        {trade ? `Post ${article(trade.name)} ${trade.name} job` : "Post a job"}
+                      </Button>
                     </Link>
+                    {trade && (
+                      <Link
+                        to={tradeUrl(trade)}
+                        className="mt-3 block text-center text-sm text-primary hover:underline"
+                      >
+                        About {trade.name} services
+                      </Link>
+                    )}
                   </div>
                   <div className="border rounded-lg p-5">
                     <p className="font-bold mb-1">Need some tips or advice?</p>

@@ -10,7 +10,10 @@ import type {
 // ── API functions ───────────────────────────────────────────
 
 interface GetQuestionsParams {
-  serviceSlug?: string;
+  /** v2 service slug */
+  service?: string;
+  /** v2 trade slug */
+  trade?: string;
   authorId?: string;
   page?: number;
   perPage?: number;
@@ -35,6 +38,9 @@ export async function getQuestion(id: string): Promise<QuestionDetail> {
 export async function createQuestion(data: {
   title: string;
   body: string;
+  /** Optional; the server derives the service from it. */
+  tradeSlug?: string;
+  /** Used only when no trade is given. */
   serviceSlug?: string;
 }): Promise<{ id: string }> {
   const res = await api.post<{ id: string }>("/questions", data);
