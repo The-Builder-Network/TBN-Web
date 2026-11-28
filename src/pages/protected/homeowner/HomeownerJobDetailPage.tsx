@@ -38,6 +38,8 @@ import {
 import { ReviewForm } from "@/components/shared/ReviewForm";
 import { StarRating } from "@/components/shared/StarRating";
 import JobsStatusBadge from "@/components/shared/JobsStatusBadge";
+import TradeServiceLabel from "@/components/taxonomy/TradeServiceLabel";
+import TradeChips from "@/components/taxonomy/TradeChips";
 import {
   useJob,
   useShortlist,
@@ -112,6 +114,11 @@ function ResponseCard({
   const inactive = ["DECLINED", "WITHDRAWN", "NOT_SELECTED", "EXPIRED"].includes(
     response.leadStatus,
   );
+  // The job's trade first, then others in the job's service, then the rest.
+  const rank = (t: { slug: string; serviceSlug: string }) =>
+    t.slug === job.tradeSlug ? 0 : t.serviceSlug === job.serviceSlug ? 1 : 2;
+  const trades = [...(tp.trades ?? [])].sort((a, b) => rank(a) - rank(b));
+  const related = trades.some((t) => t.serviceSlug === job.serviceSlug);
 
   return (
     <div className={`border rounded-lg p-5 ${inactive ? "opacity-60" : ""}`}>
@@ -144,6 +151,23 @@ function ResponseCard({
                 </span>
               </div>
             )}
+            <div className="mt-2 space-y-1.5">
+              {response.offersJobTrade ? (
+                <p className="flex items-center gap-1 text-xs font-medium text-green-700">
+                  <CheckCircle className="h-3.5 w-3.5" /> Offers {job.trade.name}
+                </p>
+              ) : (
+                <p className="text-xs font-medium text-muted-foreground">
+                  {related ? "Related trade" : `Doesn't list ${job.trade.name}`}
+                </p>
+              )}
+              {trades.length > 0 && (
+                <TradeChips trades={trades.slice(0, 5)} highlight={job.tradeSlug} />
+              )}
+              {trades.length > 5 && (
+                <p className="text-xs text-muted-foreground">+{trades.length - 5} more trades</p>
+              )}
+            </div>
           </div>
         </div>
 
@@ -400,7 +424,8 @@ const HomeownerJobDetail = () => {
               <span className="text-sm text-muted-foreground font-medium">#{job.jobNumber}</span>
               <JobsStatusBadge status={job.status} />
             </div>
-            <h1 className="text-2xl font-bold mb-3">{job.title}</h1>
+            <h1 className="text-2xl font-bold mb-1">{job.title}</h1>
+            <TradeServiceLabel tradeSlug={job.tradeSlug} links className="mb-3" />
             <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
               <span className="flex items-center gap-1">
                 <MapPin className="h-4 w-4" />

@@ -6,7 +6,8 @@ import { Textarea } from "@/components/ui/textarea";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Skeleton } from "boneyard-js/react";
 import { MessageBubble } from "./MessageBubble";
-import { useMessages, useSendMessage } from "@/api/messaging";
+import { useConversations, useMessages, useSendMessage } from "@/api/messaging";
+import { getTrade } from "@/lib/taxonomy";
 import { useAuth } from "@/hooks/useAuth";
 import { useChatSocket } from "@/hooks/useChatSocket";
 import { toast } from "@/hooks/use-toast";
@@ -38,6 +39,11 @@ export function ChatWindow({
   } = useMessages(conversationId);
   const sendMessage = useSendMessage();
   const { peerTyping, emitTyping } = useChatSocket(conversationId);
+  // Job title + trade for the header (from the cached conversation list).
+  const job = useConversations().data?.conversations.find(
+    (c) => c.id === conversationId,
+  )?.job;
+  const tradeName = getTrade(job?.tradeSlug)?.name;
 
   // Auto-scroll to bottom when a new latest message arrives (not when loading older ones)
   const lastId = messages[messages.length - 1]?.id;
@@ -84,9 +90,17 @@ export function ChatWindow({
         <div className="h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-sm font-semibold text-primary">
           {otherPartyName.charAt(0).toUpperCase()}
         </div>
-        <span className="font-semibold text-sm flex-1">{otherPartyName}</span>
+        <div className="flex-1 min-w-0">
+          <p className="font-semibold text-sm truncate">{otherPartyName}</p>
+          {job && (
+            <p className="text-xs text-muted-foreground truncate">
+              {job.title}
+              {tradeName && ` · ${tradeName}`}
+            </p>
+          )}
+        </div>
         {contextLink && (
-          <Link to={contextLink.to} className="text-sm text-primary hover:underline">
+          <Link to={contextLink.to} className="text-sm text-primary hover:underline shrink-0">
             {contextLink.label}
           </Link>
         )}

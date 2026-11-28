@@ -36,7 +36,7 @@ function NotificationRow({
     >
       <div className="flex items-start justify-between gap-2">
         <div className="flex-1 min-w-0">
-          <p className="text-sm font-medium truncate">{notification.title}</p>
+          <p className="text-sm font-medium line-clamp-2">{notification.title}</p>
           {notification.body && (
             <p className="text-xs text-muted-foreground mt-0.5 line-clamp-2">
               {notification.body}

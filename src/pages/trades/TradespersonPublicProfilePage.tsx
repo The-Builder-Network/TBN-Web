@@ -21,6 +21,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Progress } from "@/components/ui/progress";
 import { usePublicProfile } from "@/api/users";
 import { RequestQuoteButton } from "@/components/shared/RequestQuoteButton";
+import TradeChips from "@/components/taxonomy/TradeChips";
 import { useToast } from "@/hooks/use-toast";
 
 // ── Helpers ───────────────────────────────────────────────────
@@ -175,8 +176,14 @@ const TradespersonPublicProfile = () => {
               {tp.companyName && (
                 <p className="text-muted-foreground mb-1">{tp.companyName}</p>
               )}
-              {tp.trade && (
-                <p className="text-primary font-medium mb-4">{tp.trade}</p>
+              {tp.trades.length > 0 && (
+                <p className="text-primary font-medium mb-4">
+                  {tp.trades
+                    .slice(0, 2)
+                    .map((t) => t.name)
+                    .join(", ")}
+                  {tp.trades.length > 2 && ` +${tp.trades.length - 2} more`}
+                </p>
               )}
 
               {/* Quick Stats */}
@@ -238,7 +245,7 @@ const TradespersonPublicProfile = () => {
                 label="Get a quote"
                 username={tp.username}
                 name={tp.companyName || tp.name}
-                serviceSlug={tp.services[0]}
+                tradeSlugs={tp.trades.map((t) => t.slug)}
               />
               <div className="flex gap-2 justify-center">
                 <Button variant="outline" size="icon" aria-label="Share this profile" onClick={() => void share()}>
@@ -287,22 +294,10 @@ const TradespersonPublicProfile = () => {
                   </div>
                 )}
 
-                {tp.services.length > 0 && (
+                {tp.trades.length > 0 && (
                   <div className="bg-card rounded-xl border p-6">
-                    <h2 className="text-xl font-semibold mb-4">
-                      Services Offered
-                    </h2>
-                    <div className="grid grid-cols-2 gap-3">
-                      {tp.services.map((service) => (
-                        <div
-                          key={service}
-                          className="flex items-center gap-2 text-sm"
-                        >
-                          <CheckCircle className="h-4 w-4 text-accent shrink-0" />
-                          {service}
-                        </div>
-                      ))}
-                    </div>
+                    <h2 className="text-xl font-semibold mb-4">Trades</h2>
+                    <TradeChips trades={tp.trades} grouped links />
                   </div>
                 )}
 
@@ -502,7 +497,7 @@ const TradespersonPublicProfile = () => {
                 className="w-full mb-4"
                 username={tp.username}
                 name={tp.companyName || tp.name}
-                serviceSlug={tp.services[0]}
+                tradeSlugs={tp.trades.map((t) => t.slug)}
               />
               <p className="text-sm text-muted-foreground text-center mb-6">
                 Free, no obligation quote

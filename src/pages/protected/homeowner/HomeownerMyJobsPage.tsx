@@ -23,13 +23,16 @@ import { Skeleton } from "boneyard-js/react";
 import { useJobs } from "@/api/jobs";
 import { Button } from "@/components/ui/button";
 import { Helmet } from "react-helmet-async";
+import TradeServiceLabel from "@/components/taxonomy/TradeServiceLabel";
 
 const popularServices = [
-  { label: "Electrical", popular: true },
-  { label: "Handyman", popular: true },
+  { label: "Electrician", slug: "electrician", popular: true },
+  { label: "Handyman", slug: "handyman", popular: true },
 ];
 
-const othersSearching = [{ label: "Painting & Decorating", popular: true }];
+const othersSearching = [
+  { label: "Painter & Decorator", slug: "painter-and-decorator", popular: true },
+];
 
 const MyJobs = () => {
   const [showExploreModal, setShowExploreModal] = useState(false);
@@ -123,6 +126,7 @@ const MyJobs = () => {
                       <JobsStatusBadge status={job.status} />
                     </div>
                     <h3 className="font-semibold text-xl">{job.title}</h3>
+                    <TradeServiceLabel tradeSlug={job.tradeSlug} className="mt-1" />
                     <p className="text-muted-foreground text-sm my-2">
                       Posted on{" "}
                       {new Date(job.createdAt).toLocaleString("en-GB", {
@@ -260,7 +264,7 @@ const MyJobs = () => {
                   onClick={() => {
                     setShowExploreModal(false);
                     navigate(
-                      "/post-job?service=" + encodeURIComponent(s.label),
+                      "/post-job?service=" + s.slug,
                     );
                   }}
                   className="w-full border rounded-lg p-4 flex items-center justify-between text-left"
@@ -291,7 +295,7 @@ const MyJobs = () => {
                   onClick={() => {
                     setShowExploreModal(false);
                     navigate(
-                      "/post-job?service=" + encodeURIComponent(s.label),
+                      "/post-job?service=" + s.slug,
                     );
                   }}
                   className="w-full border rounded-lg p-4 flex items-center justify-between text-left"
