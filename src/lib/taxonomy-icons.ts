@@ -138,7 +138,7 @@ const SERVICE_ICONS: Record<string, LucideIcon> = {
   "ceiling-specialist": LampCeiling,
   "chimney-and-fireplace-specialist": FlameKindling,
   "civil-works-contractor": Dam,
-  "cladding-and-fa-ade-specialist": Rows3,
+  "cladding-and-facade-specialist": Rows3,
   cleaner: SprayCan,
   "concrete-specialist": Cuboid,
   "conservation-and-heritage": Landmark,
