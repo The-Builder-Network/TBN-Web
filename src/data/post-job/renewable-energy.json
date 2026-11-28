@@ -1,0 +1,1667 @@
+{
+  "questionTree": {
+    "id": "a3d65792-9eb7-54dd-ab92-cc5fc97fb4c8",
+    "name": "Renewable Energy",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What renewable technology are you interested in?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Air source heat pump",
+          "helpText": null,
+          "next": {
+            "id": "ashp",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "ashp-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "A new heat pump installation",
+                "helpText": null
+              },
+              {
+                "id": "ashp-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repair to an existing heat pump",
+                "helpText": null
+              },
+              {
+                "id": "ashp-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Annual service",
+                "helpText": null
+              },
+              {
+                "id": "ashp-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Replace or upgrade an existing heat pump",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "currentHeat",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How is the property heated now?",
+              "options": [
+                {
+                  "id": "currentHeat-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Gas boiler",
+                  "helpText": null
+                },
+                {
+                  "id": "currentHeat-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Oil boiler",
+                  "helpText": null
+                },
+                {
+                  "id": "currentHeat-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "LPG boiler",
+                  "helpText": null
+                },
+                {
+                  "id": "currentHeat-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Electric or storage heaters",
+                  "helpText": null
+                },
+                {
+                  "id": "currentHeat-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Solid fuel",
+                  "helpText": null
+                },
+                {
+                  "id": "currentHeat-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Heat pump",
+                  "helpText": null
+                },
+                {
+                  "id": "currentHeat-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Nothing yet – new build",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "beds",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How big is the property?",
+                "options": [
+                  {
+                    "id": "beds-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1–2 bedrooms",
+                    "helpText": null
+                  },
+                  {
+                    "id": "beds-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "3 bedrooms",
+                    "helpText": null
+                  },
+                  {
+                    "id": "beds-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "4 bedrooms",
+                    "helpText": null
+                  },
+                  {
+                    "id": "beds-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "5 or more bedrooms",
+                    "helpText": null
+                  },
+                  {
+                    "id": "beds-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Non-residential building",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "epc",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have a current EPC?",
+                  "options": [
+                    {
+                      "id": "epc-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, with no outstanding insulation recommendations",
+                      "helpText": null
+                    },
+                    {
+                      "id": "epc-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, with insulation recommendations outstanding",
+                      "helpText": null
+                    },
+                    {
+                      "id": "epc-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, or I don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the property, how it's heated now and what you're hoping to achieve",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Air source heat pump to replace oil boiler",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a renewable energy installer near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Ground source heat pump",
+          "helpText": null,
+          "next": {
+            "id": "gshp",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of ground array is planned?",
+            "options": [
+              {
+                "id": "gshp-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Horizontal trenches",
+                "helpText": null
+              },
+              {
+                "id": "gshp-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Vertical boreholes",
+                "helpText": null
+              },
+              {
+                "id": "gshp-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Not decided – installer to advise",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "land",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How much outdoor space is there?",
+              "options": [
+                {
+                  "id": "land-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A large garden or field",
+                  "helpText": null
+                },
+                {
+                  "id": "land-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A small garden",
+                  "helpText": null
+                },
+                {
+                  "id": "land-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Very limited space",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "currentHeat",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How is the property heated now?",
+                "options": [
+                  {
+                    "id": "currentHeat-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Gas boiler",
+                    "helpText": null
+                  },
+                  {
+                    "id": "currentHeat-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Oil boiler",
+                    "helpText": null
+                  },
+                  {
+                    "id": "currentHeat-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "LPG boiler",
+                    "helpText": null
+                  },
+                  {
+                    "id": "currentHeat-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Electric or storage heaters",
+                    "helpText": null
+                  },
+                  {
+                    "id": "currentHeat-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Solid fuel",
+                    "helpText": null
+                  },
+                  {
+                    "id": "currentHeat-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Heat pump",
+                    "helpText": null
+                  },
+                  {
+                    "id": "currentHeat-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Nothing yet – new build",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "beds",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "How big is the property?",
+                  "options": [
+                    {
+                      "id": "beds-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "1–2 bedrooms",
+                      "helpText": null
+                    },
+                    {
+                      "id": "beds-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "3 bedrooms",
+                      "helpText": null
+                    },
+                    {
+                      "id": "beds-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "4 bedrooms",
+                      "helpText": null
+                    },
+                    {
+                      "id": "beds-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "5 or more bedrooms",
+                      "helpText": null
+                    },
+                    {
+                      "id": "beds-5",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Non-residential building",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "epc",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Do you have a current EPC?",
+                    "options": [
+                      {
+                        "id": "epc-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Yes, with no outstanding insulation recommendations",
+                        "helpText": null
+                      },
+                      {
+                        "id": "epc-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Yes, with insulation recommendations outstanding",
+                        "helpText": null
+                      },
+                      {
+                        "id": "epc-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "No, or I don't know",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "WORK_FOR_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Who is the work for?",
+                      "options": [
+                        {
+                          "id": "WORK_FOR_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Home",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Rental property I own or manage",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Business or commercial premises",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Development or construction site",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "URGENCY_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "When do you need this done?",
+                        "options": [
+                          {
+                            "id": "URGENCY_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Emergency – as soon as possible",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 2 weeks",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 1–3 months",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Flexible – I'm planning ahead",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "BUDGET_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": false,
+                          "formLabel": "What's your budget? (optional)",
+                          "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                          "options": [
+                            {
+                              "id": "BUDGET_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Under £500",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£500 – £2,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£2,000 – £10,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£10,000 – £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-5",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Over £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-6",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Not sure yet",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "DESCRIPTION_QUESTION",
+                            "type": "TextareaQuestion",
+                            "required": true,
+                            "formLabel": "Add a description to your job",
+                            "placeholder": "Describe the property, how it's heated now and what you're hoping to achieve",
+                            "minLength": 20,
+                            "maxLength": 10000,
+                            "next": {
+                              "id": "TITLE_QUESTION",
+                              "type": "TitleQuestion",
+                              "required": true,
+                              "formLabel": "Give your job a headline",
+                              "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                              "placeholder": "E.g. Air source heat pump to replace oil boiler",
+                              "maxLength": 70,
+                              "next": {
+                                "id": "ATTACHMENT_QUESTION",
+                                "type": "AttachmentQuestion",
+                                "required": false,
+                                "formLabel": "Would you like to add any photos or plans?",
+                                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                "next": {
+                                  "id": "POSTCODE_QUESTION",
+                                  "type": "PostalCodeQuestion",
+                                  "required": true,
+                                  "formLabel": "Postcode for the job",
+                                  "helpText": "To find a renewable energy installer near you we need to know where you are based."
+                                }
+                              },
+                              "minLength": 10
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Battery storage",
+          "helpText": null,
+          "next": {
+            "id": "battery",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "Do you already have solar panels?",
+            "options": [
+              {
+                "id": "battery-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Yes",
+                "helpText": null
+              },
+              {
+                "id": "battery-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "No – installing them at the same time",
+                "helpText": null
+              },
+              {
+                "id": "battery-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "No – battery only",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "batteryGoal",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What's the main reason for the battery?",
+              "options": [
+                {
+                  "id": "batteryGoal-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Use more of my own solar power",
+                  "helpText": null
+                },
+                {
+                  "id": "batteryGoal-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Charge on a cheap off-peak tariff",
+                  "helpText": null
+                },
+                {
+                  "id": "batteryGoal-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Backup power during power cuts",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "beds",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How big is the property?",
+                "options": [
+                  {
+                    "id": "beds-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1–2 bedrooms",
+                    "helpText": null
+                  },
+                  {
+                    "id": "beds-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "3 bedrooms",
+                    "helpText": null
+                  },
+                  {
+                    "id": "beds-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "4 bedrooms",
+                    "helpText": null
+                  },
+                  {
+                    "id": "beds-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "5 or more bedrooms",
+                    "helpText": null
+                  },
+                  {
+                    "id": "beds-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Non-residential building",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "epc",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have a current EPC?",
+                  "options": [
+                    {
+                      "id": "epc-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, with no outstanding insulation recommendations",
+                      "helpText": null
+                    },
+                    {
+                      "id": "epc-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, with insulation recommendations outstanding",
+                      "helpText": null
+                    },
+                    {
+                      "id": "epc-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, or I don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the property, how it's heated now and what you're hoping to achieve",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Air source heat pump to replace oil boiler",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a renewable energy installer near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Solar thermal hot water",
+          "helpText": null,
+          "next": {
+            "id": "solarth",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you want to heat?",
+            "options": [
+              {
+                "id": "solarth-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Hot water",
+                "helpText": null
+              },
+              {
+                "id": "solarth-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Hot water and space heating",
+                "helpText": null
+              },
+              {
+                "id": "solarth-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "A swimming pool",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "cylinder",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Do you have a hot water cylinder?",
+              "options": [
+                {
+                  "id": "cylinder-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes",
+                  "helpText": null
+                },
+                {
+                  "id": "cylinder-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No – I have a combi boiler",
+                  "helpText": null
+                },
+                {
+                  "id": "cylinder-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not sure",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "roofFace",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Which way does the roof face?",
+                "options": [
+                  {
+                    "id": "roofFace-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "South",
+                    "helpText": null
+                  },
+                  {
+                    "id": "roofFace-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "East or west",
+                    "helpText": null
+                  },
+                  {
+                    "id": "roofFace-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "North",
+                    "helpText": null
+                  },
+                  {
+                    "id": "roofFace-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat roof",
+                    "helpText": null
+                  },
+                  {
+                    "id": "roofFace-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not sure",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the property, how it's heated now and what you're hoping to achieve",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Air source heat pump to replace oil boiler",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a renewable energy installer near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "A combined system",
+          "helpText": "e.g. solar PV, battery and heat pump together",
+          "next": {
+            "id": "combined",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "Which technologies are you considering?",
+            "options": [
+              {
+                "id": "combined-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Solar PV",
+                "helpText": null
+              },
+              {
+                "id": "combined-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Battery storage",
+                "helpText": null
+              },
+              {
+                "id": "combined-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Air source heat pump",
+                "helpText": null
+              },
+              {
+                "id": "combined-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ground source heat pump",
+                "helpText": null
+              },
+              {
+                "id": "combined-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Solar thermal",
+                "helpText": null
+              },
+              {
+                "id": "combined-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "EV charging",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "currentHeat",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How is the property heated now?",
+              "options": [
+                {
+                  "id": "currentHeat-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Gas boiler",
+                  "helpText": null
+                },
+                {
+                  "id": "currentHeat-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Oil boiler",
+                  "helpText": null
+                },
+                {
+                  "id": "currentHeat-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "LPG boiler",
+                  "helpText": null
+                },
+                {
+                  "id": "currentHeat-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Electric or storage heaters",
+                  "helpText": null
+                },
+                {
+                  "id": "currentHeat-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Solid fuel",
+                  "helpText": null
+                },
+                {
+                  "id": "currentHeat-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Heat pump",
+                  "helpText": null
+                },
+                {
+                  "id": "currentHeat-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Nothing yet – new build",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "beds",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How big is the property?",
+                "options": [
+                  {
+                    "id": "beds-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1–2 bedrooms",
+                    "helpText": null
+                  },
+                  {
+                    "id": "beds-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "3 bedrooms",
+                    "helpText": null
+                  },
+                  {
+                    "id": "beds-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "4 bedrooms",
+                    "helpText": null
+                  },
+                  {
+                    "id": "beds-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "5 or more bedrooms",
+                    "helpText": null
+                  },
+                  {
+                    "id": "beds-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Non-residential building",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "epc",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have a current EPC?",
+                  "options": [
+                    {
+                      "id": "epc-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, with no outstanding insulation recommendations",
+                      "helpText": null
+                    },
+                    {
+                      "id": "epc-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, with insulation recommendations outstanding",
+                      "helpText": null
+                    },
+                    {
+                      "id": "epc-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, or I don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the property, how it's heated now and what you're hoping to achieve",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Air source heat pump to replace oil boiler",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a renewable energy installer near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-6",
+          "type": "StandardChoiceOption",
+          "formLabel": "Advice or a feasibility study",
+          "helpText": null,
+          "next": {
+            "id": "consult",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What advice do you need?",
+            "options": [
+              {
+                "id": "consult-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Feasibility for my home",
+                "helpText": null
+              },
+              {
+                "id": "consult-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Feasibility for a business or estate",
+                "helpText": null
+              },
+              {
+                "id": "consult-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Grants and funding",
+                "helpText": null
+              },
+              {
+                "id": "consult-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Design for a new build",
+                "helpText": null
+              },
+              {
+                "id": "consult-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Community energy scheme",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "consultProp",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of property or site is it?",
+              "options": [
+                {
+                  "id": "consultProp-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House",
+                  "helpText": null
+                },
+                {
+                  "id": "consultProp-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flat",
+                  "helpText": null
+                },
+                {
+                  "id": "consultProp-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Farm or rural estate",
+                  "helpText": null
+                },
+                {
+                  "id": "consultProp-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial building",
+                  "helpText": null
+                },
+                {
+                  "id": "consultProp-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Public building or school",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Describe the property, how it's heated now and what you're hoping to achieve",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Air source heat pump to replace oil boiler",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a renewable energy installer near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 85,
+      "name": "Renewable Energy",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "air-source-heat-pump-installer": "ashp",
+    "battery-storage-installer": "battery",
+    "ground-source-heat-pump-installer": "gshp",
+    "renewable-energy-consultant": "consult",
+    "renewable-energy-systems-installer": "start",
+    "solar-thermal-installer": "solarth"
+  }
+}

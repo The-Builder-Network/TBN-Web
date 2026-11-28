@@ -1,0 +1,805 @@
+{
+  "questionTree": {
+    "id": "d88b33bc-37ca-5df1-a2c0-89c82da19495",
+    "name": "Party Wall",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What do you need help with?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "I'm planning work and need to serve notice",
+          "helpText": "Building owner",
+          "next": {
+            "id": "owner",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What work are you planning?",
+            "options": [
+              {
+                "id": "owner-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Loft conversion",
+                "helpText": null
+              },
+              {
+                "id": "owner-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Rear or side extension",
+                "helpText": null
+              },
+              {
+                "id": "owner-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Basement or excavation near a neighbour",
+                "helpText": null
+              },
+              {
+                "id": "owner-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Removing a chimney breast",
+                "helpText": null
+              },
+              {
+                "id": "owner-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Inserting steel beams into a party wall",
+                "helpText": null
+              },
+              {
+                "id": "owner-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Building on the boundary",
+                "helpText": null
+              },
+              {
+                "id": "owner-7",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "neighbours",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many neighbours are affected?",
+              "options": [
+                {
+                  "id": "neighbours-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1",
+                  "helpText": null
+                },
+                {
+                  "id": "neighbours-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2",
+                  "helpText": null
+                },
+                {
+                  "id": "neighbours-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "3 or more",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "noticeStage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Where are you in the process?",
+                "options": [
+                  {
+                    "id": "noticeStage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Notices not yet served",
+                    "helpText": null
+                  },
+                  {
+                    "id": "noticeStage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Notices served, awaiting responses",
+                    "helpText": null
+                  },
+                  {
+                    "id": "noticeStage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Neighbour has dissented",
+                    "helpText": null
+                  },
+                  {
+                    "id": "noticeStage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Award needed",
+                    "helpText": null
+                  },
+                  {
+                    "id": "noticeStage-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Works started, dispute arisen",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "property",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What type of property is it?",
+                  "options": [
+                    {
+                      "id": "property-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Terraced house",
+                      "helpText": null
+                    },
+                    {
+                      "id": "property-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Semi-detached house",
+                      "helpText": null
+                    },
+                    {
+                      "id": "property-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Detached house",
+                      "helpText": null
+                    },
+                    {
+                      "id": "property-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flat or maisonette",
+                      "helpText": null
+                    },
+                    {
+                      "id": "property-5",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Commercial building",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the planned works, the neighbouring properties involved, whether notices have been served and any responses or disputes",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Party wall notice for rear extension",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a party wall surveyor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "My neighbour has served me a notice",
+          "helpText": "Adjoining owner",
+          "next": {
+            "id": "adjoining",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What has your neighbour notified you about?",
+            "options": [
+              {
+                "id": "adjoining-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Loft conversion",
+                "helpText": null
+              },
+              {
+                "id": "adjoining-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Extension",
+                "helpText": null
+              },
+              {
+                "id": "adjoining-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Basement or excavation",
+                "helpText": null
+              },
+              {
+                "id": "adjoining-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Work to the party wall",
+                "helpText": null
+              },
+              {
+                "id": "adjoining-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Not clear from the notice",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "response",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Have you responded to the notice?",
+              "options": [
+                {
+                  "id": "response-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not yet",
+                  "helpText": null
+                },
+                {
+                  "id": "response-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "I've dissented",
+                  "helpText": null
+                },
+                {
+                  "id": "response-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "I've consented",
+                  "helpText": null
+                },
+                {
+                  "id": "response-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "The response deadline has passed",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "property",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "property-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat or maisonette",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Commercial building",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the planned works, the neighbouring properties involved, whether notices have been served and any responses or disputes",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Party wall notice for rear extension",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a party wall surveyor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Advice on whether the Party Wall Act applies",
+          "helpText": null,
+          "next": {
+            "id": "advice",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What is the advice about?",
+            "options": [
+              {
+                "id": "advice-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Planned works",
+                "helpText": null
+              },
+              {
+                "id": "advice-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Damage caused by neighbour's works",
+                "helpText": null
+              },
+              {
+                "id": "advice-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Boundary wall or fence",
+                "helpText": null
+              },
+              {
+                "id": "advice-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Schedule of condition",
+                "helpText": null
+              },
+              {
+                "id": "advice-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "property",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of property is it?",
+              "options": [
+                {
+                  "id": "property-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Terraced house",
+                  "helpText": null
+                },
+                {
+                  "id": "property-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Semi-detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "property-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "property-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flat or maisonette",
+                  "helpText": null
+                },
+                {
+                  "id": "property-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial building",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Describe the planned works, the neighbouring properties involved, whether notices have been served and any responses or disputes",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Party wall notice for rear extension",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a party wall surveyor near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 74,
+      "name": "Party Wall",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "party-wall-consultant": "advice",
+    "party-wall-surveyor": "start"
+  }
+}

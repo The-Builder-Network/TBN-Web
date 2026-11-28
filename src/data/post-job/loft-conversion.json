@@ -1,88 +1,281 @@
 {
   "questionTree": {
-    "id": "7514b5de-1658-49af-931a-514aa3b5d929",
+    "id": "bf0ed82b-d8c4-5c15-ab76-b2231f09be84",
     "name": "Loft Conversion",
     "schema": {
-      "id": "2740",
+      "id": "start",
       "type": "SelectQuestion",
       "required": true,
       "formLabel": "What type of loft conversion do you want?",
       "options": [
         {
-          "id": "8526",
+          "id": "start-1",
           "type": "StandardChoiceOption",
           "formLabel": "Loft conversion with structural changes",
           "helpText": "Requires a change to the roof structure, e.g. dormers, hip-to-gable, etc.",
           "next": {
-            "id": "2741",
+            "id": "structural",
             "type": "SelectQuestion",
             "required": true,
-            "formLabel": "What type of house is the loft conversion for?",
+            "formLabel": "What type of structural loft conversion are you considering?",
             "options": [
               {
-                "id": "8530",
+                "id": "structural-1",
                 "type": "StandardChoiceOption",
-                "formLabel": "Detached",
+                "formLabel": "Rear dormer",
                 "helpText": null
               },
               {
-                "id": "8531",
+                "id": "structural-2",
                 "type": "StandardChoiceOption",
-                "formLabel": "Semi-detached",
+                "formLabel": "Hip-to-gable",
                 "helpText": null
               },
               {
-                "id": "8532",
+                "id": "structural-3",
                 "type": "StandardChoiceOption",
-                "formLabel": "Terraced",
+                "formLabel": "Mansard",
                 "helpText": null
               },
               {
-                "id": "8533",
+                "id": "structural-4",
                 "type": "StandardChoiceOption",
-                "formLabel": "End of Terrace",
+                "formLabel": "L-shaped dormer",
                 "helpText": null
               },
               {
-                "id": "8534",
+                "id": "structural-5",
                 "type": "StandardChoiceOption",
-                "formLabel": "Bungalow",
+                "formLabel": "Rooflight conversion with roof strengthening",
                 "helpText": null
               },
               {
-                "id": "8535",
-                "type": "TextChoiceOption",
-                "formLabel": "Other ",
-                "placeholder": "Describe the property type",
+                "id": "structural-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Not decided yet",
                 "helpText": null
               }
             ],
             "next": {
-              "id": "2742",
+              "id": "house",
               "type": "SelectQuestion",
               "required": true,
-              "formLabel": "Do you own the property?",
+              "formLabel": "What type of house is the loft conversion for?",
               "options": [
                 {
-                  "id": "8536",
+                  "id": "house-1",
                   "type": "StandardChoiceOption",
-                  "formLabel": "Yes",
+                  "formLabel": "Detached",
+                  "helpText": null
+                },
+                {
+                  "id": "house-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Semi-detached",
+                  "helpText": null
+                },
+                {
+                  "id": "house-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Terraced",
+                  "helpText": null
+                },
+                {
+                  "id": "house-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "End of terrace",
+                  "helpText": null
+                },
+                {
+                  "id": "house-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Bungalow",
+                  "helpText": null
+                },
+                {
+                  "id": "house-6",
+                  "type": "TextChoiceOption",
+                  "formLabel": "Other",
+                  "helpText": null,
+                  "placeholder": "Please specify..."
+                }
+              ],
+              "next": {
+                "id": "use",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What will the new room be used for?",
+                "options": [
+                  {
+                    "id": "use-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bedroom",
+                    "helpText": null
+                  },
+                  {
+                    "id": "use-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bedroom with en-suite",
+                    "helpText": null
+                  },
+                  {
+                    "id": "use-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home office",
+                    "helpText": null
+                  },
+                  {
+                    "id": "use-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Living or play space",
+                    "helpText": null
+                  },
+                  {
+                    "id": "use-5",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "plans",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Have you had any plans drawn up?",
+                  "helpText": "Loft conversions usually need building regulations approval, and some need planning permission.",
+                  "options": [
+                    {
+                      "id": "plans-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, I have plans",
+                      "helpText": null
+                    },
+                    {
+                      "id": "plans-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Plans are being drawn up",
+                      "helpText": null
+                    },
+                    {
+                      "id": "plans-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No plans have been drawn up",
+                      "helpText": null
+                    }
+                  ],
                   "next": {
-                    "id": "2743",
+                    "id": "WORK_FOR_QUESTION",
                     "type": "SelectQuestion",
                     "required": true,
-                    "formLabel": "Have you had any plans drawn up?",
+                    "formLabel": "Who is the work for?",
                     "options": [
                       {
-                        "id": "8539",
+                        "id": "WORK_FOR_QUESTION-1",
                         "type": "StandardChoiceOption",
-                        "formLabel": "Yes I have plans",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
                         "next": {
-                          "id": "2745",
+                          "id": "DESCRIPTION_QUESTION",
                           "type": "TextareaQuestion",
                           "required": true,
                           "formLabel": "Add a description to your job",
-                          "placeholder": "Include any details you think the tradesperson should know (approx. loft size, timeframe, etc.)",
+                          "placeholder": "Include what you want the loft space used for, any plans or planning approvals, roof type and head height if known",
                           "minLength": 20,
                           "maxLength": 10000,
                           "next": {
@@ -90,721 +283,935 @@
                             "type": "TitleQuestion",
                             "required": true,
                             "formLabel": "Give your job a headline",
-                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                            "placeholder": "E.g. New dormer loft conversion",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Rear dormer loft conversion with en-suite",
                             "maxLength": 70,
                             "next": {
-                              "id": "3154",
+                              "id": "ATTACHMENT_QUESTION",
                               "type": "AttachmentQuestion",
                               "required": false,
                               "formLabel": "Would you like to add any photos or plans?",
                               "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
                               "next": {
-                                "id": "2761",
+                                "id": "POSTCODE_QUESTION",
                                 "type": "PostalCodeQuestion",
                                 "required": true,
                                 "formLabel": "Postcode for the job",
-                                "helpText": "To find loft conversion specialists near you we need to know where the job is."
+                                "helpText": "To find a loft conversion specialist near you we need to know where you are based."
                               }
                             },
                             "minLength": 10
                           }
-                        }
-                      },
-                      {
-                        "id": "8540",
-                        "type": "StandardChoiceOption",
-                        "formLabel": "Plans are being drawn up",
-                        "next": {
-                          "id": "2745",
-                          "type": "TextareaQuestion",
-                          "required": true,
-                          "formLabel": "Add a description to your job",
-                          "placeholder": "Include any details you think the tradesperson should know (approx. loft size, timeframe, etc.)",
-                          "minLength": 20,
-                          "maxLength": 10000,
-                          "next": {
-                            "id": "TITLE_QUESTION",
-                            "type": "TitleQuestion",
-                            "required": true,
-                            "formLabel": "Give your job a headline",
-                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                            "placeholder": "E.g. New dormer loft conversion",
-                            "maxLength": 70,
-                            "next": {
-                              "id": "3154",
-                              "type": "AttachmentQuestion",
-                              "required": false,
-                              "formLabel": "Would you like to add any photos or plans?",
-                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                              "next": {
-                                "id": "2761",
-                                "type": "PostalCodeQuestion",
-                                "required": true,
-                                "formLabel": "Postcode for the job",
-                                "helpText": "To find loft conversion specialists near you we need to know where the job is."
-                              }
-                            },
-                            "minLength": 10
-                          }
-                        }
-                      },
-                      {
-                        "id": "8541",
-                        "type": "StandardChoiceOption",
-                        "formLabel": "No plans have been drawn up",
-                        "next": {
-                          "id": "2744",
-                          "type": "SelectQuestion",
-                          "required": true,
-                          "formLabel": "Your builder will probably require plans",
-                          "helpText": "Loft conversions typically require building regulations, so we recommend you talk to an architect first to ensure your project meets any relevant regulatory requirements.",
-                          "options": [
-                            {
-                              "id": "8542",
-                              "type": "StandardChoiceOption",
-                              "formLabel": "Okay - send my job to architects",
-                              "next": {
-                                "id": "2745",
-                                "type": "TextareaQuestion",
-                                "required": true,
-                                "formLabel": "Add a description to your job",
-                                "placeholder": "Include any details you think the tradesperson should know (approx. loft size, timeframe, etc.)",
-                                "minLength": 20,
-                                "maxLength": 10000,
-                                "next": {
-                                  "id": "TITLE_QUESTION",
-                                  "type": "TitleQuestion",
-                                  "required": true,
-                                  "formLabel": "Give your job a headline",
-                                  "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                                  "placeholder": "E.g. New dormer loft conversion",
-                                  "maxLength": 70,
-                                  "next": {
-                                    "id": "3154",
-                                    "type": "AttachmentQuestion",
-                                    "required": false,
-                                    "formLabel": "Would you like to add any photos or plans?",
-                                    "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                                    "next": {
-                                      "id": "2761",
-                                      "type": "PostalCodeQuestion",
-                                      "required": true,
-                                      "formLabel": "Postcode for the job",
-                                      "helpText": "To find loft conversion specialists near you we need to know where the job is."
-                                    }
-                                  },
-                                  "minLength": 10
-                                }
-                              }
-                            },
-                            {
-                              "id": "8543",
-                              "type": "StandardChoiceOption",
-                              "formLabel": "Continue posting this job without plans",
-                              "next": {
-                                "id": "2745",
-                                "type": "TextareaQuestion",
-                                "required": true,
-                                "formLabel": "Add a description to your job",
-                                "placeholder": "Include any details you think the tradesperson should know (approx. loft size, timeframe, etc.)",
-                                "minLength": 20,
-                                "maxLength": 10000,
-                                "next": {
-                                  "id": "TITLE_QUESTION",
-                                  "type": "TitleQuestion",
-                                  "required": true,
-                                  "formLabel": "Give your job a headline",
-                                  "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                                  "placeholder": "E.g. New dormer loft conversion",
-                                  "maxLength": 70,
-                                  "next": {
-                                    "id": "3154",
-                                    "type": "AttachmentQuestion",
-                                    "required": false,
-                                    "formLabel": "Would you like to add any photos or plans?",
-                                    "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                                    "next": {
-                                      "id": "2761",
-                                      "type": "PostalCodeQuestion",
-                                      "required": true,
-                                      "formLabel": "Postcode for the job",
-                                      "helpText": "To find loft conversion specialists near you we need to know where the job is."
-                                    }
-                                  },
-                                  "minLength": 10
-                                }
-                              }
-                            }
-                          ]
                         }
                       }
-                    ]
-                  }
-                },
-                {
-                  "id": "8537",
-                  "type": "StandardChoiceOption",
-                  "formLabel": "I will - purchase in progress",
-                  "next": {
-                    "id": "2745",
-                    "type": "TextareaQuestion",
-                    "required": true,
-                    "formLabel": "Add a description to your job",
-                    "placeholder": "Include any details you think the tradesperson should know (approx. loft size, timeframe, etc.)",
-                    "minLength": 20,
-                    "maxLength": 10000,
-                    "next": {
-                      "id": "TITLE_QUESTION",
-                      "type": "TitleQuestion",
-                      "required": true,
-                      "formLabel": "Give your job a headline",
-                      "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                      "placeholder": "E.g. New dormer loft conversion",
-                      "maxLength": 70,
-                      "next": {
-                        "id": "3154",
-                        "type": "AttachmentQuestion",
-                        "required": false,
-                        "formLabel": "Would you like to add any photos or plans?",
-                        "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                        "next": {
-                          "id": "2761",
-                          "type": "PostalCodeQuestion",
-                          "required": true,
-                          "formLabel": "Postcode for the job",
-                          "helpText": "To find loft conversion specialists near you we need to know where the job is."
-                        }
-                      },
-                      "minLength": 10
-                    }
-                  }
-                },
-                {
-                  "id": "8538",
-                  "type": "StandardChoiceOption",
-                  "formLabel": "No",
-                  "next": {
-                    "id": "2745",
-                    "type": "TextareaQuestion",
-                    "required": true,
-                    "formLabel": "Add a description to your job",
-                    "placeholder": "Include any details you think the tradesperson should know (approx. loft size, timeframe, etc.)",
-                    "minLength": 20,
-                    "maxLength": 10000,
-                    "next": {
-                      "id": "TITLE_QUESTION",
-                      "type": "TitleQuestion",
-                      "required": true,
-                      "formLabel": "Give your job a headline",
-                      "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                      "placeholder": "E.g. New dormer loft conversion",
-                      "maxLength": 70,
-                      "next": {
-                        "id": "3154",
-                        "type": "AttachmentQuestion",
-                        "required": false,
-                        "formLabel": "Would you like to add any photos or plans?",
-                        "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                        "next": {
-                          "id": "2761",
-                          "type": "PostalCodeQuestion",
-                          "required": true,
-                          "formLabel": "Postcode for the job",
-                          "helpText": "To find loft conversion specialists near you we need to know where the job is."
-                        }
-                      },
-                      "minLength": 10
                     }
                   }
                 }
-              ]
+              }
             }
           }
         },
         {
-          "id": "8527",
+          "id": "start-2",
           "type": "StandardChoiceOption",
           "formLabel": "Loft conversion (no structural changes)",
           "helpText": "No alterations to the roof shape or structure.",
           "next": {
-            "id": "2741",
+            "id": "house",
             "type": "SelectQuestion",
             "required": true,
             "formLabel": "What type of house is the loft conversion for?",
             "options": [
               {
-                "id": "8530",
+                "id": "house-1",
                 "type": "StandardChoiceOption",
                 "formLabel": "Detached",
                 "helpText": null
               },
               {
-                "id": "8531",
+                "id": "house-2",
                 "type": "StandardChoiceOption",
                 "formLabel": "Semi-detached",
                 "helpText": null
               },
               {
-                "id": "8532",
+                "id": "house-3",
                 "type": "StandardChoiceOption",
                 "formLabel": "Terraced",
                 "helpText": null
               },
               {
-                "id": "8533",
+                "id": "house-4",
                 "type": "StandardChoiceOption",
-                "formLabel": "End of Terrace",
+                "formLabel": "End of terrace",
                 "helpText": null
               },
               {
-                "id": "8534",
+                "id": "house-5",
                 "type": "StandardChoiceOption",
                 "formLabel": "Bungalow",
                 "helpText": null
               },
               {
-                "id": "8535",
+                "id": "house-6",
                 "type": "TextChoiceOption",
-                "formLabel": "Other ",
-                "placeholder": "Describe the property type",
-                "helpText": null
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
               }
             ],
             "next": {
-              "id": "2742",
+              "id": "use",
               "type": "SelectQuestion",
               "required": true,
-              "formLabel": "Do you own the property?",
+              "formLabel": "What will the new room be used for?",
               "options": [
                 {
-                  "id": "8536",
+                  "id": "use-1",
                   "type": "StandardChoiceOption",
-                  "formLabel": "Yes",
+                  "formLabel": "Bedroom",
+                  "helpText": null
+                },
+                {
+                  "id": "use-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Bedroom with en-suite",
+                  "helpText": null
+                },
+                {
+                  "id": "use-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Home office",
+                  "helpText": null
+                },
+                {
+                  "id": "use-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Living or play space",
+                  "helpText": null
+                },
+                {
+                  "id": "use-5",
+                  "type": "TextChoiceOption",
+                  "formLabel": "Other",
+                  "helpText": null,
+                  "placeholder": "Please specify..."
+                }
+              ],
+              "next": {
+                "id": "plans",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Have you had any plans drawn up?",
+                "helpText": "Loft conversions usually need building regulations approval, and some need planning permission.",
+                "options": [
+                  {
+                    "id": "plans-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, I have plans",
+                    "helpText": null
+                  },
+                  {
+                    "id": "plans-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Plans are being drawn up",
+                    "helpText": null
+                  },
+                  {
+                    "id": "plans-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No plans have been drawn up",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
                   "next": {
-                    "id": "2743",
+                    "id": "URGENCY_QUESTION",
                     "type": "SelectQuestion",
                     "required": true,
-                    "formLabel": "Have you had any plans drawn up?",
+                    "formLabel": "When do you need this done?",
                     "options": [
                       {
-                        "id": "8539",
+                        "id": "URGENCY_QUESTION-1",
                         "type": "StandardChoiceOption",
-                        "formLabel": "Yes I have plans",
-                        "next": {
-                          "id": "2745",
-                          "type": "TextareaQuestion",
-                          "required": true,
-                          "formLabel": "Add a description to your job",
-                          "placeholder": "Include any details you think the tradesperson should know (approx. loft size, timeframe, etc.)",
-                          "minLength": 20,
-                          "maxLength": 10000,
-                          "next": {
-                            "id": "TITLE_QUESTION",
-                            "type": "TitleQuestion",
-                            "required": true,
-                            "formLabel": "Give your job a headline",
-                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                            "placeholder": "E.g. New dormer loft conversion",
-                            "maxLength": 70,
-                            "next": {
-                              "id": "3154",
-                              "type": "AttachmentQuestion",
-                              "required": false,
-                              "formLabel": "Would you like to add any photos or plans?",
-                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                              "next": {
-                                "id": "2761",
-                                "type": "PostalCodeQuestion",
-                                "required": true,
-                                "formLabel": "Postcode for the job",
-                                "helpText": "To find loft conversion specialists near you we need to know where the job is."
-                              }
-                            },
-                            "minLength": 10
-                          }
-                        }
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
                       },
                       {
-                        "id": "8540",
+                        "id": "URGENCY_QUESTION-2",
                         "type": "StandardChoiceOption",
-                        "formLabel": "Plans are being drawn up",
-                        "next": {
-                          "id": "2745",
-                          "type": "TextareaQuestion",
-                          "required": true,
-                          "formLabel": "Add a description to your job",
-                          "placeholder": "Include any details you think the tradesperson should know (approx. loft size, timeframe, etc.)",
-                          "minLength": 20,
-                          "maxLength": 10000,
-                          "next": {
-                            "id": "TITLE_QUESTION",
-                            "type": "TitleQuestion",
-                            "required": true,
-                            "formLabel": "Give your job a headline",
-                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                            "placeholder": "E.g. New dormer loft conversion",
-                            "maxLength": 70,
-                            "next": {
-                              "id": "3154",
-                              "type": "AttachmentQuestion",
-                              "required": false,
-                              "formLabel": "Would you like to add any photos or plans?",
-                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                              "next": {
-                                "id": "2761",
-                                "type": "PostalCodeQuestion",
-                                "required": true,
-                                "formLabel": "Postcode for the job",
-                                "helpText": "To find loft conversion specialists near you we need to know where the job is."
-                              }
-                            },
-                            "minLength": 10
-                          }
-                        }
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
                       },
                       {
-                        "id": "8541",
+                        "id": "URGENCY_QUESTION-3",
                         "type": "StandardChoiceOption",
-                        "formLabel": "No plans have been drawn up",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include what you want the loft space used for, any plans or planning approvals, roof type and head height if known",
+                        "minLength": 20,
+                        "maxLength": 10000,
                         "next": {
-                          "id": "2744",
-                          "type": "SelectQuestion",
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
                           "required": true,
-                          "formLabel": "Your builder will probably require plans",
-                          "helpText": "Loft conversions typically require building regulations, so we recommend you talk to an architect first to ensure your project meets any relevant regulatory requirements.",
-                          "options": [
-                            {
-                              "id": "8542",
-                              "type": "StandardChoiceOption",
-                              "formLabel": "Okay - send my job to architects",
-                              "next": {
-                                "id": "2745",
-                                "type": "TextareaQuestion",
-                                "required": true,
-                                "formLabel": "Add a description to your job",
-                                "placeholder": "Include any details you think the tradesperson should know (approx. loft size, timeframe, etc.)",
-                                "minLength": 20,
-                                "maxLength": 10000,
-                                "next": {
-                                  "id": "TITLE_QUESTION",
-                                  "type": "TitleQuestion",
-                                  "required": true,
-                                  "formLabel": "Give your job a headline",
-                                  "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                                  "placeholder": "E.g. New dormer loft conversion",
-                                  "maxLength": 70,
-                                  "next": {
-                                    "id": "3154",
-                                    "type": "AttachmentQuestion",
-                                    "required": false,
-                                    "formLabel": "Would you like to add any photos or plans?",
-                                    "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                                    "next": {
-                                      "id": "2761",
-                                      "type": "PostalCodeQuestion",
-                                      "required": true,
-                                      "formLabel": "Postcode for the job",
-                                      "helpText": "To find loft conversion specialists near you we need to know where the job is."
-                                    }
-                                  },
-                                  "minLength": 10
-                                }
-                              }
-                            },
-                            {
-                              "id": "8543",
-                              "type": "StandardChoiceOption",
-                              "formLabel": "Continue posting this job without plans",
-                              "next": {
-                                "id": "2745",
-                                "type": "TextareaQuestion",
-                                "required": true,
-                                "formLabel": "Add a description to your job",
-                                "placeholder": "Include any details you think the tradesperson should know (approx. loft size, timeframe, etc.)",
-                                "minLength": 20,
-                                "maxLength": 10000,
-                                "next": {
-                                  "id": "TITLE_QUESTION",
-                                  "type": "TitleQuestion",
-                                  "required": true,
-                                  "formLabel": "Give your job a headline",
-                                  "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                                  "placeholder": "E.g. New dormer loft conversion",
-                                  "maxLength": 70,
-                                  "next": {
-                                    "id": "3154",
-                                    "type": "AttachmentQuestion",
-                                    "required": false,
-                                    "formLabel": "Would you like to add any photos or plans?",
-                                    "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                                    "next": {
-                                      "id": "2761",
-                                      "type": "PostalCodeQuestion",
-                                      "required": true,
-                                      "formLabel": "Postcode for the job",
-                                      "helpText": "To find loft conversion specialists near you we need to know where the job is."
-                                    }
-                                  },
-                                  "minLength": 10
-                                }
-                              }
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Rear dormer loft conversion with en-suite",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a loft conversion specialist near you we need to know where you are based."
                             }
-                          ]
+                          },
+                          "minLength": 10
                         }
                       }
-                    ]
-                  }
-                },
-                {
-                  "id": "8537",
-                  "type": "StandardChoiceOption",
-                  "formLabel": "I will - purchase in progress",
-                  "next": {
-                    "id": "2745",
-                    "type": "TextareaQuestion",
-                    "required": true,
-                    "formLabel": "Add a description to your job",
-                    "placeholder": "Include any details you think the tradesperson should know (approx. loft size, timeframe, etc.)",
-                    "minLength": 20,
-                    "maxLength": 10000,
-                    "next": {
-                      "id": "TITLE_QUESTION",
-                      "type": "TitleQuestion",
-                      "required": true,
-                      "formLabel": "Give your job a headline",
-                      "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                      "placeholder": "E.g. New dormer loft conversion",
-                      "maxLength": 70,
-                      "next": {
-                        "id": "3154",
-                        "type": "AttachmentQuestion",
-                        "required": false,
-                        "formLabel": "Would you like to add any photos or plans?",
-                        "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                        "next": {
-                          "id": "2761",
-                          "type": "PostalCodeQuestion",
-                          "required": true,
-                          "formLabel": "Postcode for the job",
-                          "helpText": "To find loft conversion specialists near you we need to know where the job is."
-                        }
-                      },
-                      "minLength": 10
-                    }
-                  }
-                },
-                {
-                  "id": "8538",
-                  "type": "StandardChoiceOption",
-                  "formLabel": "No",
-                  "next": {
-                    "id": "2745",
-                    "type": "TextareaQuestion",
-                    "required": true,
-                    "formLabel": "Add a description to your job",
-                    "placeholder": "Include any details you think the tradesperson should know (approx. loft size, timeframe, etc.)",
-                    "minLength": 20,
-                    "maxLength": 10000,
-                    "next": {
-                      "id": "TITLE_QUESTION",
-                      "type": "TitleQuestion",
-                      "required": true,
-                      "formLabel": "Give your job a headline",
-                      "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                      "placeholder": "E.g. New dormer loft conversion",
-                      "maxLength": 70,
-                      "next": {
-                        "id": "3154",
-                        "type": "AttachmentQuestion",
-                        "required": false,
-                        "formLabel": "Would you like to add any photos or plans?",
-                        "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                        "next": {
-                          "id": "2761",
-                          "type": "PostalCodeQuestion",
-                          "required": true,
-                          "formLabel": "Postcode for the job",
-                          "helpText": "To find loft conversion specialists near you we need to know where the job is."
-                        }
-                      },
-                      "minLength": 10
                     }
                   }
                 }
-              ]
+              }
             }
           }
         },
         {
-          "id": "8528",
+          "id": "start-3",
           "type": "StandardChoiceOption",
           "formLabel": "Loft conversion for storage purposes",
           "helpText": "Creating an accessible space by boarding, decorating etc.",
           "next": {
-            "id": "2747",
+            "id": "storage",
             "type": "SelectQuestion",
             "required": true,
             "formLabel": "What do you need doing in your loft?",
             "options": [
               {
-                "id": "8544",
+                "id": "storage-1",
                 "type": "StandardChoiceOption",
                 "formLabel": "Board out loft",
-                "helpText": "Board out and pull down ladder; making loft accessible and suitable for storage.",
-                "next": {
-                  "id": "2745",
-                  "type": "TextareaQuestion",
-                  "required": true,
-                  "formLabel": "Add a description to your job",
-                  "placeholder": "Include any details you think the tradesperson should know (approx. loft size, timeframe, etc.)",
-                  "minLength": 20,
-                  "maxLength": 10000,
-                  "next": {
-                    "id": "TITLE_QUESTION",
-                    "type": "TitleQuestion",
-                    "required": true,
-                    "formLabel": "Give your job a headline",
-                    "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                    "placeholder": "E.g. New dormer loft conversion",
-                    "maxLength": 70,
-                    "next": {
-                      "id": "3154",
-                      "type": "AttachmentQuestion",
-                      "required": false,
-                      "formLabel": "Would you like to add any photos or plans?",
-                      "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                      "next": {
-                        "id": "2761",
-                        "type": "PostalCodeQuestion",
-                        "required": true,
-                        "formLabel": "Postcode for the job",
-                        "helpText": "To find loft conversion specialists near you we need to know where the job is."
-                      }
-                    },
-                    "minLength": 10
-                  }
-                }
+                "helpText": "Board out and pull down ladder; making loft accessible and suitable for storage."
               },
               {
-                "id": "8545",
+                "id": "storage-2",
                 "type": "StandardChoiceOption",
                 "formLabel": "Boarding plus additional work",
-                "helpText": "Making loft accessible including additional work such as a velux, painting & decorating, fixed staircase etc.",
+                "helpText": "Making loft accessible including additional work such as a velux, painting & decorating, fixed staircase etc."
+              }
+            ],
+            "next": {
+              "id": "storageExtras",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "What extra work do you need doing in your loft?",
+              "options": [
+                {
+                  "id": "storageExtras-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "None, just boarding",
+                  "helpText": null
+                },
+                {
+                  "id": "storageExtras-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Fixed staircase",
+                  "helpText": null
+                },
+                {
+                  "id": "storageExtras-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Finishing work (plastering, painting & decorating)",
+                  "helpText": null
+                },
+                {
+                  "id": "storageExtras-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Electrics",
+                  "helpText": null
+                },
+                {
+                  "id": "storageExtras-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Velux windows",
+                  "helpText": null
+                },
+                {
+                  "id": "storageExtras-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Insulation",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
                 "next": {
-                  "id": "2748",
-                  "type": "CheckboxQuestion",
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
                   "required": true,
-                  "formLabel": "What extra work do you need doing in your loft?",
+                  "formLabel": "When do you need this done?",
                   "options": [
                     {
-                      "id": "8546",
+                      "id": "URGENCY_QUESTION-1",
                       "type": "StandardChoiceOption",
-                      "formLabel": "Fixed staircase",
+                      "formLabel": "Emergency – as soon as possible",
                       "helpText": null
                     },
                     {
-                      "id": "8547",
+                      "id": "URGENCY_QUESTION-2",
                       "type": "StandardChoiceOption",
-                      "formLabel": "Finishing work (plastering, painting & decorating)",
+                      "formLabel": "Within 2 weeks",
                       "helpText": null
                     },
                     {
-                      "id": "8548",
+                      "id": "URGENCY_QUESTION-3",
                       "type": "StandardChoiceOption",
-                      "formLabel": "Electrics",
+                      "formLabel": "Within 1–3 months",
                       "helpText": null
                     },
                     {
-                      "id": "8549",
+                      "id": "URGENCY_QUESTION-4",
                       "type": "StandardChoiceOption",
-                      "formLabel": "Velux windows",
+                      "formLabel": "Flexible – I'm planning ahead",
                       "helpText": null
                     }
                   ],
                   "next": {
-                    "id": "2745",
-                    "type": "TextareaQuestion",
-                    "required": true,
-                    "formLabel": "Add a description to your job",
-                    "placeholder": "Include any details you think the tradesperson should know (approx. loft size, timeframe, etc.)",
-                    "minLength": 20,
-                    "maxLength": 10000,
-                    "next": {
-                      "id": "TITLE_QUESTION",
-                      "type": "TitleQuestion",
-                      "required": true,
-                      "formLabel": "Give your job a headline",
-                      "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-                      "placeholder": "E.g. New dormer loft conversion",
-                      "maxLength": 70,
-                      "next": {
-                        "id": "3154",
-                        "type": "AttachmentQuestion",
-                        "required": false,
-                        "formLabel": "Would you like to add any photos or plans?",
-                        "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                        "next": {
-                          "id": "2761",
-                          "type": "PostalCodeQuestion",
-                          "required": true,
-                          "formLabel": "Postcode for the job",
-                          "helpText": "To find loft conversion specialists near you we need to know where the job is."
-                        }
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
                       },
-                      "minLength": 10
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include what you want the loft space used for, any plans or planning approvals, roof type and head height if known",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Rear dormer loft conversion with en-suite",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a loft conversion specialist near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
                     }
                   }
                 }
               }
-            ]
+            }
           }
         },
         {
-          "id": "8529",
+          "id": "start-4",
           "type": "StandardChoiceOption",
           "formLabel": "Fit a skylight",
           "helpText": "Add one or more windows to the roof, e.g. velux windows.",
           "next": {
-            "id": "2749",
-            "type": "TextareaQuestion",
+            "id": "skylight",
+            "type": "SelectQuestion",
             "required": true,
-            "formLabel": "Add a description to your job",
-            "placeholder": "Include any details you think the tradesperson should know (skylight type, timeframe, etc.)",
-            "minLength": 20,
-            "maxLength": 10000,
-            "next": {
-              "id": "TITLE_QUESTION",
-              "type": "TitleQuestion",
-              "required": true,
-              "formLabel": "Give your job a headline",
-              "helpText": "More tradespeople express interest in jobs that have a descriptive name.   ",
-              "placeholder": "E.g. New dormer loft conversion",
-              "maxLength": 70,
-              "next": {
-                "id": "3154",
-                "type": "AttachmentQuestion",
-                "required": false,
-                "formLabel": "Would you like to add any photos or plans?",
-                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
-                "next": {
-                  "id": "2761",
-                  "type": "PostalCodeQuestion",
-                  "required": true,
-                  "formLabel": "Postcode for the job",
-                  "helpText": "To find loft conversion specialists near you we need to know where the job is."
-                }
+            "formLabel": "How many skylights do you need fitted?",
+            "options": [
+              {
+                "id": "skylight-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "1",
+                "helpText": null
               },
-              "minLength": 10
+              {
+                "id": "skylight-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "2",
+                "helpText": null
+              },
+              {
+                "id": "skylight-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "3 or more",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "roofType",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of roof is it?",
+              "options": [
+                {
+                  "id": "roofType-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Pitched tiled roof",
+                  "helpText": null
+                },
+                {
+                  "id": "roofType-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Pitched slate roof",
+                  "helpText": null
+                },
+                {
+                  "id": "roofType-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flat roof",
+                  "helpText": null
+                },
+                {
+                  "id": "roofType-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not known",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include what you want the loft space used for, any plans or planning approvals, roof type and head height if known",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Rear dormer loft conversion with en-suite",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a loft conversion specialist near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Fit a loft ladder",
+          "helpText": null,
+          "next": {
+            "id": "ladder",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of loft ladder do you need?",
+            "options": [
+              {
+                "id": "ladder-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Folding or sliding aluminium ladder",
+                "helpText": null
+              },
+              {
+                "id": "ladder-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Timber concertina ladder",
+                "helpText": null
+              },
+              {
+                "id": "ladder-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Electric loft ladder",
+                "helpText": null
+              },
+              {
+                "id": "ladder-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Not decided yet",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "hatch",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Does the loft hatch need changing?",
+              "options": [
+                {
+                  "id": "hatch-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No, the existing hatch is fine",
+                  "helpText": null
+                },
+                {
+                  "id": "hatch-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes, it needs enlarging",
+                  "helpText": null
+                },
+                {
+                  "id": "hatch-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes, a new hatch is needed",
+                  "helpText": null
+                },
+                {
+                  "id": "hatch-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "I don't know",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include what you want the loft space used for, any plans or planning approvals, roof type and head height if known",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Rear dormer loft conversion with en-suite",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a loft conversion specialist near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
             }
           }
         }
       ]
     },
     "jobFunnel": {
-      "id": 403,
+      "id": 62,
       "name": "Loft Conversion",
-      "type": "CATEGORY"
+      "type": "SERVICE"
     }
+  },
+  "tradeEntry": {
+    "dormer-loft-contractor": "structural",
+    "loft-conversion-builder": "start",
+    "loft-conversion-specialist": "start",
+    "loft-ladder-installer": "ladder"
   }
 }

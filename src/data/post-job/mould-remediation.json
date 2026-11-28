@@ -1,0 +1,856 @@
+{
+  "questionTree": {
+    "id": "80f96220-fe1d-5974-ab69-e9f0d66e8e2e",
+    "name": "Mould Remediation",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What do you need help with?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Removing mould",
+          "helpText": null,
+          "next": {
+            "id": "removal",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "Where is the mould?",
+            "options": [
+              {
+                "id": "removal-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bedrooms",
+                "helpText": null
+              },
+              {
+                "id": "removal-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bathroom",
+                "helpText": null
+              },
+              {
+                "id": "removal-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Kitchen",
+                "helpText": null
+              },
+              {
+                "id": "removal-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Living areas",
+                "helpText": null
+              },
+              {
+                "id": "removal-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Loft or roof space",
+                "helpText": null
+              },
+              {
+                "id": "removal-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Behind furniture or in cupboards",
+                "helpText": null
+              },
+              {
+                "id": "removal-7",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "extent",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How big is the affected area?",
+              "options": [
+                {
+                  "id": "extent-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small isolated area",
+                  "helpText": null
+                },
+                {
+                  "id": "extent-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "One room",
+                  "helpText": null
+                },
+                {
+                  "id": "extent-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Several rooms",
+                  "helpText": null
+                },
+                {
+                  "id": "extent-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Widespread through the property",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "cause",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Do you know what is causing the mould?",
+                "options": [
+                  {
+                    "id": "cause-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No – I need help investigating",
+                    "helpText": null
+                  },
+                  {
+                    "id": "cause-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Condensation",
+                    "helpText": null
+                  },
+                  {
+                    "id": "cause-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A leak or penetrating damp",
+                    "helpText": null
+                  },
+                  {
+                    "id": "cause-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rising damp",
+                    "helpText": null
+                  },
+                  {
+                    "id": "cause-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flood or water damage",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe where the mould is, how long it's been there, any damp or leaks and how the rooms are heated and ventilated",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Black mould on bedroom walls and ceiling",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a mould specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Fixing condensation",
+          "helpText": "Streaming windows, damp walls, mould returning",
+          "next": {
+            "id": "condensation",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What signs are you seeing?",
+            "options": [
+              {
+                "id": "condensation-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Water on windows each morning",
+                "helpText": null
+              },
+              {
+                "id": "condensation-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Damp or musty smell",
+                "helpText": null
+              },
+              {
+                "id": "condensation-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mould spots on walls or ceilings",
+                "helpText": null
+              },
+              {
+                "id": "condensation-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Peeling paint or wallpaper",
+                "helpText": null
+              },
+              {
+                "id": "condensation-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mould on clothes or furniture",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "ventilation",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What ventilation does the property have?",
+              "options": [
+                {
+                  "id": "ventilation-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Extractor fans in kitchen and bathroom",
+                  "helpText": null
+                },
+                {
+                  "id": "ventilation-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Trickle vents only",
+                  "helpText": null
+                },
+                {
+                  "id": "ventilation-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No mechanical ventilation",
+                  "helpText": null
+                },
+                {
+                  "id": "ventilation-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Whole-house ventilation system",
+                  "helpText": null
+                },
+                {
+                  "id": "ventilation-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "I don't know",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "property",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "property-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat or apartment",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Office or commercial building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Industrial or warehouse unit",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-8",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe where the mould is, how long it's been there, any damp or leaks and how the rooms are heated and ventilated",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Black mould on bedroom walls and ceiling",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a mould specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "A mould survey or report",
+          "helpText": null,
+          "next": {
+            "id": "survey",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What is the survey for?",
+            "options": [
+              {
+                "id": "survey-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Health concerns",
+                "helpText": null
+              },
+              {
+                "id": "survey-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Landlord or tenant dispute",
+                "helpText": null
+              },
+              {
+                "id": "survey-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Housing disrepair claim",
+                "helpText": null
+              },
+              {
+                "id": "survey-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Before buying or letting",
+                "helpText": null
+              },
+              {
+                "id": "survey-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Insurance claim",
+                "helpText": null
+              },
+              {
+                "id": "survey-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "testing",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "What should the survey include?",
+              "options": [
+                {
+                  "id": "testing-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Visual inspection and moisture readings",
+                  "helpText": null
+                },
+                {
+                  "id": "testing-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Air sampling",
+                  "helpText": null
+                },
+                {
+                  "id": "testing-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Surface swabs and lab analysis",
+                  "helpText": null
+                },
+                {
+                  "id": "testing-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Written report with recommendations",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "property",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "property-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat or apartment",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Office or commercial building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Industrial or warehouse unit",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-8",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe where the mould is, how long it's been there, any damp or leaks and how the rooms are heated and ventilated",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Black mould on bedroom walls and ceiling",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a mould specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 66,
+      "name": "Mould Remediation",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "condensation-treatment-specialist": "condensation",
+    "mould-removal-contractor": "start",
+    "mould-survey-specialist": "survey"
+  }
+}

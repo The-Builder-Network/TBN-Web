@@ -1,0 +1,1123 @@
+{
+  "questionTree": {
+    "id": "17b3bbfc-56fd-5486-a798-a70bc182475e",
+    "name": "Refrigeration",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What refrigeration work do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Repair or breakdown",
+          "helpText": null,
+          "next": {
+            "id": "repair",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What equipment is affected?",
+            "options": [
+              {
+                "id": "repair-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Display chiller or fridge",
+                "helpText": null
+              },
+              {
+                "id": "repair-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Walk-in cold room or freezer",
+                "helpText": null
+              },
+              {
+                "id": "repair-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Under-counter units",
+                "helpText": null
+              },
+              {
+                "id": "repair-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ice machine",
+                "helpText": null
+              },
+              {
+                "id": "repair-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Blast chiller",
+                "helpText": null
+              },
+              {
+                "id": "repair-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "What equipment?"
+              }
+            ],
+            "next": {
+              "id": "fault",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What's the problem?",
+              "options": [
+                {
+                  "id": "fault-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not cooling",
+                  "helpText": null
+                },
+                {
+                  "id": "fault-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Leaking water or refrigerant",
+                  "helpText": null
+                },
+                {
+                  "id": "fault-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Noisy compressor",
+                  "helpText": null
+                },
+                {
+                  "id": "fault-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Ice build-up",
+                  "helpText": null
+                },
+                {
+                  "id": "fault-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Temperature alarm",
+                  "helpText": null
+                },
+                {
+                  "id": "fault-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Won't start",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "units",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How many refrigeration units are involved?",
+                "options": [
+                  {
+                    "id": "units-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1",
+                    "helpText": null
+                  },
+                  {
+                    "id": "units-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–5",
+                    "helpText": null
+                  },
+                  {
+                    "id": "units-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "6–10",
+                    "helpText": null
+                  },
+                  {
+                    "id": "units-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 10",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "business",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What kind of business is it?",
+                  "options": [
+                    {
+                      "id": "business-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Restaurant, café or pub",
+                      "helpText": null
+                    },
+                    {
+                      "id": "business-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Shop or supermarket",
+                      "helpText": null
+                    },
+                    {
+                      "id": "business-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Food production",
+                      "helpText": null
+                    },
+                    {
+                      "id": "business-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Warehouse or distribution",
+                      "helpText": null
+                    },
+                    {
+                      "id": "business-5",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Pharmacy, lab or healthcare",
+                      "helpText": null
+                    },
+                    {
+                      "id": "business-6",
+                      "type": "TextChoiceOption",
+                      "formLabel": "Other",
+                      "helpText": null,
+                      "placeholder": "What kind of business?"
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the equipment (make, model, age if known), the fault or requirement and the site",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Walk-in cold room not holding temperature",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a refrigeration engineer near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "New installation",
+          "helpText": null,
+          "next": {
+            "id": "install",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What needs installing?",
+            "options": [
+              {
+                "id": "install-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Display cabinets",
+                "helpText": null
+              },
+              {
+                "id": "install-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Walk-in cold room",
+                "helpText": null
+              },
+              {
+                "id": "install-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Remote condensing units",
+                "helpText": null
+              },
+              {
+                "id": "install-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bar or cellar cooling",
+                "helpText": null
+              },
+              {
+                "id": "install-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Process cooling",
+                "helpText": null
+              },
+              {
+                "id": "install-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "What needs installing?"
+              }
+            ],
+            "next": {
+              "id": "units",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many refrigeration units are involved?",
+              "options": [
+                {
+                  "id": "units-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1",
+                  "helpText": null
+                },
+                {
+                  "id": "units-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–5",
+                  "helpText": null
+                },
+                {
+                  "id": "units-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "6–10",
+                  "helpText": null
+                },
+                {
+                  "id": "units-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 10",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "business",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What kind of business is it?",
+                "options": [
+                  {
+                    "id": "business-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Restaurant, café or pub",
+                    "helpText": null
+                  },
+                  {
+                    "id": "business-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Shop or supermarket",
+                    "helpText": null
+                  },
+                  {
+                    "id": "business-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Food production",
+                    "helpText": null
+                  },
+                  {
+                    "id": "business-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Warehouse or distribution",
+                    "helpText": null
+                  },
+                  {
+                    "id": "business-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Pharmacy, lab or healthcare",
+                    "helpText": null
+                  },
+                  {
+                    "id": "business-6",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "What kind of business?"
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the equipment (make, model, age if known), the fault or requirement and the site",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Walk-in cold room not holding temperature",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a refrigeration engineer near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Cold room or freezer room",
+          "helpText": null,
+          "next": {
+            "id": "coldroom",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "coldroom-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "A new cold room",
+                "helpText": null
+              },
+              {
+                "id": "coldroom-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "A new freezer room",
+                "helpText": null
+              },
+              {
+                "id": "coldroom-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repair to an existing room",
+                "helpText": null
+              },
+              {
+                "id": "coldroom-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Upgrade panels, doors or refrigeration",
+                "helpText": null
+              },
+              {
+                "id": "coldroom-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Relocate a cold room",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "crSize",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Roughly how big is the room?",
+              "options": [
+                {
+                  "id": "crSize-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small walk-in (up to 6 m²)",
+                  "helpText": null
+                },
+                {
+                  "id": "crSize-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Medium (6–20 m²)",
+                  "helpText": null
+                },
+                {
+                  "id": "crSize-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large (over 20 m²)",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "business",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What kind of business is it?",
+                "options": [
+                  {
+                    "id": "business-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Restaurant, café or pub",
+                    "helpText": null
+                  },
+                  {
+                    "id": "business-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Shop or supermarket",
+                    "helpText": null
+                  },
+                  {
+                    "id": "business-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Food production",
+                    "helpText": null
+                  },
+                  {
+                    "id": "business-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Warehouse or distribution",
+                    "helpText": null
+                  },
+                  {
+                    "id": "business-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Pharmacy, lab or healthcare",
+                    "helpText": null
+                  },
+                  {
+                    "id": "business-6",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "What kind of business?"
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the equipment (make, model, age if known), the fault or requirement and the site",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Walk-in cold room not holding temperature",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a refrigeration engineer near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Servicing or maintenance",
+          "helpText": null,
+          "next": {
+            "id": "service",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What would you like serviced?",
+            "options": [
+              {
+                "id": "service-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Routine service",
+                "helpText": null
+              },
+              {
+                "id": "service-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "F-gas leak checks",
+                "helpText": null
+              },
+              {
+                "id": "service-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Planned maintenance contract",
+                "helpText": null
+              },
+              {
+                "id": "service-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Deep clean of coils and condensers",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "units",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many refrigeration units are involved?",
+              "options": [
+                {
+                  "id": "units-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1",
+                  "helpText": null
+                },
+                {
+                  "id": "units-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–5",
+                  "helpText": null
+                },
+                {
+                  "id": "units-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "6–10",
+                  "helpText": null
+                },
+                {
+                  "id": "units-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 10",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "business",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What kind of business is it?",
+                "options": [
+                  {
+                    "id": "business-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Restaurant, café or pub",
+                    "helpText": null
+                  },
+                  {
+                    "id": "business-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Shop or supermarket",
+                    "helpText": null
+                  },
+                  {
+                    "id": "business-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Food production",
+                    "helpText": null
+                  },
+                  {
+                    "id": "business-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Warehouse or distribution",
+                    "helpText": null
+                  },
+                  {
+                    "id": "business-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Pharmacy, lab or healthcare",
+                    "helpText": null
+                  },
+                  {
+                    "id": "business-6",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "What kind of business?"
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the equipment (make, model, age if known), the fault or requirement and the site",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Walk-in cold room not holding temperature",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a refrigeration engineer near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 84,
+      "name": "Refrigeration",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "cold-room-engineer": "coldroom",
+    "commercial-refrigeration-engineer": "repair",
+    "refrigeration-engineer": "start",
+    "refrigeration-installer": "install"
+  }
+}

@@ -1,0 +1,1240 @@
+{
+  "questionTree": {
+    "id": "635a22af-f65f-5831-abd5-92516c201ac8",
+    "name": "Planning & Development",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What planning help do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Making a planning application",
+          "helpText": "Householder, full, outline, listed building, change of use and more",
+          "next": {
+            "id": "application",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of application is it?",
+            "options": [
+              {
+                "id": "application-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Householder application (extension, loft, outbuilding)",
+                "helpText": null
+              },
+              {
+                "id": "application-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Full planning permission",
+                "helpText": null
+              },
+              {
+                "id": "application-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Outline planning permission",
+                "helpText": null
+              },
+              {
+                "id": "application-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Reserved matters",
+                "helpText": null
+              },
+              {
+                "id": "application-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Listed building consent",
+                "helpText": null
+              },
+              {
+                "id": "application-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Change of use",
+                "helpText": null
+              },
+              {
+                "id": "application-7",
+                "type": "StandardChoiceOption",
+                "formLabel": "Prior approval (permitted development)",
+                "helpText": null
+              },
+              {
+                "id": "application-8",
+                "type": "StandardChoiceOption",
+                "formLabel": "Lawful development certificate",
+                "helpText": null
+              },
+              {
+                "id": "application-9",
+                "type": "StandardChoiceOption",
+                "formLabel": "Discharge or variation of conditions",
+                "helpText": null
+              },
+              {
+                "id": "application-10",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "What kind of application?"
+              }
+            ],
+            "next": {
+              "id": "appProperty",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of property is it?",
+              "options": [
+                {
+                  "id": "appProperty-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "appProperty-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Semi-detached house",
+                  "helpText": null
+                },
+                {
+                  "id": "appProperty-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Terraced house",
+                  "helpText": null
+                },
+                {
+                  "id": "appProperty-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Bungalow",
+                  "helpText": null
+                },
+                {
+                  "id": "appProperty-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flat or maisonette",
+                  "helpText": null
+                },
+                {
+                  "id": "appProperty-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial or mixed-use building",
+                  "helpText": null
+                },
+                {
+                  "id": "appProperty-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Land or development site",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "stage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "stage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Early idea – checking what's possible",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Pre-application advice needed",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Drawings being prepared",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Drawings ready, application not yet submitted",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Application submitted and under consideration",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Application refused",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "drawings",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have drawings or plans?",
+                  "options": [
+                    {
+                      "id": "drawings-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, full drawings",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Sketches or a rough layout only",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, I need help arranging them",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the proposal, the site and any planning history (previous applications, refusals, conservation area, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Planning application for a rear extension",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a planning consultant near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Enforcement, appeals or objections",
+          "helpText": null,
+          "next": {
+            "id": "enforcement",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need help with?",
+            "options": [
+              {
+                "id": "enforcement-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "I've received an enforcement notice",
+                "helpText": null
+              },
+              {
+                "id": "enforcement-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Possible breach of planning control or conditions",
+                "helpText": null
+              },
+              {
+                "id": "enforcement-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Appeal against a refused application",
+                "helpText": null
+              },
+              {
+                "id": "enforcement-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Appeal against an enforcement notice",
+                "helpText": null
+              },
+              {
+                "id": "enforcement-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Retrospective planning application",
+                "helpText": null
+              },
+              {
+                "id": "enforcement-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Objecting to a neighbouring application",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "deadline",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Is there a deadline, such as an appeal or compliance date?",
+              "options": [
+                {
+                  "id": "deadline-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes, within 4 weeks",
+                  "helpText": null
+                },
+                {
+                  "id": "deadline-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes, more than 4 weeks away",
+                  "helpText": null
+                },
+                {
+                  "id": "deadline-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No deadline",
+                  "helpText": null
+                },
+                {
+                  "id": "deadline-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "I don't know",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "enfProperty",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "enfProperty-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "enfProperty-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "enfProperty-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "enfProperty-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "enfProperty-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat or maisonette",
+                    "helpText": null
+                  },
+                  {
+                    "id": "enfProperty-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Commercial or mixed-use building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "enfProperty-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Land or development site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the proposal, the site and any planning history (previous applications, refusals, conservation area, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Planning application for a rear extension",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a planning consultant near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Development strategy for a site",
+          "helpText": "Feasibility, site promotion and planning strategy",
+          "next": {
+            "id": "strategy",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What kind of development is it?",
+            "options": [
+              {
+                "id": "strategy-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "A single new home",
+                "helpText": null
+              },
+              {
+                "id": "strategy-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Small residential scheme (2–9 homes)",
+                "helpText": null
+              },
+              {
+                "id": "strategy-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Major residential scheme (10+ homes)",
+                "helpText": null
+              },
+              {
+                "id": "strategy-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Commercial or mixed-use development",
+                "helpText": null
+              },
+              {
+                "id": "strategy-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Conversion or change of use",
+                "helpText": null
+              },
+              {
+                "id": "strategy-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Promoting land through the local plan",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "siteStatus",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What's the planning status of the site?",
+              "options": [
+                {
+                  "id": "siteStatus-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No planning history",
+                  "helpText": null
+                },
+                {
+                  "id": "siteStatus-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Previously refused",
+                  "helpText": null
+                },
+                {
+                  "id": "siteStatus-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Has permission that needs varying",
+                  "helpText": null
+                },
+                {
+                  "id": "siteStatus-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Allocated in the local plan",
+                  "helpText": null
+                },
+                {
+                  "id": "siteStatus-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Green belt or protected landscape",
+                  "helpText": null
+                },
+                {
+                  "id": "siteStatus-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Conservation area or listed building",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "stage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "stage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Early idea – checking what's possible",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Pre-application advice needed",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Drawings being prepared",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Drawings ready, application not yet submitted",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Application submitted and under consideration",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Application refused",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "drawings",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have drawings or plans?",
+                  "options": [
+                    {
+                      "id": "drawings-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, full drawings",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Sketches or a rough layout only",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, I need help arranging them",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the proposal, the site and any planning history (previous applications, refusals, conservation area, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Planning application for a rear extension",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a planning consultant near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Masterplanning or urban design",
+          "helpText": null,
+          "next": {
+            "id": "urban",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What urban design or planning work do you need?",
+            "options": [
+              {
+                "id": "urban-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Masterplan",
+                "helpText": null
+              },
+              {
+                "id": "urban-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Design code or design guide",
+                "helpText": null
+              },
+              {
+                "id": "urban-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Design and access statement",
+                "helpText": null
+              },
+              {
+                "id": "urban-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Townscape or heritage assessment",
+                "helpText": null
+              },
+              {
+                "id": "urban-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Regeneration or local plan representations",
+                "helpText": null
+              },
+              {
+                "id": "urban-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Community consultation and engagement",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "urbanScale",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How large is the area?",
+              "options": [
+                {
+                  "id": "urbanScale-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A single site under 1 hectare",
+                  "helpText": null
+                },
+                {
+                  "id": "urbanScale-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1–5 hectares",
+                  "helpText": null
+                },
+                {
+                  "id": "urbanScale-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Over 5 hectares",
+                  "helpText": null
+                },
+                {
+                  "id": "urbanScale-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A town centre or whole neighbourhood",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "stage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "stage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Early idea – checking what's possible",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Pre-application advice needed",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Drawings being prepared",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Drawings ready, application not yet submitted",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Application submitted and under consideration",
+                    "helpText": null
+                  },
+                  {
+                    "id": "stage-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Application refused",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "drawings",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have drawings or plans?",
+                  "options": [
+                    {
+                      "id": "drawings-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, full drawings",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Sketches or a rough layout only",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, I need help arranging them",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the proposal, the site and any planning history (previous applications, refusals, conservation area, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Planning application for a rear extension",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a planning consultant near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 76,
+      "name": "Planning & Development",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "development-planning-consultant": "strategy",
+    "planning-agent": "application",
+    "planning-consultant": "start",
+    "planning-enforcement-consultant": "enforcement",
+    "planning-permission-consultant": "application",
+    "town-planner": "start",
+    "urban-designer": "urban",
+    "urban-planner": "urban"
+  }
+}

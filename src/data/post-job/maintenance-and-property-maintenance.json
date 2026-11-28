@@ -1,0 +1,1348 @@
+{
+  "questionTree": {
+    "id": "349e8063-c820-527b-a40e-339aa57fd264",
+    "name": "Maintenance & Property Maintenance",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What kind of maintenance do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Reactive repairs as they come up",
+          "helpText": "Call-outs for faults and breakdowns",
+          "next": {
+            "id": "reactive",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What sort of repairs come up?",
+            "options": [
+              {
+                "id": "reactive-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Plumbing and leaks",
+                "helpText": null
+              },
+              {
+                "id": "reactive-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Electrical faults",
+                "helpText": null
+              },
+              {
+                "id": "reactive-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Doors, locks and windows",
+                "helpText": null
+              },
+              {
+                "id": "reactive-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Roof and guttering",
+                "helpText": null
+              },
+              {
+                "id": "reactive-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Decorating and making good",
+                "helpText": null
+              },
+              {
+                "id": "reactive-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Heating and hot water",
+                "helpText": null
+              },
+              {
+                "id": "reactive-7",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "arrangement",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How would you like the work arranged?",
+              "options": [
+                {
+                  "id": "arrangement-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "One-off job",
+                  "helpText": null
+                },
+                {
+                  "id": "arrangement-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Call-out as needed",
+                  "helpText": null
+                },
+                {
+                  "id": "arrangement-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Ongoing contract with response times",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "portfolio",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How many properties or sites are involved?",
+                "options": [
+                  {
+                    "id": "portfolio-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1",
+                    "helpText": null
+                  },
+                  {
+                    "id": "portfolio-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–5",
+                    "helpText": null
+                  },
+                  {
+                    "id": "portfolio-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "6–20",
+                    "helpText": null
+                  },
+                  {
+                    "id": "portfolio-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 20",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the property or portfolio, the work or service levels you need, and any current contractor arrangements",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Planned maintenance contract for 3 retail units",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a maintenance contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Planned or preventative maintenance",
+          "helpText": "Scheduled visits and statutory checks",
+          "next": {
+            "id": "planned",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What should the planned maintenance cover?",
+            "options": [
+              {
+                "id": "planned-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Building fabric inspections",
+                "helpText": null
+              },
+              {
+                "id": "planned-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Heating, ventilation and air conditioning",
+                "helpText": null
+              },
+              {
+                "id": "planned-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Electrical testing",
+                "helpText": null
+              },
+              {
+                "id": "planned-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fire alarms and emergency lighting",
+                "helpText": null
+              },
+              {
+                "id": "planned-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Gutter and roof checks",
+                "helpText": null
+              },
+              {
+                "id": "planned-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Grounds and external areas",
+                "helpText": null
+              },
+              {
+                "id": "planned-7",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "frequency",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How often do you need visits?",
+              "options": [
+                {
+                  "id": "frequency-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Monthly",
+                  "helpText": null
+                },
+                {
+                  "id": "frequency-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Quarterly",
+                  "helpText": null
+                },
+                {
+                  "id": "frequency-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Twice a year",
+                  "helpText": null
+                },
+                {
+                  "id": "frequency-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Annually",
+                  "helpText": null
+                },
+                {
+                  "id": "frequency-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "To be agreed",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "portfolio",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How many properties or sites are involved?",
+                "options": [
+                  {
+                    "id": "portfolio-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1",
+                    "helpText": null
+                  },
+                  {
+                    "id": "portfolio-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–5",
+                    "helpText": null
+                  },
+                  {
+                    "id": "portfolio-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "6–20",
+                    "helpText": null
+                  },
+                  {
+                    "id": "portfolio-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 20",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the property or portfolio, the work or service levels you need, and any current contractor arrangements",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Planned maintenance contract for 3 retail units",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a maintenance contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Facilities maintenance for a building",
+          "helpText": "Hard FM: building fabric and services",
+          "next": {
+            "id": "facilities",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of building is it?",
+            "options": [
+              {
+                "id": "facilities-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "House or flat",
+                "helpText": null
+              },
+              {
+                "id": "facilities-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Block of flats",
+                "helpText": null
+              },
+              {
+                "id": "facilities-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Office",
+                "helpText": null
+              },
+              {
+                "id": "facilities-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Shop or retail unit",
+                "helpText": null
+              },
+              {
+                "id": "facilities-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Restaurant, pub or hotel",
+                "helpText": null
+              },
+              {
+                "id": "facilities-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Industrial or warehouse",
+                "helpText": null
+              },
+              {
+                "id": "facilities-7",
+                "type": "StandardChoiceOption",
+                "formLabel": "School, healthcare or public building",
+                "helpText": null
+              },
+              {
+                "id": "facilities-8",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "services",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "Which services need maintaining?",
+              "options": [
+                {
+                  "id": "services-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Mechanical (heating, ventilation, plant)",
+                  "helpText": null
+                },
+                {
+                  "id": "services-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Electrical",
+                  "helpText": null
+                },
+                {
+                  "id": "services-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Water and plumbing",
+                  "helpText": null
+                },
+                {
+                  "id": "services-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Fire safety systems",
+                  "helpText": null
+                },
+                {
+                  "id": "services-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Building fabric",
+                  "helpText": null
+                },
+                {
+                  "id": "services-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Lifts and access",
+                  "helpText": null
+                },
+                {
+                  "id": "services-7",
+                  "type": "TextChoiceOption",
+                  "formLabel": "Other",
+                  "helpText": null,
+                  "placeholder": "Please specify..."
+                }
+              ],
+              "next": {
+                "id": "portfolio",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How many properties or sites are involved?",
+                "options": [
+                  {
+                    "id": "portfolio-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1",
+                    "helpText": null
+                  },
+                  {
+                    "id": "portfolio-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–5",
+                    "helpText": null
+                  },
+                  {
+                    "id": "portfolio-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "6–20",
+                    "helpText": null
+                  },
+                  {
+                    "id": "portfolio-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 20",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the property or portfolio, the work or service levels you need, and any current contractor arrangements",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Planned maintenance contract for 3 retail units",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a maintenance contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Maintenance for commercial premises",
+          "helpText": null,
+          "next": {
+            "id": "commercial",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of commercial premises?",
+            "options": [
+              {
+                "id": "commercial-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Office",
+                "helpText": null
+              },
+              {
+                "id": "commercial-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Shop or retail unit",
+                "helpText": null
+              },
+              {
+                "id": "commercial-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Restaurant, pub or hotel",
+                "helpText": null
+              },
+              {
+                "id": "commercial-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Industrial or warehouse",
+                "helpText": null
+              },
+              {
+                "id": "commercial-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "School, healthcare or public building",
+                "helpText": null
+              },
+              {
+                "id": "commercial-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "arrangement",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How would you like the work arranged?",
+              "options": [
+                {
+                  "id": "arrangement-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "One-off job",
+                  "helpText": null
+                },
+                {
+                  "id": "arrangement-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Call-out as needed",
+                  "helpText": null
+                },
+                {
+                  "id": "arrangement-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Ongoing contract with response times",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "portfolio",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How many properties or sites are involved?",
+                "options": [
+                  {
+                    "id": "portfolio-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1",
+                    "helpText": null
+                  },
+                  {
+                    "id": "portfolio-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–5",
+                    "helpText": null
+                  },
+                  {
+                    "id": "portfolio-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "6–20",
+                    "helpText": null
+                  },
+                  {
+                    "id": "portfolio-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 20",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the property or portfolio, the work or service levels you need, and any current contractor arrangements",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Planned maintenance contract for 3 retail units",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a maintenance contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "General building repairs and upkeep",
+          "helpText": null,
+          "next": {
+            "id": "building",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What needs doing?",
+            "options": [
+              {
+                "id": "building-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repairs to walls, ceilings or floors",
+                "helpText": null
+              },
+              {
+                "id": "building-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Roof, gutters and drainage",
+                "helpText": null
+              },
+              {
+                "id": "building-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Windows and doors",
+                "helpText": null
+              },
+              {
+                "id": "building-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Decorating",
+                "helpText": null
+              },
+              {
+                "id": "building-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Damp or leaks",
+                "helpText": null
+              },
+              {
+                "id": "building-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "General upkeep of a block or estate",
+                "helpText": null
+              },
+              {
+                "id": "building-7",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "arrangement",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How would you like the work arranged?",
+              "options": [
+                {
+                  "id": "arrangement-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "One-off job",
+                  "helpText": null
+                },
+                {
+                  "id": "arrangement-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Call-out as needed",
+                  "helpText": null
+                },
+                {
+                  "id": "arrangement-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Ongoing contract with response times",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "portfolio",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How many properties or sites are involved?",
+                "options": [
+                  {
+                    "id": "portfolio-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1",
+                    "helpText": null
+                  },
+                  {
+                    "id": "portfolio-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–5",
+                    "helpText": null
+                  },
+                  {
+                    "id": "portfolio-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "6–20",
+                    "helpText": null
+                  },
+                  {
+                    "id": "portfolio-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 20",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the property or portfolio, the work or service levels you need, and any current contractor arrangements",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Planned maintenance contract for 3 retail units",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a maintenance contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 63,
+      "name": "Maintenance & Property Maintenance",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "building-maintenance-contractor": "start",
+    "commercial-maintenance-contractor": "commercial",
+    "facilities-maintenance-contractor": "facilities",
+    "planned-maintenance-contractor": "planned",
+    "reactive-maintenance-contractor": "reactive"
+  }
+}

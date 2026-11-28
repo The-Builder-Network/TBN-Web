@@ -1,0 +1,1525 @@
+{
+  "questionTree": {
+    "id": "fc3b1125-19ce-53d6-a1f5-f5f14e8ea088",
+    "name": "New Build Contractor",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What do you want built?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "A single house",
+          "helpText": null,
+          "next": {
+            "id": "house",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What size of house?",
+            "options": [
+              {
+                "id": "house-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "1–2 bedrooms",
+                "helpText": null
+              },
+              {
+                "id": "house-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "3 bedrooms",
+                "helpText": null
+              },
+              {
+                "id": "house-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "4 bedrooms",
+                "helpText": null
+              },
+              {
+                "id": "house-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "5+ bedrooms",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "drawings",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What drawings do you have?",
+              "options": [
+                {
+                  "id": "drawings-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full construction drawings",
+                  "helpText": null
+                },
+                {
+                  "id": "drawings-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Planning drawings only",
+                  "helpText": null
+                },
+                {
+                  "id": "drawings-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Architect appointed, drawings in progress",
+                  "helpText": null
+                },
+                {
+                  "id": "drawings-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No drawings yet",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "3068",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Do you own the land you plan to build on?",
+                "options": [
+                  {
+                    "id": "9189",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "9190",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I will - purchase in progress",
+                    "helpText": null
+                  },
+                  {
+                    "id": "9191",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "3071",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have planning permission?",
+                  "options": [
+                    {
+                      "id": "9199",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes",
+                      "helpText": null
+                    },
+                    {
+                      "id": "9200",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "In progress",
+                      "helpText": null
+                    },
+                    {
+                      "id": "9201",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Not applied for yet",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the plot, the building you want, planning status, drawings available and how you'd like the build managed",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Build a 4-bed detached house on my plot",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a new build contractor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "A self-build home",
+          "helpText": "You lead the project, the contractor builds part or all of it",
+          "next": {
+            "id": "selfBuild",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "How much of the build do you want the contractor to do?",
+            "options": [
+              {
+                "id": "selfBuild-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Whole build to completion",
+                "helpText": null
+              },
+              {
+                "id": "selfBuild-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Watertight shell only",
+                "helpText": null
+              },
+              {
+                "id": "selfBuild-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Foundations and frame",
+                "helpText": null
+              },
+              {
+                "id": "selfBuild-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Specific packages",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "method",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What construction method?",
+              "options": [
+                {
+                  "id": "method-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Traditional brick and block",
+                  "helpText": null
+                },
+                {
+                  "id": "method-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Timber frame",
+                  "helpText": null
+                },
+                {
+                  "id": "method-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "SIPs or panelised system",
+                  "helpText": null
+                },
+                {
+                  "id": "method-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Modular",
+                  "helpText": null
+                },
+                {
+                  "id": "method-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not decided yet",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "drawings",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What drawings do you have?",
+                "options": [
+                  {
+                    "id": "drawings-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Full construction drawings",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Planning drawings only",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Architect appointed, drawings in progress",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No drawings yet",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "3068",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you own the land you plan to build on?",
+                  "options": [
+                    {
+                      "id": "9189",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes",
+                      "helpText": null
+                    },
+                    {
+                      "id": "9190",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I will - purchase in progress",
+                      "helpText": null
+                    },
+                    {
+                      "id": "9191",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "3071",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Do you have planning permission?",
+                    "options": [
+                      {
+                        "id": "9199",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Yes",
+                        "helpText": null
+                      },
+                      {
+                        "id": "9200",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "In progress",
+                        "helpText": null
+                      },
+                      {
+                        "id": "9201",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not applied for yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "WORK_FOR_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Who is the work for?",
+                      "options": [
+                        {
+                          "id": "WORK_FOR_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Home",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Rental property I own or manage",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Business or commercial premises",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Development or construction site",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "URGENCY_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "When do you need this done?",
+                        "options": [
+                          {
+                            "id": "URGENCY_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Emergency – as soon as possible",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 2 weeks",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 1–3 months",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Flexible – I'm planning ahead",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "BUDGET_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": false,
+                          "formLabel": "What's your budget? (optional)",
+                          "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                          "options": [
+                            {
+                              "id": "BUDGET_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Under £500",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£500 – £2,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£2,000 – £10,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£10,000 – £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-5",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Over £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-6",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Not sure yet",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "DESCRIPTION_QUESTION",
+                            "type": "TextareaQuestion",
+                            "required": true,
+                            "formLabel": "Add a description to your job",
+                            "placeholder": "Describe the plot, the building you want, planning status, drawings available and how you'd like the build managed",
+                            "minLength": 20,
+                            "maxLength": 10000,
+                            "next": {
+                              "id": "TITLE_QUESTION",
+                              "type": "TitleQuestion",
+                              "required": true,
+                              "formLabel": "Give your job a headline",
+                              "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                              "placeholder": "E.g. Build a 4-bed detached house on my plot",
+                              "maxLength": 70,
+                              "next": {
+                                "id": "ATTACHMENT_QUESTION",
+                                "type": "AttachmentQuestion",
+                                "required": false,
+                                "formLabel": "Would you like to add any photos or plans?",
+                                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                "next": {
+                                  "id": "POSTCODE_QUESTION",
+                                  "type": "PostalCodeQuestion",
+                                  "required": true,
+                                  "formLabel": "Postcode for the job",
+                                  "helpText": "To find a new build contractor near you we need to know where you are based."
+                                }
+                              },
+                              "minLength": 10
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "A block of flats or apartments",
+          "helpText": null,
+          "next": {
+            "id": "apartments",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "How many apartments?",
+            "options": [
+              {
+                "id": "apartments-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "2–4",
+                "helpText": null
+              },
+              {
+                "id": "apartments-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "5–10",
+                "helpText": null
+              },
+              {
+                "id": "apartments-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "11–30",
+                "helpText": null
+              },
+              {
+                "id": "apartments-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "More than 30",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "storeys",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many storeys?",
+              "options": [
+                {
+                  "id": "storeys-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2",
+                  "helpText": null
+                },
+                {
+                  "id": "storeys-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "3",
+                  "helpText": null
+                },
+                {
+                  "id": "storeys-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "4–6",
+                  "helpText": null
+                },
+                {
+                  "id": "storeys-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "7 or more",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "drawings",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What drawings do you have?",
+                "options": [
+                  {
+                    "id": "drawings-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Full construction drawings",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Planning drawings only",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Architect appointed, drawings in progress",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No drawings yet",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "3068",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you own the land you plan to build on?",
+                  "options": [
+                    {
+                      "id": "9189",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes",
+                      "helpText": null
+                    },
+                    {
+                      "id": "9190",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I will - purchase in progress",
+                      "helpText": null
+                    },
+                    {
+                      "id": "9191",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "3071",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Do you have planning permission?",
+                    "options": [
+                      {
+                        "id": "9199",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Yes",
+                        "helpText": null
+                      },
+                      {
+                        "id": "9200",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "In progress",
+                        "helpText": null
+                      },
+                      {
+                        "id": "9201",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not applied for yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "WORK_FOR_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Who is the work for?",
+                      "options": [
+                        {
+                          "id": "WORK_FOR_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Home",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Rental property I own or manage",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Business or commercial premises",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Development or construction site",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "URGENCY_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "When do you need this done?",
+                        "options": [
+                          {
+                            "id": "URGENCY_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Emergency – as soon as possible",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 2 weeks",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 1–3 months",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Flexible – I'm planning ahead",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "BUDGET_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": false,
+                          "formLabel": "What's your budget? (optional)",
+                          "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                          "options": [
+                            {
+                              "id": "BUDGET_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Under £500",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£500 – £2,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£2,000 – £10,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£10,000 – £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-5",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Over £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-6",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Not sure yet",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "DESCRIPTION_QUESTION",
+                            "type": "TextareaQuestion",
+                            "required": true,
+                            "formLabel": "Add a description to your job",
+                            "placeholder": "Describe the plot, the building you want, planning status, drawings available and how you'd like the build managed",
+                            "minLength": 20,
+                            "maxLength": 10000,
+                            "next": {
+                              "id": "TITLE_QUESTION",
+                              "type": "TitleQuestion",
+                              "required": true,
+                              "formLabel": "Give your job a headline",
+                              "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                              "placeholder": "E.g. Build a 4-bed detached house on my plot",
+                              "maxLength": 70,
+                              "next": {
+                                "id": "ATTACHMENT_QUESTION",
+                                "type": "AttachmentQuestion",
+                                "required": false,
+                                "formLabel": "Would you like to add any photos or plans?",
+                                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                "next": {
+                                  "id": "POSTCODE_QUESTION",
+                                  "type": "PostalCodeQuestion",
+                                  "required": true,
+                                  "formLabel": "Postcode for the job",
+                                  "helpText": "To find a new build contractor near you we need to know where you are based."
+                                }
+                              },
+                              "minLength": 10
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "A residential development of several homes",
+          "helpText": null,
+          "next": {
+            "id": "development",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "How many homes are in the development?",
+            "options": [
+              {
+                "id": "development-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "2–5",
+                "helpText": null
+              },
+              {
+                "id": "development-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "6–20",
+                "helpText": null
+              },
+              {
+                "id": "development-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "21–50",
+                "helpText": null
+              },
+              {
+                "id": "development-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "More than 50",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "contract",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of contract are you looking for?",
+              "options": [
+                {
+                  "id": "contract-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Design and build",
+                  "helpText": null
+                },
+                {
+                  "id": "contract-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Traditional (build to client design)",
+                  "helpText": null
+                },
+                {
+                  "id": "contract-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Construction management",
+                  "helpText": null
+                },
+                {
+                  "id": "contract-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not decided yet",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "drawings",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What drawings do you have?",
+                "options": [
+                  {
+                    "id": "drawings-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Full construction drawings",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Planning drawings only",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Architect appointed, drawings in progress",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No drawings yet",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "3068",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you own the land you plan to build on?",
+                  "options": [
+                    {
+                      "id": "9189",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes",
+                      "helpText": null
+                    },
+                    {
+                      "id": "9190",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I will - purchase in progress",
+                      "helpText": null
+                    },
+                    {
+                      "id": "9191",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "3071",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Do you have planning permission?",
+                    "options": [
+                      {
+                        "id": "9199",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Yes",
+                        "helpText": null
+                      },
+                      {
+                        "id": "9200",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "In progress",
+                        "helpText": null
+                      },
+                      {
+                        "id": "9201",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not applied for yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "WORK_FOR_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Who is the work for?",
+                      "options": [
+                        {
+                          "id": "WORK_FOR_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Home",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Rental property I own or manage",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Business or commercial premises",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Development or construction site",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "URGENCY_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "When do you need this done?",
+                        "options": [
+                          {
+                            "id": "URGENCY_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Emergency – as soon as possible",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 2 weeks",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 1–3 months",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Flexible – I'm planning ahead",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "BUDGET_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": false,
+                          "formLabel": "What's your budget? (optional)",
+                          "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                          "options": [
+                            {
+                              "id": "BUDGET_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Under £500",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£500 – £2,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£2,000 – £10,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£10,000 – £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-5",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Over £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-6",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Not sure yet",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "DESCRIPTION_QUESTION",
+                            "type": "TextareaQuestion",
+                            "required": true,
+                            "formLabel": "Add a description to your job",
+                            "placeholder": "Describe the plot, the building you want, planning status, drawings available and how you'd like the build managed",
+                            "minLength": 20,
+                            "maxLength": 10000,
+                            "next": {
+                              "id": "TITLE_QUESTION",
+                              "type": "TitleQuestion",
+                              "required": true,
+                              "formLabel": "Give your job a headline",
+                              "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                              "placeholder": "E.g. Build a 4-bed detached house on my plot",
+                              "maxLength": 70,
+                              "next": {
+                                "id": "ATTACHMENT_QUESTION",
+                                "type": "AttachmentQuestion",
+                                "required": false,
+                                "formLabel": "Would you like to add any photos or plans?",
+                                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                "next": {
+                                  "id": "POSTCODE_QUESTION",
+                                  "type": "PostalCodeQuestion",
+                                  "required": true,
+                                  "formLabel": "Postcode for the job",
+                                  "helpText": "To find a new build contractor near you we need to know where you are based."
+                                }
+                              },
+                              "minLength": 10
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "A commercial building",
+          "helpText": "Offices, retail, industrial, leisure",
+          "next": {
+            "id": "commercial",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of commercial building?",
+            "options": [
+              {
+                "id": "commercial-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Office",
+                "helpText": null
+              },
+              {
+                "id": "commercial-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Retail",
+                "helpText": null
+              },
+              {
+                "id": "commercial-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Industrial or warehouse",
+                "helpText": null
+              },
+              {
+                "id": "commercial-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Leisure or hospitality",
+                "helpText": null
+              },
+              {
+                "id": "commercial-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Education or healthcare",
+                "helpText": null
+              },
+              {
+                "id": "commercial-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "floorArea",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Roughly what floor area?",
+              "options": [
+                {
+                  "id": "floorArea-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Up to 500 m²",
+                  "helpText": null
+                },
+                {
+                  "id": "floorArea-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "500–2,000 m²",
+                  "helpText": null
+                },
+                {
+                  "id": "floorArea-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2,000–10,000 m²",
+                  "helpText": null
+                },
+                {
+                  "id": "floorArea-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Over 10,000 m²",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "contract",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of contract are you looking for?",
+                "options": [
+                  {
+                    "id": "contract-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Design and build",
+                    "helpText": null
+                  },
+                  {
+                    "id": "contract-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Traditional (build to client design)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "contract-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Construction management",
+                    "helpText": null
+                  },
+                  {
+                    "id": "contract-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not decided yet",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "drawings",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What drawings do you have?",
+                  "options": [
+                    {
+                      "id": "drawings-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Full construction drawings",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Planning drawings only",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Architect appointed, drawings in progress",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No drawings yet",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "3068",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Do you own the land you plan to build on?",
+                    "options": [
+                      {
+                        "id": "9189",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Yes",
+                        "helpText": null
+                      },
+                      {
+                        "id": "9190",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "I will - purchase in progress",
+                        "helpText": null
+                      },
+                      {
+                        "id": "9191",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "No",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "3071",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Do you have planning permission?",
+                      "options": [
+                        {
+                          "id": "9199",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Yes",
+                          "helpText": null
+                        },
+                        {
+                          "id": "9200",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "In progress",
+                          "helpText": null
+                        },
+                        {
+                          "id": "9201",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not applied for yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "WORK_FOR_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "Who is the work for?",
+                        "options": [
+                          {
+                            "id": "WORK_FOR_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Home",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Rental property I own or manage",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Business or commercial premises",
+                            "helpText": null
+                          },
+                          {
+                            "id": "WORK_FOR_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Development or construction site",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "URGENCY_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": true,
+                          "formLabel": "When do you need this done?",
+                          "options": [
+                            {
+                              "id": "URGENCY_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Emergency – as soon as possible",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 2 weeks",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Within 1–3 months",
+                              "helpText": null
+                            },
+                            {
+                              "id": "URGENCY_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Flexible – I'm planning ahead",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "BUDGET_QUESTION",
+                            "type": "SelectQuestion",
+                            "required": false,
+                            "formLabel": "What's your budget? (optional)",
+                            "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                            "options": [
+                              {
+                                "id": "BUDGET_QUESTION-1",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Under £500",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-2",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£500 – £2,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-3",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£2,000 – £10,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-4",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "£10,000 – £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-5",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Over £50,000",
+                                "helpText": null
+                              },
+                              {
+                                "id": "BUDGET_QUESTION-6",
+                                "type": "StandardChoiceOption",
+                                "formLabel": "Not sure yet",
+                                "helpText": null
+                              }
+                            ],
+                            "next": {
+                              "id": "DESCRIPTION_QUESTION",
+                              "type": "TextareaQuestion",
+                              "required": true,
+                              "formLabel": "Add a description to your job",
+                              "placeholder": "Describe the plot, the building you want, planning status, drawings available and how you'd like the build managed",
+                              "minLength": 20,
+                              "maxLength": 10000,
+                              "next": {
+                                "id": "TITLE_QUESTION",
+                                "type": "TitleQuestion",
+                                "required": true,
+                                "formLabel": "Give your job a headline",
+                                "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                                "placeholder": "E.g. Build a 4-bed detached house on my plot",
+                                "maxLength": 70,
+                                "next": {
+                                  "id": "ATTACHMENT_QUESTION",
+                                  "type": "AttachmentQuestion",
+                                  "required": false,
+                                  "formLabel": "Would you like to add any photos or plans?",
+                                  "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                  "next": {
+                                    "id": "POSTCODE_QUESTION",
+                                    "type": "PostalCodeQuestion",
+                                    "required": true,
+                                    "formLabel": "Postcode for the job",
+                                    "helpText": "To find a new build contractor near you we need to know where you are based."
+                                  }
+                                },
+                                "minLength": 10
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 69,
+      "name": "New Build Contractor",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "apartment-builder": "apartments",
+    "commercial-new-build-contractor": "commercial",
+    "house-builder": "house",
+    "residential-development-contractor": "development",
+    "self-build-contractor": "selfBuild"
+  }
+}

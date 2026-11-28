@@ -1,0 +1,1344 @@
+{
+  "questionTree": {
+    "id": "c71296dc-2072-5e93-ac11-06e843db68aa",
+    "name": "Network & Data Cabling",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Data cabling and network points",
+          "helpText": null,
+          "next": {
+            "id": "data",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "How many data points do you need?",
+            "options": [
+              {
+                "id": "data-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "1–5",
+                "helpText": null
+              },
+              {
+                "id": "data-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "6–20",
+                "helpText": null
+              },
+              {
+                "id": "data-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "21–100",
+                "helpText": null
+              },
+              {
+                "id": "data-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "More than 100",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "cable",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of cabling?",
+              "options": [
+                {
+                  "id": "cable-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Cat5e",
+                  "helpText": null
+                },
+                {
+                  "id": "cable-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Cat6",
+                  "helpText": null
+                },
+                {
+                  "id": "cable-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Cat6a",
+                  "helpText": null
+                },
+                {
+                  "id": "cable-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not sure – needs advice",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "building",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of building is it?",
+                "options": [
+                  {
+                    "id": "building-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "House or flat",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Block of flats",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Office",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Shop or retail unit",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Restaurant, pub or hotel",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Industrial or warehouse",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "School, healthcare or public building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-8",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include the number of outlets or users, building size, existing cabling, comms room location and any certification needed",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Cat6 data points for new office fit-out",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a network cabling specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Structured cabling for a building",
+          "helpText": "Full installation, comms rooms, testing and certification",
+          "next": {
+            "id": "structured",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What's the scope?",
+            "options": [
+              {
+                "id": "structured-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New installation",
+                "helpText": null
+              },
+              {
+                "id": "structured-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Replace or upgrade existing cabling",
+                "helpText": null
+              },
+              {
+                "id": "structured-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Comms cabinet or server room",
+                "helpText": null
+              },
+              {
+                "id": "structured-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Testing and certification",
+                "helpText": null
+              },
+              {
+                "id": "structured-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Cable containment",
+                "helpText": null
+              },
+              {
+                "id": "structured-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Tidy up an existing installation",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "cable",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of cabling?",
+              "options": [
+                {
+                  "id": "cable-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Cat5e",
+                  "helpText": null
+                },
+                {
+                  "id": "cable-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Cat6",
+                  "helpText": null
+                },
+                {
+                  "id": "cable-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Cat6a",
+                  "helpText": null
+                },
+                {
+                  "id": "cable-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not sure – needs advice",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "building",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of building is it?",
+                "options": [
+                  {
+                    "id": "building-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "House or flat",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Block of flats",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Office",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Shop or retail unit",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Restaurant, pub or hotel",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Industrial or warehouse",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "School, healthcare or public building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-8",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include the number of outlets or users, building size, existing cabling, comms room location and any certification needed",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Cat6 data points for new office fit-out",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a network cabling specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Fibre optic cabling",
+          "helpText": null,
+          "next": {
+            "id": "fibre",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What fibre work is needed?",
+            "options": [
+              {
+                "id": "fibre-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Link between buildings",
+                "helpText": null
+              },
+              {
+                "id": "fibre-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Backbone between floors or cabinets",
+                "helpText": null
+              },
+              {
+                "id": "fibre-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fibre to a home or office",
+                "helpText": null
+              },
+              {
+                "id": "fibre-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Splicing or termination",
+                "helpText": null
+              },
+              {
+                "id": "fibre-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fault finding or repair",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "building",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of building is it?",
+              "options": [
+                {
+                  "id": "building-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House or flat",
+                  "helpText": null
+                },
+                {
+                  "id": "building-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Block of flats",
+                  "helpText": null
+                },
+                {
+                  "id": "building-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office",
+                  "helpText": null
+                },
+                {
+                  "id": "building-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Shop or retail unit",
+                  "helpText": null
+                },
+                {
+                  "id": "building-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Restaurant, pub or hotel",
+                  "helpText": null
+                },
+                {
+                  "id": "building-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or warehouse",
+                  "helpText": null
+                },
+                {
+                  "id": "building-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "School, healthcare or public building",
+                  "helpText": null
+                },
+                {
+                  "id": "building-8",
+                  "type": "TextChoiceOption",
+                  "formLabel": "Other",
+                  "helpText": null,
+                  "placeholder": "Please specify..."
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include the number of outlets or users, building size, existing cabling, comms room location and any certification needed",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Cat6 data points for new office fit-out",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a network cabling specialist near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Network setup or Wi-Fi",
+          "helpText": "Switches, routers, access points",
+          "next": {
+            "id": "network",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What do you need set up?",
+            "options": [
+              {
+                "id": "network-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Wi-Fi coverage or access points",
+                "helpText": null
+              },
+              {
+                "id": "network-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Switches and routers",
+                "helpText": null
+              },
+              {
+                "id": "network-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Firewall or security",
+                "helpText": null
+              },
+              {
+                "id": "network-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Network fault finding",
+                "helpText": null
+              },
+              {
+                "id": "network-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Home network",
+                "helpText": null
+              },
+              {
+                "id": "network-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "users",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many users or devices?",
+              "options": [
+                {
+                  "id": "users-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Up to 10",
+                  "helpText": null
+                },
+                {
+                  "id": "users-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "11–50",
+                  "helpText": null
+                },
+                {
+                  "id": "users-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "51–250",
+                  "helpText": null
+                },
+                {
+                  "id": "users-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 250",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "building",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of building is it?",
+                "options": [
+                  {
+                    "id": "building-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "House or flat",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Block of flats",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Office",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Shop or retail unit",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Restaurant, pub or hotel",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Industrial or warehouse",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "School, healthcare or public building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-8",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include the number of outlets or users, building size, existing cabling, comms room location and any certification needed",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Cat6 data points for new office fit-out",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a network cabling specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Telephone or telecoms lines",
+          "helpText": null,
+          "next": {
+            "id": "telecoms",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What telecoms work is needed?",
+            "options": [
+              {
+                "id": "telecoms-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New phone or broadband line",
+                "helpText": null
+              },
+              {
+                "id": "telecoms-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Extension sockets",
+                "helpText": null
+              },
+              {
+                "id": "telecoms-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Move an existing line",
+                "helpText": null
+              },
+              {
+                "id": "telecoms-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Business phone system (VoIP)",
+                "helpText": null
+              },
+              {
+                "id": "telecoms-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fault repair",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "building",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of building is it?",
+              "options": [
+                {
+                  "id": "building-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House or flat",
+                  "helpText": null
+                },
+                {
+                  "id": "building-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Block of flats",
+                  "helpText": null
+                },
+                {
+                  "id": "building-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office",
+                  "helpText": null
+                },
+                {
+                  "id": "building-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Shop or retail unit",
+                  "helpText": null
+                },
+                {
+                  "id": "building-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Restaurant, pub or hotel",
+                  "helpText": null
+                },
+                {
+                  "id": "building-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or warehouse",
+                  "helpText": null
+                },
+                {
+                  "id": "building-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "School, healthcare or public building",
+                  "helpText": null
+                },
+                {
+                  "id": "building-8",
+                  "type": "TextChoiceOption",
+                  "formLabel": "Other",
+                  "helpText": null,
+                  "placeholder": "Please specify..."
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include the number of outlets or users, building size, existing cabling, comms room location and any certification needed",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Cat6 data points for new office fit-out",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a network cabling specialist near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 68,
+      "name": "Network & Data Cabling",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "data-cabling-installer": "data",
+    "fibre-optic-installer": "fibre",
+    "network-engineer": "network",
+    "structured-cabling-contractor": "structured",
+    "telecoms-installer": "telecoms"
+  }
+}

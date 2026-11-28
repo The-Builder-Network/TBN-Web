@@ -1,0 +1,1033 @@
+{
+  "questionTree": {
+    "id": "3dbbb41c-3e08-55c1-aab1-69903224354b",
+    "name": "Property Restoration",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What kind of restoration do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "After a fire",
+          "helpText": "Fire, smoke and soot damage",
+          "next": {
+            "id": "fire",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "How much of the property is affected?",
+            "options": [
+              {
+                "id": "fire-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "One room",
+                "helpText": null
+              },
+              {
+                "id": "fire-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Several rooms",
+                "helpText": null
+              },
+              {
+                "id": "fire-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "The whole property",
+                "helpText": null
+              },
+              {
+                "id": "fire-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Smoke or soot damage only",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "fireWorks",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "What's needed?",
+              "options": [
+                {
+                  "id": "fireWorks-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Smoke and soot cleaning",
+                  "helpText": null
+                },
+                {
+                  "id": "fireWorks-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Odour removal",
+                  "helpText": null
+                },
+                {
+                  "id": "fireWorks-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Strip-out of damaged materials",
+                  "helpText": null
+                },
+                {
+                  "id": "fireWorks-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Structural repairs",
+                  "helpText": null
+                },
+                {
+                  "id": "fireWorks-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full reinstatement and redecoration",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "insurance",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Is an insurance claim involved?",
+                "options": [
+                  {
+                    "id": "insurance-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, a claim is open",
+                    "helpText": null
+                  },
+                  {
+                    "id": "insurance-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, I'm about to claim",
+                    "helpText": null
+                  },
+                  {
+                    "id": "insurance-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe what happened, which rooms are affected and whether an insurer or loss adjuster is involved",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Drying out and repairs after kitchen flood",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a restoration contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "After a flood or water leak",
+          "helpText": null,
+          "next": {
+            "id": "flood",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What caused the water damage?",
+            "options": [
+              {
+                "id": "flood-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Burst pipe or leak",
+                "helpText": null
+              },
+              {
+                "id": "flood-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Flooding from outside",
+                "helpText": null
+              },
+              {
+                "id": "flood-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Sewage backflow",
+                "helpText": null
+              },
+              {
+                "id": "flood-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Roof leak",
+                "helpText": null
+              },
+              {
+                "id": "flood-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "What caused it?"
+              }
+            ],
+            "next": {
+              "id": "floodArea",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How much of the property is affected?",
+              "options": [
+                {
+                  "id": "floodArea-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "One room",
+                  "helpText": null
+                },
+                {
+                  "id": "floodArea-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Several rooms",
+                  "helpText": null
+                },
+                {
+                  "id": "floodArea-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "A whole floor",
+                  "helpText": null
+                },
+                {
+                  "id": "floodArea-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "The whole property",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "floodWorks",
+                "type": "CheckboxQuestion",
+                "required": true,
+                "formLabel": "What's needed?",
+                "options": [
+                  {
+                    "id": "floodWorks-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Water extraction",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floodWorks-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Drying and dehumidification",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floodWorks-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Moisture readings and mapping",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floodWorks-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Strip-out of damaged materials",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floodWorks-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Reinstatement and redecoration",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "insurance",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Is an insurance claim involved?",
+                  "options": [
+                    {
+                      "id": "insurance-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, a claim is open",
+                      "helpText": null
+                    },
+                    {
+                      "id": "insurance-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, I'm about to claim",
+                      "helpText": null
+                    },
+                    {
+                      "id": "insurance-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe what happened, which rooms are affected and whether an insurer or loss adjuster is involved",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Drying out and repairs after kitchen flood",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a restoration contractor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Restoring a period property",
+          "helpText": null,
+          "next": {
+            "id": "period",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What period is the property?",
+            "options": [
+              {
+                "id": "period-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Before 1800",
+                "helpText": null
+              },
+              {
+                "id": "period-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Georgian or Regency",
+                "helpText": null
+              },
+              {
+                "id": "period-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Victorian",
+                "helpText": null
+              },
+              {
+                "id": "period-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Edwardian",
+                "helpText": null
+              },
+              {
+                "id": "period-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "1920s–1930s",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "periodWorks",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "What needs restoring?",
+              "options": [
+                {
+                  "id": "periodWorks-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Sash windows",
+                  "helpText": null
+                },
+                {
+                  "id": "periodWorks-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Lime plaster or render",
+                  "helpText": null
+                },
+                {
+                  "id": "periodWorks-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Original floors and joinery",
+                  "helpText": null
+                },
+                {
+                  "id": "periodWorks-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Fireplaces",
+                  "helpText": null
+                },
+                {
+                  "id": "periodWorks-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Cornicing and mouldings",
+                  "helpText": null
+                },
+                {
+                  "id": "periodWorks-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Roof and leadwork",
+                  "helpText": null
+                },
+                {
+                  "id": "periodWorks-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Stonework or brickwork",
+                  "helpText": null
+                },
+                {
+                  "id": "periodWorks-8",
+                  "type": "TextChoiceOption",
+                  "formLabel": "Other",
+                  "helpText": null,
+                  "placeholder": "What else?"
+                }
+              ],
+              "next": {
+                "id": "listed",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Is the property listed or in a conservation area?",
+                "options": [
+                  {
+                    "id": "listed-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Listed",
+                    "helpText": null
+                  },
+                  {
+                    "id": "listed-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "In a conservation area",
+                    "helpText": null
+                  },
+                  {
+                    "id": "listed-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Neither",
+                    "helpText": null
+                  },
+                  {
+                    "id": "listed-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not sure",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe what happened, which rooms are affected and whether an insurer or loss adjuster is involved",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Drying out and repairs after kitchen flood",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a restoration contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "General restoration or reinstatement",
+          "helpText": null,
+          "next": {
+            "id": "general",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What does the job involve?",
+            "options": [
+              {
+                "id": "general-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bringing a run-down property back into use",
+                "helpText": null
+              },
+              {
+                "id": "general-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Reinstatement after damage",
+                "helpText": null
+              },
+              {
+                "id": "general-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repairs to the structure and fabric",
+                "helpText": null
+              },
+              {
+                "id": "general-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Restoring original features",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "2757",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of job is it?",
+              "options": [
+                {
+                  "id": "8571",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small refurbishment",
+                  "helpText": "e.g. no more than one room needs refurbing"
+                },
+                {
+                  "id": "8572",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large refurbishment",
+                  "helpText": "e.g. more than one room or multiple jobs throughout property"
+                },
+                {
+                  "id": "8573",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full refurbishment",
+                  "helpText": "e.g. whole house needs refurbishing"
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Describe what happened, which rooms are affected and whether an insurer or loss adjuster is involved",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Drying out and repairs after kitchen flood",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a restoration contractor near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 82,
+      "name": "Property Restoration",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "fire-damage-restoration-contractor": "fire",
+    "flood-damage-restoration-contractor": "flood",
+    "period-property-restorer": "period",
+    "property-restoration-contractor": "start"
+  }
+}

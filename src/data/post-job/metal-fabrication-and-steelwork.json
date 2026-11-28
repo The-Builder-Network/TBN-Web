@@ -1,0 +1,1693 @@
+{
+  "questionTree": {
+    "id": "2faae3dd-ad65-56e8-a4b3-192e636db755",
+    "name": "Metal Fabrication & Steelwork",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What metalwork do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "A bespoke fabricated item",
+          "helpText": "Brackets, frames, gates, enclosures",
+          "next": {
+            "id": "fabricate",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need made?",
+            "options": [
+              {
+                "id": "fabricate-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Gates or railings",
+                "helpText": null
+              },
+              {
+                "id": "fabricate-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Brackets or supports",
+                "helpText": null
+              },
+              {
+                "id": "fabricate-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Frames or enclosures",
+                "helpText": null
+              },
+              {
+                "id": "fabricate-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Machine guards or platforms",
+                "helpText": null
+              },
+              {
+                "id": "fabricate-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "material",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What material?",
+              "options": [
+                {
+                  "id": "material-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Mild steel",
+                  "helpText": null
+                },
+                {
+                  "id": "material-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Stainless steel",
+                  "helpText": null
+                },
+                {
+                  "id": "material-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Aluminium",
+                  "helpText": null
+                },
+                {
+                  "id": "material-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not decided yet",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "finish",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What finish do you need?",
+                "options": [
+                  {
+                    "id": "finish-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Galvanised",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Powder coated",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Painted",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bare or brushed metal",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not decided yet",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "drawings",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have drawings?",
+                  "options": [
+                    {
+                      "id": "drawings-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, fabrication drawings",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, sketches or design drawings",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, design needed",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include sizes, materials and finish (galvanised, powder coated), whether you have drawings, and access for installation",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Bespoke steel balcony and railings for rear terrace",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a metal fabricator near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Steel staircase, balcony or balustrade",
+          "helpText": null,
+          "next": {
+            "id": "stairs",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "stairs-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Internal staircase",
+                "helpText": null
+              },
+              {
+                "id": "stairs-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "External or fire escape staircase",
+                "helpText": null
+              },
+              {
+                "id": "stairs-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Spiral staircase",
+                "helpText": null
+              },
+              {
+                "id": "stairs-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Balcony",
+                "helpText": null
+              },
+              {
+                "id": "stairs-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Balustrade or handrails",
+                "helpText": null
+              },
+              {
+                "id": "stairs-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "material",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What material?",
+              "options": [
+                {
+                  "id": "material-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Mild steel",
+                  "helpText": null
+                },
+                {
+                  "id": "material-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Stainless steel",
+                  "helpText": null
+                },
+                {
+                  "id": "material-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Aluminium",
+                  "helpText": null
+                },
+                {
+                  "id": "material-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not decided yet",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "finish",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What finish do you need?",
+                "options": [
+                  {
+                    "id": "finish-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Galvanised",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Powder coated",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Painted",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bare or brushed metal",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not decided yet",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "drawings",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have drawings?",
+                  "options": [
+                    {
+                      "id": "drawings-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, fabrication drawings",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, sketches or design drawings",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, design needed",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include sizes, materials and finish (galvanised, powder coated), whether you have drawings, and access for installation",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Bespoke steel balcony and railings for rear terrace",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a metal fabricator near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Decorative or architectural metalwork",
+          "helpText": "Screens, railings, feature pieces",
+          "next": {
+            "id": "architectural",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What kind of architectural metalwork?",
+            "options": [
+              {
+                "id": "architectural-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Decorative screens or panels",
+                "helpText": null
+              },
+              {
+                "id": "architectural-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Railings or balustrades",
+                "helpText": null
+              },
+              {
+                "id": "architectural-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Canopies",
+                "helpText": null
+              },
+              {
+                "id": "architectural-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Feature staircase",
+                "helpText": null
+              },
+              {
+                "id": "architectural-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Signage or sculpture",
+                "helpText": null
+              },
+              {
+                "id": "architectural-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "material",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What material?",
+              "options": [
+                {
+                  "id": "material-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Mild steel",
+                  "helpText": null
+                },
+                {
+                  "id": "material-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Stainless steel",
+                  "helpText": null
+                },
+                {
+                  "id": "material-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Aluminium",
+                  "helpText": null
+                },
+                {
+                  "id": "material-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not decided yet",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "finish",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What finish do you need?",
+                "options": [
+                  {
+                    "id": "finish-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Galvanised",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Powder coated",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Painted",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bare or brushed metal",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not decided yet",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "drawings",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have drawings?",
+                  "options": [
+                    {
+                      "id": "drawings-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, fabrication drawings",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, sketches or design drawings",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, design needed",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include sizes, materials and finish (galvanised, powder coated), whether you have drawings, and access for installation",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Bespoke steel balcony and railings for rear terrace",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a metal fabricator near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Steel beams, columns or frames fabricated",
+          "helpText": null,
+          "next": {
+            "id": "steel",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What structural steel is needed?",
+            "options": [
+              {
+                "id": "steel-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Single beam (e.g. wall removal)",
+                "helpText": null
+              },
+              {
+                "id": "steel-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Several beams and columns",
+                "helpText": null
+              },
+              {
+                "id": "steel-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Steel frame for an extension or building",
+                "helpText": null
+              },
+              {
+                "id": "steel-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mezzanine floor",
+                "helpText": null
+              },
+              {
+                "id": "steel-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "calcs",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Do you have structural calculations?",
+              "options": [
+                {
+                  "id": "calcs-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes, from a structural engineer",
+                  "helpText": null
+                },
+                {
+                  "id": "calcs-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "In progress",
+                  "helpText": null
+                },
+                {
+                  "id": "calcs-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No, I need them arranged",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "finish",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What finish do you need?",
+                "options": [
+                  {
+                    "id": "finish-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Galvanised",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Powder coated",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Painted",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bare or brushed metal",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not decided yet",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "drawings",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have drawings?",
+                  "options": [
+                    {
+                      "id": "drawings-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, fabrication drawings",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, sketches or design drawings",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, design needed",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include sizes, materials and finish (galvanised, powder coated), whether you have drawings, and access for installation",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Bespoke steel balcony and railings for rear terrace",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a metal fabricator near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Installation of metalwork on site",
+          "helpText": null,
+          "next": {
+            "id": "install",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What needs installing?",
+            "options": [
+              {
+                "id": "install-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Steel beams or frame",
+                "helpText": null
+              },
+              {
+                "id": "install-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Staircase or balcony",
+                "helpText": null
+              },
+              {
+                "id": "install-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Railings, gates or balustrades",
+                "helpText": null
+              },
+              {
+                "id": "install-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Canopy or cladding support",
+                "helpText": null
+              },
+              {
+                "id": "install-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "access",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What is access like for installation?",
+              "options": [
+                {
+                  "id": "access-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Easy ground-level access",
+                  "helpText": null
+                },
+                {
+                  "id": "access-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Restricted or through the house",
+                  "helpText": null
+                },
+                {
+                  "id": "access-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Work at height, needs scaffold or lifting",
+                  "helpText": null
+                },
+                {
+                  "id": "access-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Crane may be needed",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "drawings",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Do you have drawings?",
+                "options": [
+                  {
+                    "id": "drawings-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, fabrication drawings",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, sketches or design drawings",
+                    "helpText": null
+                  },
+                  {
+                    "id": "drawings-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No, design needed",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include sizes, materials and finish (galvanised, powder coated), whether you have drawings, and access for installation",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Bespoke steel balcony and railings for rear terrace",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a metal fabricator near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-6",
+          "type": "StandardChoiceOption",
+          "formLabel": "Welding or repairs",
+          "helpText": null,
+          "next": {
+            "id": "weld",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What welding work is needed?",
+            "options": [
+              {
+                "id": "weld-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repair a broken item",
+                "helpText": null
+              },
+              {
+                "id": "weld-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "On-site welding",
+                "helpText": null
+              },
+              {
+                "id": "weld-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Workshop fabrication",
+                "helpText": null
+              },
+              {
+                "id": "weld-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Modify an existing structure",
+                "helpText": null
+              },
+              {
+                "id": "weld-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "material",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What material?",
+              "options": [
+                {
+                  "id": "material-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Mild steel",
+                  "helpText": null
+                },
+                {
+                  "id": "material-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Stainless steel",
+                  "helpText": null
+                },
+                {
+                  "id": "material-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Aluminium",
+                  "helpText": null
+                },
+                {
+                  "id": "material-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not decided yet",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "finish",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What finish do you need?",
+                "options": [
+                  {
+                    "id": "finish-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Galvanised",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Powder coated",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Painted",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bare or brushed metal",
+                    "helpText": null
+                  },
+                  {
+                    "id": "finish-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not decided yet",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "drawings",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Do you have drawings?",
+                  "options": [
+                    {
+                      "id": "drawings-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, fabrication drawings",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, sketches or design drawings",
+                      "helpText": null
+                    },
+                    {
+                      "id": "drawings-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, design needed",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include sizes, materials and finish (galvanised, powder coated), whether you have drawings, and access for installation",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Bespoke steel balcony and railings for rear terrace",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a metal fabricator near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 65,
+      "name": "Metal Fabrication & Steelwork",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "architectural-metalworker": "architectural",
+    "metal-fabricator": "start",
+    "metalwork-installer": "install",
+    "steel-fabricator": "steel",
+    "steel-staircase-and-balcony-fabricator": "stairs",
+    "welder": "weld"
+  }
+}

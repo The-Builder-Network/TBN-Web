@@ -1,0 +1,1291 @@
+{
+  "questionTree": {
+    "id": "594ab6d8-4a1e-5606-a644-eb4a222b0e88",
+    "name": "Quality Assurance & Inspection",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What inspection or quality service do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "A clerk of works for a project",
+          "helpText": null,
+          "next": {
+            "id": "cow",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "How often do you need a clerk of works on site?",
+            "options": [
+              {
+                "id": "cow-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Full-time resident",
+                "helpText": null
+              },
+              {
+                "id": "cow-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Weekly visits",
+                "helpText": null
+              },
+              {
+                "id": "cow-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fortnightly visits",
+                "helpText": null
+              },
+              {
+                "id": "cow-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "At key stages only",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "projType",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of project is it?",
+              "options": [
+                {
+                  "id": "projType-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "New build house",
+                  "helpText": null
+                },
+                {
+                  "id": "projType-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Extension or renovation",
+                  "helpText": null
+                },
+                {
+                  "id": "projType-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Residential development",
+                  "helpText": null
+                },
+                {
+                  "id": "projType-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial building",
+                  "helpText": null
+                },
+                {
+                  "id": "projType-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Public sector or heritage project",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "projStage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "projStage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Pre-construction or tender",
+                    "helpText": null
+                  },
+                  {
+                    "id": "projStage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Groundworks",
+                    "helpText": null
+                  },
+                  {
+                    "id": "projStage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Superstructure",
+                    "helpText": null
+                  },
+                  {
+                    "id": "projStage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Fit-out",
+                    "helpText": null
+                  },
+                  {
+                    "id": "projStage-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Nearing completion",
+                    "helpText": null
+                  },
+                  {
+                    "id": "projStage-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Completed – defects or dispute",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the project, what needs inspecting and any standards or specifications the work must meet",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Clerk of works for a two-storey extension",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an inspector near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Inspections at key build stages",
+          "helpText": null,
+          "next": {
+            "id": "stages",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "Which stages need inspecting?",
+            "options": [
+              {
+                "id": "stages-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Foundations",
+                "helpText": null
+              },
+              {
+                "id": "stages-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Drainage",
+                "helpText": null
+              },
+              {
+                "id": "stages-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Frame or structure",
+                "helpText": null
+              },
+              {
+                "id": "stages-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Roof",
+                "helpText": null
+              },
+              {
+                "id": "stages-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "First fix mechanical and electrical",
+                "helpText": null
+              },
+              {
+                "id": "stages-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Insulation and airtightness",
+                "helpText": null
+              },
+              {
+                "id": "stages-7",
+                "type": "StandardChoiceOption",
+                "formLabel": "Pre-plaster",
+                "helpText": null
+              },
+              {
+                "id": "stages-8",
+                "type": "StandardChoiceOption",
+                "formLabel": "Completion",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "projType",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of project is it?",
+              "options": [
+                {
+                  "id": "projType-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "New build house",
+                  "helpText": null
+                },
+                {
+                  "id": "projType-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Extension or renovation",
+                  "helpText": null
+                },
+                {
+                  "id": "projType-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Residential development",
+                  "helpText": null
+                },
+                {
+                  "id": "projType-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial building",
+                  "helpText": null
+                },
+                {
+                  "id": "projType-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Public sector or heritage project",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "projStage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "projStage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Pre-construction or tender",
+                    "helpText": null
+                  },
+                  {
+                    "id": "projStage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Groundworks",
+                    "helpText": null
+                  },
+                  {
+                    "id": "projStage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Superstructure",
+                    "helpText": null
+                  },
+                  {
+                    "id": "projStage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Fit-out",
+                    "helpText": null
+                  },
+                  {
+                    "id": "projStage-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Nearing completion",
+                    "helpText": null
+                  },
+                  {
+                    "id": "projStage-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Completed – defects or dispute",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the project, what needs inspecting and any standards or specifications the work must meet",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Clerk of works for a two-storey extension",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an inspector near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Checking materials or workmanship",
+          "helpText": null,
+          "next": {
+            "id": "qc",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What needs checking?",
+            "options": [
+              {
+                "id": "qc-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Concrete",
+                "helpText": null
+              },
+              {
+                "id": "qc-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Steelwork and welds",
+                "helpText": null
+              },
+              {
+                "id": "qc-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Brickwork and blockwork",
+                "helpText": null
+              },
+              {
+                "id": "qc-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fire stopping",
+                "helpText": null
+              },
+              {
+                "id": "qc-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Finishes",
+                "helpText": null
+              },
+              {
+                "id": "qc-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mechanical and electrical installation",
+                "helpText": null
+              },
+              {
+                "id": "qc-7",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "What needs checking?"
+              }
+            ],
+            "next": {
+              "id": "projType",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of project is it?",
+              "options": [
+                {
+                  "id": "projType-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "New build house",
+                  "helpText": null
+                },
+                {
+                  "id": "projType-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Extension or renovation",
+                  "helpText": null
+                },
+                {
+                  "id": "projType-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Residential development",
+                  "helpText": null
+                },
+                {
+                  "id": "projType-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial building",
+                  "helpText": null
+                },
+                {
+                  "id": "projType-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Public sector or heritage project",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "projStage",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What stage is the project at?",
+                "options": [
+                  {
+                    "id": "projStage-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Pre-construction or tender",
+                    "helpText": null
+                  },
+                  {
+                    "id": "projStage-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Groundworks",
+                    "helpText": null
+                  },
+                  {
+                    "id": "projStage-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Superstructure",
+                    "helpText": null
+                  },
+                  {
+                    "id": "projStage-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Fit-out",
+                    "helpText": null
+                  },
+                  {
+                    "id": "projStage-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Nearing completion",
+                    "helpText": null
+                  },
+                  {
+                    "id": "projStage-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Completed – defects or dispute",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the project, what needs inspecting and any standards or specifications the work must meet",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Clerk of works for a two-storey extension",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find an inspector near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Quality management or QA consultancy",
+          "helpText": null,
+          "next": {
+            "id": "qa",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What QA support do you need?",
+            "options": [
+              {
+                "id": "qa-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Set up a quality management system (e.g. ISO 9001)",
+                "helpText": null
+              },
+              {
+                "id": "qa-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Audit existing processes",
+                "helpText": null
+              },
+              {
+                "id": "qa-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Inspection and test plans",
+                "helpText": null
+              },
+              {
+                "id": "qa-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Third-party QA on a project",
+                "helpText": null
+              },
+              {
+                "id": "qa-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Training for staff",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "orgSize",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How big is the organisation?",
+              "options": [
+                {
+                  "id": "orgSize-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Sole trader",
+                  "helpText": null
+                },
+                {
+                  "id": "orgSize-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–10 people",
+                  "helpText": null
+                },
+                {
+                  "id": "orgSize-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "11–50 people",
+                  "helpText": null
+                },
+                {
+                  "id": "orgSize-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "51–250 people",
+                  "helpText": null
+                },
+                {
+                  "id": "orgSize-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 250 people",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Describe the project, what needs inspecting and any standards or specifications the work must meet",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Clerk of works for a two-storey extension",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find an inspector near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Handover or completion inspection",
+          "helpText": null,
+          "next": {
+            "id": "handover",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What's being handed over?",
+            "options": [
+              {
+                "id": "handover-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "A new build home",
+                "helpText": null
+              },
+              {
+                "id": "handover-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "A refurbishment",
+                "helpText": null
+              },
+              {
+                "id": "handover-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "A commercial fit-out",
+                "helpText": null
+              },
+              {
+                "id": "handover-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Several units on a development",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "handUnits",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many units need inspecting?",
+              "options": [
+                {
+                  "id": "handUnits-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1",
+                  "helpText": null
+                },
+                {
+                  "id": "handUnits-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–5",
+                  "helpText": null
+                },
+                {
+                  "id": "handUnits-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "6–20",
+                  "helpText": null
+                },
+                {
+                  "id": "handUnits-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 20",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Describe the project, what needs inspecting and any standards or specifications the work must meet",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Clerk of works for a two-storey extension",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find an inspector near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 83,
+      "name": "Quality Assurance & Inspection",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "clerk-of-works": "cow",
+    "construction-quality-inspector": "start",
+    "quality-assurance-consultant": "qa",
+    "quality-control-inspector": "qc",
+    "site-inspector": "stages"
+  }
+}

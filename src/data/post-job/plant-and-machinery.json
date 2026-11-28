@@ -1,0 +1,1430 @@
+{
+  "questionTree": {
+    "id": "6d9d86bd-feb8-5800-ac41-5e8d686a0860",
+    "name": "Plant & Machinery",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What plant or machinery do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Crane and operator",
+          "helpText": null,
+          "next": {
+            "id": "crane",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of lift is it?",
+            "options": [
+              {
+                "id": "crane-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "One-off lift with a mobile crane",
+                "helpText": null
+              },
+              {
+                "id": "crane-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Contract lift (fully managed)",
+                "helpText": null
+              },
+              {
+                "id": "crane-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Lorry-mounted crane (HIAB)",
+                "helpText": null
+              },
+              {
+                "id": "crane-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Spider or mini crane",
+                "helpText": null
+              },
+              {
+                "id": "crane-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Tower crane for a project",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "craneLoad",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What needs lifting?",
+              "options": [
+                {
+                  "id": "craneLoad-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Steel beams",
+                  "helpText": null
+                },
+                {
+                  "id": "craneLoad-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Roof trusses or timber frame",
+                  "helpText": null
+                },
+                {
+                  "id": "craneLoad-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Modular building or garden room",
+                  "helpText": null
+                },
+                {
+                  "id": "craneLoad-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Hot tub or heavy item",
+                  "helpText": null
+                },
+                {
+                  "id": "craneLoad-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Plant or machinery",
+                  "helpText": null
+                },
+                {
+                  "id": "craneLoad-6",
+                  "type": "TextChoiceOption",
+                  "formLabel": "Other",
+                  "helpText": null,
+                  "placeholder": "What needs lifting?"
+                }
+              ],
+              "next": {
+                "id": "duration",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How long do you need it for?",
+                "options": [
+                  {
+                    "id": "duration-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Half a day",
+                    "helpText": null
+                  },
+                  {
+                    "id": "duration-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1 day",
+                    "helpText": null
+                  },
+                  {
+                    "id": "duration-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–5 days",
+                    "helpText": null
+                  },
+                  {
+                    "id": "duration-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1–4 weeks",
+                    "helpText": null
+                  },
+                  {
+                    "id": "duration-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Longer term",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "access",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What's access to the site like?",
+                  "options": [
+                    {
+                      "id": "access-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Good, wide access",
+                      "helpText": null
+                    },
+                    {
+                      "id": "access-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Restricted (narrow gate or rear access)",
+                      "helpText": null
+                    },
+                    {
+                      "id": "access-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Soft ground or a slope",
+                      "helpText": null
+                    },
+                    {
+                      "id": "access-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "On a road – a permit may be needed",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the job, the machine you think you need, site access and how long you need it for",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. 3 tonne digger and driver for foundation trenches",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a plant operator near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Digger or excavator with operator",
+          "helpText": null,
+          "next": {
+            "id": "digger",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What's the machine needed for?",
+            "options": [
+              {
+                "id": "digger-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Foundations or trenches",
+                "helpText": null
+              },
+              {
+                "id": "digger-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Garden landscaping or levelling",
+                "helpText": null
+              },
+              {
+                "id": "digger-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Drainage",
+                "helpText": null
+              },
+              {
+                "id": "digger-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Site clearance",
+                "helpText": null
+              },
+              {
+                "id": "digger-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Demolition",
+                "helpText": null
+              },
+              {
+                "id": "digger-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Loading muck away",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "diggerSize",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What size machine do you need?",
+              "options": [
+                {
+                  "id": "diggerSize-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Micro digger (under 1.5 tonnes)",
+                  "helpText": null
+                },
+                {
+                  "id": "diggerSize-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Mini digger (1.5–3 tonnes)",
+                  "helpText": null
+                },
+                {
+                  "id": "diggerSize-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Midi digger (3–8 tonnes)",
+                  "helpText": null
+                },
+                {
+                  "id": "diggerSize-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large excavator (over 8 tonnes)",
+                  "helpText": null
+                },
+                {
+                  "id": "diggerSize-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not sure – operator to advise",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "duration",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How long do you need it for?",
+                "options": [
+                  {
+                    "id": "duration-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Half a day",
+                    "helpText": null
+                  },
+                  {
+                    "id": "duration-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1 day",
+                    "helpText": null
+                  },
+                  {
+                    "id": "duration-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–5 days",
+                    "helpText": null
+                  },
+                  {
+                    "id": "duration-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1–4 weeks",
+                    "helpText": null
+                  },
+                  {
+                    "id": "duration-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Longer term",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "access",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What's access to the site like?",
+                  "options": [
+                    {
+                      "id": "access-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Good, wide access",
+                      "helpText": null
+                    },
+                    {
+                      "id": "access-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Restricted (narrow gate or rear access)",
+                      "helpText": null
+                    },
+                    {
+                      "id": "access-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Soft ground or a slope",
+                      "helpText": null
+                    },
+                    {
+                      "id": "access-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "On a road – a permit may be needed",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the job, the machine you think you need, site access and how long you need it for",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. 3 tonne digger and driver for foundation trenches",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a plant operator near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Forklift or telehandler",
+          "helpText": null,
+          "next": {
+            "id": "forklift",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need the forklift or telehandler for?",
+            "options": [
+              {
+                "id": "forklift-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Unloading deliveries",
+                "helpText": null
+              },
+              {
+                "id": "forklift-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Warehouse or yard work",
+                "helpText": null
+              },
+              {
+                "id": "forklift-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Moving materials on a building site",
+                "helpText": null
+              },
+              {
+                "id": "forklift-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Moving machinery or equipment",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "duration",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How long do you need it for?",
+              "options": [
+                {
+                  "id": "duration-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Half a day",
+                  "helpText": null
+                },
+                {
+                  "id": "duration-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1 day",
+                  "helpText": null
+                },
+                {
+                  "id": "duration-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–5 days",
+                  "helpText": null
+                },
+                {
+                  "id": "duration-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1–4 weeks",
+                  "helpText": null
+                },
+                {
+                  "id": "duration-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Longer term",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "access",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What's access to the site like?",
+                "options": [
+                  {
+                    "id": "access-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Good, wide access",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Restricted (narrow gate or rear access)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Soft ground or a slope",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "On a road – a permit may be needed",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the job, the machine you think you need, site access and how long you need it for",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. 3 tonne digger and driver for foundation trenches",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a plant operator near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Other heavy plant",
+          "helpText": "Dumpers, rollers, dozers, access platforms",
+          "next": {
+            "id": "heavy",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "Which machines do you need?",
+            "options": [
+              {
+                "id": "heavy-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Dumper",
+                "helpText": null
+              },
+              {
+                "id": "heavy-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Roller",
+                "helpText": null
+              },
+              {
+                "id": "heavy-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bulldozer",
+                "helpText": null
+              },
+              {
+                "id": "heavy-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Telehandler",
+                "helpText": null
+              },
+              {
+                "id": "heavy-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Cherry picker or access platform",
+                "helpText": null
+              },
+              {
+                "id": "heavy-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Which machine?"
+              }
+            ],
+            "next": {
+              "id": "duration",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How long do you need it for?",
+              "options": [
+                {
+                  "id": "duration-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Half a day",
+                  "helpText": null
+                },
+                {
+                  "id": "duration-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1 day",
+                  "helpText": null
+                },
+                {
+                  "id": "duration-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–5 days",
+                  "helpText": null
+                },
+                {
+                  "id": "duration-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1–4 weeks",
+                  "helpText": null
+                },
+                {
+                  "id": "duration-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Longer term",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "access",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What's access to the site like?",
+                "options": [
+                  {
+                    "id": "access-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Good, wide access",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Restricted (narrow gate or rear access)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Soft ground or a slope",
+                    "helpText": null
+                  },
+                  {
+                    "id": "access-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "On a road – a permit may be needed",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the job, the machine you think you need, site access and how long you need it for",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. 3 tonne digger and driver for foundation trenches",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a plant operator near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Plant hire",
+          "helpText": "Hire a machine, with or without an operator",
+          "next": {
+            "id": "hire",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you want to hire?",
+            "options": [
+              {
+                "id": "hire-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Excavator or digger",
+                "helpText": null
+              },
+              {
+                "id": "hire-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Dumper",
+                "helpText": null
+              },
+              {
+                "id": "hire-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Crane",
+                "helpText": null
+              },
+              {
+                "id": "hire-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Forklift or telehandler",
+                "helpText": null
+              },
+              {
+                "id": "hire-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Access platform",
+                "helpText": null
+              },
+              {
+                "id": "hire-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Generator, compressor or pump",
+                "helpText": null
+              },
+              {
+                "id": "hire-7",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "What do you want to hire?"
+              }
+            ],
+            "next": {
+              "id": "operator",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Do you need an operator?",
+              "options": [
+                {
+                  "id": "operator-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Yes, operated hire",
+                  "helpText": null
+                },
+                {
+                  "id": "operator-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "No, self-drive or non-operated hire",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "duration",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How long do you need it for?",
+                "options": [
+                  {
+                    "id": "duration-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Half a day",
+                    "helpText": null
+                  },
+                  {
+                    "id": "duration-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1 day",
+                    "helpText": null
+                  },
+                  {
+                    "id": "duration-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–5 days",
+                    "helpText": null
+                  },
+                  {
+                    "id": "duration-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1–4 weeks",
+                    "helpText": null
+                  },
+                  {
+                    "id": "duration-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Longer term",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "access",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What's access to the site like?",
+                  "options": [
+                    {
+                      "id": "access-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Good, wide access",
+                      "helpText": null
+                    },
+                    {
+                      "id": "access-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Restricted (narrow gate or rear access)",
+                      "helpText": null
+                    },
+                    {
+                      "id": "access-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Soft ground or a slope",
+                      "helpText": null
+                    },
+                    {
+                      "id": "access-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "On a road – a permit may be needed",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the job, the machine you think you need, site access and how long you need it for",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. 3 tonne digger and driver for foundation trenches",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a plant operator near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 77,
+      "name": "Plant & Machinery",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "crane-operator": "crane",
+    "digger-operator": "digger",
+    "excavator-operator": "digger",
+    "forklift-operator": "forklift",
+    "heavy-plant-operator": "heavy",
+    "plant-hire-contractor": "hire"
+  }
+}

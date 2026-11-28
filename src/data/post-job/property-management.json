@@ -1,0 +1,1420 @@
+{
+  "questionTree": {
+    "id": "cfe7003a-f165-5cd9-a590-cdafb62e2c24",
+    "name": "Property Management",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What do you need managed?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Residential lettings",
+          "helpText": null,
+          "next": {
+            "id": "resi",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What level of service do you need?",
+            "options": [
+              {
+                "id": "resi-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Tenant find only",
+                "helpText": null
+              },
+              {
+                "id": "resi-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Tenant find and rent collection",
+                "helpText": null
+              },
+              {
+                "id": "resi-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Full management",
+                "helpText": null
+              },
+              {
+                "id": "resi-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Help with a problem tenancy",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "units",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many properties or units?",
+              "options": [
+                {
+                  "id": "units-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1",
+                  "helpText": null
+                },
+                {
+                  "id": "units-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–5",
+                  "helpText": null
+                },
+                {
+                  "id": "units-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "6–20",
+                  "helpText": null
+                },
+                {
+                  "id": "units-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "21–100",
+                  "helpText": null
+                },
+                {
+                  "id": "units-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 100",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "letStatus",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Is the property currently let?",
+                "options": [
+                  {
+                    "id": "letStatus-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, tenanted",
+                    "helpText": null
+                  },
+                  {
+                    "id": "letStatus-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No, it's vacant",
+                    "helpText": null
+                  },
+                  {
+                    "id": "letStatus-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Newly bought or being refurbished",
+                    "helpText": null
+                  },
+                  {
+                    "id": "letStatus-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A mix across the portfolio",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the property or portfolio, what you need managed and any current issues",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Full management for two buy-to-let flats",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a property manager near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "A block of flats",
+          "helpText": null,
+          "next": {
+            "id": "block",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What does the block need?",
+            "options": [
+              {
+                "id": "block-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Full block management",
+                "helpText": null
+              },
+              {
+                "id": "block-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Service charge accounting",
+                "helpText": null
+              },
+              {
+                "id": "block-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Change of managing agent",
+                "helpText": null
+              },
+              {
+                "id": "block-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Major works and Section 20 consultation",
+                "helpText": null
+              },
+              {
+                "id": "block-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Support for an RTM or residents' management company",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "blockUnits",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many flats are in the block?",
+              "options": [
+                {
+                  "id": "blockUnits-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Up to 10",
+                  "helpText": null
+                },
+                {
+                  "id": "blockUnits-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "11–30",
+                  "helpText": null
+                },
+                {
+                  "id": "blockUnits-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "31–100",
+                  "helpText": null
+                },
+                {
+                  "id": "blockUnits-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 100",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Describe the property or portfolio, what you need managed and any current issues",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Full management for two buy-to-let flats",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a property manager near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "An HMO",
+          "helpText": null,
+          "next": {
+            "id": "hmo",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What help do you need with your HMO?",
+            "options": [
+              {
+                "id": "hmo-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Full management",
+                "helpText": null
+              },
+              {
+                "id": "hmo-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Tenant find",
+                "helpText": null
+              },
+              {
+                "id": "hmo-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Licensing and compliance",
+                "helpText": null
+              },
+              {
+                "id": "hmo-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Maintenance coordination",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "hmoRooms",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many lettable rooms are there?",
+              "options": [
+                {
+                  "id": "hmoRooms-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "3–4",
+                  "helpText": null
+                },
+                {
+                  "id": "hmoRooms-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "5–6",
+                  "helpText": null
+                },
+                {
+                  "id": "hmoRooms-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "7–10",
+                  "helpText": null
+                },
+                {
+                  "id": "hmoRooms-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 10",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "hmoLicence",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Is the HMO licensed?",
+                "options": [
+                  {
+                    "id": "hmoLicence-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "hmoLicence-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Application in progress",
+                    "helpText": null
+                  },
+                  {
+                    "id": "hmoLicence-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No, not yet",
+                    "helpText": null
+                  },
+                  {
+                    "id": "hmoLicence-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "A licence isn't required",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the property or portfolio, what you need managed and any current issues",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Full management for two buy-to-let flats",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a property manager near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Commercial property",
+          "helpText": null,
+          "next": {
+            "id": "commercial",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of commercial property is it?",
+            "options": [
+              {
+                "id": "commercial-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Office",
+                "helpText": null
+              },
+              {
+                "id": "commercial-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Retail",
+                "helpText": null
+              },
+              {
+                "id": "commercial-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Industrial or warehouse",
+                "helpText": null
+              },
+              {
+                "id": "commercial-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mixed-use",
+                "helpText": null
+              },
+              {
+                "id": "commercial-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Leisure or hospitality",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "commService",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What service do you need?",
+              "options": [
+                {
+                  "id": "commService-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full property management",
+                  "helpText": null
+                },
+                {
+                  "id": "commService-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Rent and service charge collection",
+                  "helpText": null
+                },
+                {
+                  "id": "commService-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Lease compliance and renewals",
+                  "helpText": null
+                },
+                {
+                  "id": "commService-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Maintenance coordination",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "commUnits",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How many properties or units?",
+                "options": [
+                  {
+                    "id": "commUnits-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1",
+                    "helpText": null
+                  },
+                  {
+                    "id": "commUnits-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–5",
+                    "helpText": null
+                  },
+                  {
+                    "id": "commUnits-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "6–20",
+                    "helpText": null
+                  },
+                  {
+                    "id": "commUnits-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 20",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the property or portfolio, what you need managed and any current issues",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Full management for two buy-to-let flats",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a property manager near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "A building or its facilities",
+          "helpText": null,
+          "next": {
+            "id": "fm",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What facilities services do you need?",
+            "options": [
+              {
+                "id": "fm-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Hard FM (building fabric, mechanical and electrical)",
+                "helpText": null
+              },
+              {
+                "id": "fm-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Soft FM (cleaning, security, reception)",
+                "helpText": null
+              },
+              {
+                "id": "fm-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Total facilities management",
+                "helpText": null
+              },
+              {
+                "id": "fm-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Statutory compliance management",
+                "helpText": null
+              },
+              {
+                "id": "fm-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "An on-site building manager",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "fmSize",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Roughly how big is the building?",
+              "options": [
+                {
+                  "id": "fmSize-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small (under 1,000 m²)",
+                  "helpText": null
+                },
+                {
+                  "id": "fmSize-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Medium (1,000–5,000 m²)",
+                  "helpText": null
+                },
+                {
+                  "id": "fmSize-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large (over 5,000 m²)",
+                  "helpText": null
+                },
+                {
+                  "id": "fmSize-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Several sites",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Describe the property or portfolio, what you need managed and any current issues",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Full management for two buy-to-let flats",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a property manager near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-6",
+          "type": "StandardChoiceOption",
+          "formLabel": "An estate or portfolio",
+          "helpText": null,
+          "next": {
+            "id": "estate",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What kind of estate is it?",
+            "options": [
+              {
+                "id": "estate-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Rural estate or farmland",
+                "helpText": null
+              },
+              {
+                "id": "estate-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Residential estate with estate charges",
+                "helpText": null
+              },
+              {
+                "id": "estate-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mixed property portfolio",
+                "helpText": null
+              },
+              {
+                "id": "estate-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Private house and grounds",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "estateService",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What do you need?",
+              "options": [
+                {
+                  "id": "estateService-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Full estate management",
+                  "helpText": null
+                },
+                {
+                  "id": "estateService-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Grounds and maintenance coordination",
+                  "helpText": null
+                },
+                {
+                  "id": "estateService-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Lettings and tenancies",
+                  "helpText": null
+                },
+                {
+                  "id": "estateService-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Estate charge administration",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Describe the property or portfolio, what you need managed and any current issues",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Full management for two buy-to-let flats",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a property manager near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 81,
+      "name": "Property Management",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "block-manager": "block",
+    "building-manager": "fm",
+    "commercial-property-manager": "commercial",
+    "estate-manager": "estate",
+    "facilities-manager": "fm",
+    "hmo-manager": "hmo",
+    "residential-property-manager": "resi"
+  }
+}

@@ -1,0 +1,983 @@
+{
+  "questionTree": {
+    "id": "1baffa4d-250a-52b9-aa3b-4fbc1226209e",
+    "name": "Restoration & Refurbishment",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What type of project is it?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Residential refurbishment",
+          "helpText": null,
+          "next": {
+            "id": "resi",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "Does the job involve changing the layout or structure?",
+            "helpText": "e.g. converting a garage or removing a wall to combine rooms",
+            "options": [
+              {
+                "id": "resi-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Yes",
+                "helpText": null,
+                "next": {
+                  "id": "2750",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "How extensive is your conversion job?",
+                  "options": [
+                    {
+                      "id": "8550",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Single room conversion",
+                      "helpText": "e.g. join 2 rooms together, install necessary utilities"
+                    },
+                    {
+                      "id": "8551",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Small garage / outbuilding conversion",
+                      "helpText": "e.g. convert small outbuilding to living space"
+                    },
+                    {
+                      "id": "8552",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Multiple rooms or large outbuilding",
+                      "helpText": "e.g. convert a large detached garage into a self sufficient flat"
+                    },
+                    {
+                      "id": "8553",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Whole property conversion",
+                      "helpText": "e.g. major conversion works to one or more property, including important structural changes"
+                    }
+                  ],
+                  "next": {
+                    "id": "2751",
+                    "type": "CheckboxQuestion",
+                    "required": true,
+                    "formLabel": "Select all the works that are required for your job:",
+                    "options": [
+                      {
+                        "id": "8554",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Electrics",
+                        "helpText": null
+                      },
+                      {
+                        "id": "8555",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Central heating",
+                        "helpText": null
+                      },
+                      {
+                        "id": "8556",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Plumbing",
+                        "helpText": null
+                      },
+                      {
+                        "id": "8557",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Painting & decorating",
+                        "helpText": null
+                      },
+                      {
+                        "id": "8558",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Windows & doors",
+                        "helpText": null
+                      },
+                      {
+                        "id": "8559",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flooring",
+                        "helpText": null
+                      },
+                      {
+                        "id": "8560",
+                        "type": "TextChoiceOption",
+                        "formLabel": "Other",
+                        "helpText": null,
+                        "placeholder": "Type of works"
+                      }
+                    ],
+                    "next": {
+                      "id": "WORK_FOR_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "Who is the work for?",
+                      "options": [
+                        {
+                          "id": "WORK_FOR_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Home",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Rental property I own or manage",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Business or commercial premises",
+                          "helpText": null
+                        },
+                        {
+                          "id": "WORK_FOR_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Development or construction site",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "URGENCY_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": true,
+                        "formLabel": "When do you need this done?",
+                        "options": [
+                          {
+                            "id": "URGENCY_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Emergency – as soon as possible",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 2 weeks",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Within 1–3 months",
+                            "helpText": null
+                          },
+                          {
+                            "id": "URGENCY_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Flexible – I'm planning ahead",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "BUDGET_QUESTION",
+                          "type": "SelectQuestion",
+                          "required": false,
+                          "formLabel": "What's your budget? (optional)",
+                          "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                          "options": [
+                            {
+                              "id": "BUDGET_QUESTION-1",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Under £500",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-2",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£500 – £2,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-3",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£2,000 – £10,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-4",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "£10,000 – £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-5",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Over £50,000",
+                              "helpText": null
+                            },
+                            {
+                              "id": "BUDGET_QUESTION-6",
+                              "type": "StandardChoiceOption",
+                              "formLabel": "Not sure yet",
+                              "helpText": null
+                            }
+                          ],
+                          "next": {
+                            "id": "DESCRIPTION_QUESTION",
+                            "type": "TextareaQuestion",
+                            "required": true,
+                            "formLabel": "Add a description to your job",
+                            "placeholder": "Describe the property, the rooms involved and the work you want done (layout changes, trades needed, finishes)",
+                            "minLength": 20,
+                            "maxLength": 10000,
+                            "next": {
+                              "id": "TITLE_QUESTION",
+                              "type": "TitleQuestion",
+                              "required": true,
+                              "formLabel": "Give your job a headline",
+                              "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                              "placeholder": "E.g. Full refurbishment of a three-bed terrace",
+                              "maxLength": 70,
+                              "next": {
+                                "id": "ATTACHMENT_QUESTION",
+                                "type": "AttachmentQuestion",
+                                "required": false,
+                                "formLabel": "Would you like to add any photos or plans?",
+                                "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                                "next": {
+                                  "id": "POSTCODE_QUESTION",
+                                  "type": "PostalCodeQuestion",
+                                  "required": true,
+                                  "formLabel": "Postcode for the job",
+                                  "helpText": "To find a refurbishment contractor near you we need to know where you are based."
+                                }
+                              },
+                              "minLength": 10
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "id": "resi-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "No",
+                "helpText": null,
+                "next": {
+                  "id": "2757",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What type of job is it?",
+                  "options": [
+                    {
+                      "id": "8571",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Small refurbishment",
+                      "helpText": "e.g. no more than one room needs refurbing"
+                    },
+                    {
+                      "id": "8572",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Large refurbishment",
+                      "helpText": "e.g. more than one room or multiple jobs throughout property"
+                    },
+                    {
+                      "id": "8573",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Full refurbishment",
+                      "helpText": "e.g. whole house needs refurbishing"
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Describe the property, the rooms involved and the work you want done (layout changes, trades needed, finishes)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Full refurbishment of a three-bed terrace",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a refurbishment contractor near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Commercial refurbishment",
+          "helpText": null,
+          "next": {
+            "id": "comm",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of premises is it?",
+            "options": [
+              {
+                "id": "comm-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Office",
+                "helpText": null
+              },
+              {
+                "id": "comm-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Shop or retail unit",
+                "helpText": null
+              },
+              {
+                "id": "comm-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Restaurant, bar or hotel",
+                "helpText": null
+              },
+              {
+                "id": "comm-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Industrial or warehouse",
+                "helpText": null
+              },
+              {
+                "id": "comm-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "School or healthcare building",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "commWorks",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "Which works are needed?",
+              "options": [
+                {
+                  "id": "commWorks-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Strip-out",
+                  "helpText": null
+                },
+                {
+                  "id": "commWorks-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Partitions and ceilings",
+                  "helpText": null
+                },
+                {
+                  "id": "commWorks-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Electrics and lighting",
+                  "helpText": null
+                },
+                {
+                  "id": "commWorks-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Heating, ventilation or air conditioning",
+                  "helpText": null
+                },
+                {
+                  "id": "commWorks-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Flooring",
+                  "helpText": null
+                },
+                {
+                  "id": "commWorks-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Decoration",
+                  "helpText": null
+                },
+                {
+                  "id": "commWorks-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Toilets or kitchen",
+                  "helpText": null
+                },
+                {
+                  "id": "commWorks-8",
+                  "type": "TextChoiceOption",
+                  "formLabel": "Other",
+                  "helpText": null,
+                  "placeholder": "What else?"
+                }
+              ],
+              "next": {
+                "id": "2758",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of job is it?",
+                "options": [
+                  {
+                    "id": "8574",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Small refurbishment",
+                    "helpText": "e.g. small project requiring a few days work"
+                  },
+                  {
+                    "id": "8575",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Large refurbishment",
+                    "helpText": "e.g. a large project that may take more than a week"
+                  },
+                  {
+                    "id": "8576",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Full refurbishment",
+                    "helpText": "e.g. a complex project or large space that requires full refurbishment"
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the property, the rooms involved and the work you want done (layout changes, trades needed, finishes)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Full refurbishment of a three-bed terrace",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a refurbishment contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Heritage or listed building restoration",
+          "helpText": null,
+          "next": {
+            "id": "heritage",
+            "type": "CheckboxQuestion",
+            "required": true,
+            "formLabel": "What needs restoring?",
+            "options": [
+              {
+                "id": "heritage-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Stonework or brickwork",
+                "helpText": null
+              },
+              {
+                "id": "heritage-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Timber frame",
+                "helpText": null
+              },
+              {
+                "id": "heritage-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Roof",
+                "helpText": null
+              },
+              {
+                "id": "heritage-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Windows and doors",
+                "helpText": null
+              },
+              {
+                "id": "heritage-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Plaster and render",
+                "helpText": null
+              },
+              {
+                "id": "heritage-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Interior features",
+                "helpText": null
+              },
+              {
+                "id": "heritage-7",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "What else?"
+              }
+            ],
+            "next": {
+              "id": "heritageListed",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Is the building listed?",
+              "options": [
+                {
+                  "id": "heritageListed-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Grade I",
+                  "helpText": null
+                },
+                {
+                  "id": "heritageListed-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Grade II*",
+                  "helpText": null
+                },
+                {
+                  "id": "heritageListed-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Grade II",
+                  "helpText": null
+                },
+                {
+                  "id": "heritageListed-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not listed, but in a conservation area",
+                  "helpText": null
+                },
+                {
+                  "id": "heritageListed-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not listed",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "consent",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Do you have listed building consent for the work?",
+                "options": [
+                  {
+                    "id": "consent-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "consent-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Applied for",
+                    "helpText": null
+                  },
+                  {
+                    "id": "consent-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not yet",
+                    "helpText": null
+                  },
+                  {
+                    "id": "consent-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Not needed",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe the property, the rooms involved and the work you want done (layout changes, trades needed, finishes)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Full refurbishment of a three-bed terrace",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a refurbishment contractor near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 86,
+      "name": "Restoration & Refurbishment",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "commercial-refurbishment-contractor": "comm",
+    "heritage-restoration-contractor": "heritage",
+    "refurbishment-contractor": "start",
+    "residential-refurbishment-contractor": "resi"
+  }
+}

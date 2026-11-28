@@ -1,0 +1,1350 @@
+{
+  "questionTree": {
+    "id": "69b891c3-6baa-5617-aa39-f18f0f77d9e2",
+    "name": "Outdoor Buildings",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What outdoor building do you need?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Garden office or studio",
+          "helpText": null,
+          "next": {
+            "id": "office",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What will the garden office be used for?",
+            "options": [
+              {
+                "id": "office-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Working from home",
+                "helpText": null
+              },
+              {
+                "id": "office-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Studio or workshop",
+                "helpText": null
+              },
+              {
+                "id": "office-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Gym",
+                "helpText": null
+              },
+              {
+                "id": "office-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Treatment room or business use",
+                "helpText": null
+              },
+              {
+                "id": "office-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Guest space",
+                "helpText": null
+              },
+              {
+                "id": "office-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "fitout",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "What does it need?",
+              "options": [
+                {
+                  "id": "fitout-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Insulation",
+                  "helpText": null
+                },
+                {
+                  "id": "fitout-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Electrics and lighting",
+                  "helpText": null
+                },
+                {
+                  "id": "fitout-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Heating",
+                  "helpText": null
+                },
+                {
+                  "id": "fitout-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Internet or data cable",
+                  "helpText": null
+                },
+                {
+                  "id": "fitout-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Water or toilet",
+                  "helpText": null
+                },
+                {
+                  "id": "fitout-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Decking or veranda",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "size",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly how big will it be?",
+                "options": [
+                  {
+                    "id": "size-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Small (up to 6 m²)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Medium (6–15 m²)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Large (15–30 m²)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Very large (over 30 m²)",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "base",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Is there a suitable base already?",
+                  "options": [
+                    {
+                      "id": "base-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, a level concrete or paved base",
+                      "helpText": null
+                    },
+                    {
+                      "id": "base-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, a base is needed",
+                      "helpText": null
+                    },
+                    {
+                      "id": "base-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include the size and style you want, where it will go, the ground conditions and whether you need power, insulation or a base",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Insulated garden office with power",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a garden building specialist near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Log cabin",
+          "helpText": null,
+          "next": {
+            "id": "cabin",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "cabin-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Supply and install a new cabin",
+                "helpText": null
+              },
+              {
+                "id": "cabin-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Install a cabin I've bought",
+                "helpText": null
+              },
+              {
+                "id": "cabin-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repair or refurbish an existing cabin",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "fitout",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "What does it need?",
+              "options": [
+                {
+                  "id": "fitout-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Insulation",
+                  "helpText": null
+                },
+                {
+                  "id": "fitout-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Electrics and lighting",
+                  "helpText": null
+                },
+                {
+                  "id": "fitout-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Heating",
+                  "helpText": null
+                },
+                {
+                  "id": "fitout-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Internet or data cable",
+                  "helpText": null
+                },
+                {
+                  "id": "fitout-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Water or toilet",
+                  "helpText": null
+                },
+                {
+                  "id": "fitout-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Decking or veranda",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "size",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly how big will it be?",
+                "options": [
+                  {
+                    "id": "size-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Small (up to 6 m²)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Medium (6–15 m²)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Large (15–30 m²)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Very large (over 30 m²)",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "base",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Is there a suitable base already?",
+                  "options": [
+                    {
+                      "id": "base-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, a level concrete or paved base",
+                      "helpText": null
+                    },
+                    {
+                      "id": "base-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, a base is needed",
+                      "helpText": null
+                    },
+                    {
+                      "id": "base-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include the size and style you want, where it will go, the ground conditions and whether you need power, insulation or a base",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Insulated garden office with power",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a garden building specialist near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Summer house",
+          "helpText": null,
+          "next": {
+            "id": "summer",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "summer-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Supply and install a new summer house",
+                "helpText": null
+              },
+              {
+                "id": "summer-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Install one I've bought",
+                "helpText": null
+              },
+              {
+                "id": "summer-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repair or refurbish an existing one",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "size",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Roughly how big will it be?",
+              "options": [
+                {
+                  "id": "size-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small (up to 6 m²)",
+                  "helpText": null
+                },
+                {
+                  "id": "size-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Medium (6–15 m²)",
+                  "helpText": null
+                },
+                {
+                  "id": "size-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large (15–30 m²)",
+                  "helpText": null
+                },
+                {
+                  "id": "size-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Very large (over 30 m²)",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "base",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Is there a suitable base already?",
+                "options": [
+                  {
+                    "id": "base-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, a level concrete or paved base",
+                    "helpText": null
+                  },
+                  {
+                    "id": "base-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No, a base is needed",
+                    "helpText": null
+                  },
+                  {
+                    "id": "base-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I don't know",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include the size and style you want, where it will go, the ground conditions and whether you need power, insulation or a base",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Insulated garden office with power",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a garden building specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Shed",
+          "helpText": null,
+          "next": {
+            "id": "shed",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "shed-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Build a new shed",
+                "helpText": null
+              },
+              {
+                "id": "shed-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Assemble a shed I've bought",
+                "helpText": null
+              },
+              {
+                "id": "shed-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repair or re-felt a shed",
+                "helpText": null
+              },
+              {
+                "id": "shed-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Remove an old shed",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "size",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Roughly how big will it be?",
+              "options": [
+                {
+                  "id": "size-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Small (up to 6 m²)",
+                  "helpText": null
+                },
+                {
+                  "id": "size-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Medium (6–15 m²)",
+                  "helpText": null
+                },
+                {
+                  "id": "size-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Large (15–30 m²)",
+                  "helpText": null
+                },
+                {
+                  "id": "size-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Very large (over 30 m²)",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "base",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Is there a suitable base already?",
+                "options": [
+                  {
+                    "id": "base-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Yes, a level concrete or paved base",
+                    "helpText": null
+                  },
+                  {
+                    "id": "base-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "No, a base is needed",
+                    "helpText": null
+                  },
+                  {
+                    "id": "base-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I don't know",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include the size and style you want, where it will go, the ground conditions and whether you need power, insulation or a base",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Insulated garden office with power",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a garden building specialist near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Other outbuilding",
+          "helpText": "Garage, workshop, gym, annexe, bin or bike store",
+          "next": {
+            "id": "outbuilding",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What kind of outbuilding?",
+            "options": [
+              {
+                "id": "outbuilding-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Detached garage",
+                "helpText": null
+              },
+              {
+                "id": "outbuilding-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Workshop",
+                "helpText": null
+              },
+              {
+                "id": "outbuilding-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Annexe or living space",
+                "helpText": null
+              },
+              {
+                "id": "outbuilding-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bin or bike store",
+                "helpText": null
+              },
+              {
+                "id": "outbuilding-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Stables or agricultural building",
+                "helpText": null
+              },
+              {
+                "id": "outbuilding-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "construction",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What construction do you have in mind?",
+              "options": [
+                {
+                  "id": "construction-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Timber frame",
+                  "helpText": null
+                },
+                {
+                  "id": "construction-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Brick or block",
+                  "helpText": null
+                },
+                {
+                  "id": "construction-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Steel frame",
+                  "helpText": null
+                },
+                {
+                  "id": "construction-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not decided yet",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "size",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Roughly how big will it be?",
+                "options": [
+                  {
+                    "id": "size-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Small (up to 6 m²)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Medium (6–15 m²)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Large (15–30 m²)",
+                    "helpText": null
+                  },
+                  {
+                    "id": "size-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Very large (over 30 m²)",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "base",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Is there a suitable base already?",
+                  "options": [
+                    {
+                      "id": "base-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Yes, a level concrete or paved base",
+                      "helpText": null
+                    },
+                    {
+                      "id": "base-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "No, a base is needed",
+                      "helpText": null
+                    },
+                    {
+                      "id": "base-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I don't know",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include the size and style you want, where it will go, the ground conditions and whether you need power, insulation or a base",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Insulated garden office with power",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a garden building specialist near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 72,
+      "name": "Outdoor Buildings",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "garden-office-builder": "office",
+    "log-cabin-installer": "cabin",
+    "outbuilding-contractor": "start",
+    "shed-builder": "shed",
+    "summer-house-installer": "summer"
+  }
+}

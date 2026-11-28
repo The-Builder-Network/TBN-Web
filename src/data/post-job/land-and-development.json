@@ -1,0 +1,1404 @@
+{
+  "questionTree": {
+    "id": "4d6df426-19e5-593d-a2ed-3b7e09110c8a",
+    "name": "Land & Development",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What help do you need with land or development?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Development strategy and viability",
+          "helpText": null,
+          "next": {
+            "id": "dev",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "dev-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Feasibility study",
+                "helpText": null
+              },
+              {
+                "id": "dev-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Development appraisal and viability",
+                "helpText": null
+              },
+              {
+                "id": "dev-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Project strategy and team appointment",
+                "helpText": null
+              },
+              {
+                "id": "dev-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Funding and finance support",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "site",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of land is it?",
+              "options": [
+                {
+                  "id": "site-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Garden or infill plot",
+                  "helpText": null
+                },
+                {
+                  "id": "site-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Brownfield site",
+                  "helpText": null
+                },
+                {
+                  "id": "site-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Greenfield or agricultural land",
+                  "helpText": null
+                },
+                {
+                  "id": "site-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Existing building for conversion",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "scale",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What scale of development is planned?",
+                "options": [
+                  {
+                    "id": "scale-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1 home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–9 homes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "10–50 homes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 50 homes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Commercial or mixed use",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "control",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What is your interest in the land?",
+                  "options": [
+                    {
+                      "id": "control-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I own it",
+                      "helpText": null
+                    },
+                    {
+                      "id": "control-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Under option or contract",
+                      "helpText": null
+                    },
+                    {
+                      "id": "control-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Looking to buy",
+                      "helpText": null
+                    },
+                    {
+                      "id": "control-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Acting for a landowner",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the consultant should know (site location and size, planning history, ownership, your goals, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Development appraisal for a 1-acre brownfield site",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a land and development consultant near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Finding or buying land",
+          "helpText": null,
+          "next": {
+            "id": "acq",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What are you looking for?",
+            "options": [
+              {
+                "id": "acq-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "A plot for a self-build",
+                "helpText": null
+              },
+              {
+                "id": "acq-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Sites for a small development",
+                "helpText": null
+              },
+              {
+                "id": "acq-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Larger strategic sites",
+                "helpText": null
+              },
+              {
+                "id": "acq-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Land with planning permission already granted",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "scale",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What scale of development is planned?",
+              "options": [
+                {
+                  "id": "scale-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1 home",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–9 homes",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "10–50 homes",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 50 homes",
+                  "helpText": null
+                },
+                {
+                  "id": "scale-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial or mixed use",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "control",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What is your interest in the land?",
+                "options": [
+                  {
+                    "id": "control-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "I own it",
+                    "helpText": null
+                  },
+                  {
+                    "id": "control-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Under option or contract",
+                    "helpText": null
+                  },
+                  {
+                    "id": "control-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Looking to buy",
+                    "helpText": null
+                  },
+                  {
+                    "id": "control-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Acting for a landowner",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include any details the consultant should know (site location and size, planning history, ownership, your goals, etc.)",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Development appraisal for a 1-acre brownfield site",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a land and development consultant near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Land appraisal",
+          "helpText": "Assessing a site's development potential or value",
+          "next": {
+            "id": "appr",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What appraisal do you need?",
+            "options": [
+              {
+                "id": "appr-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Development potential report",
+                "helpText": null
+              },
+              {
+                "id": "appr-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Residual land valuation",
+                "helpText": null
+              },
+              {
+                "id": "appr-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Highest and best use study",
+                "helpText": null
+              },
+              {
+                "id": "appr-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Due diligence before purchase",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "site",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of land is it?",
+              "options": [
+                {
+                  "id": "site-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Garden or infill plot",
+                  "helpText": null
+                },
+                {
+                  "id": "site-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Brownfield site",
+                  "helpText": null
+                },
+                {
+                  "id": "site-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Greenfield or agricultural land",
+                  "helpText": null
+                },
+                {
+                  "id": "site-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Existing building for conversion",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "scale",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What scale of development is planned?",
+                "options": [
+                  {
+                    "id": "scale-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1 home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–9 homes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "10–50 homes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 50 homes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Commercial or mixed use",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "control",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What is your interest in the land?",
+                  "options": [
+                    {
+                      "id": "control-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I own it",
+                      "helpText": null
+                    },
+                    {
+                      "id": "control-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Under option or contract",
+                      "helpText": null
+                    },
+                    {
+                      "id": "control-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Looking to buy",
+                      "helpText": null
+                    },
+                    {
+                      "id": "control-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Acting for a landowner",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the consultant should know (site location and size, planning history, ownership, your goals, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Development appraisal for a 1-acre brownfield site",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a land and development consultant near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Promoting land through planning",
+          "helpText": null,
+          "next": {
+            "id": "plan",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What's the planning position of the land?",
+            "options": [
+              {
+                "id": "plan-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "No planning history",
+                "helpText": null
+              },
+              {
+                "id": "plan-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Being promoted through the Local Plan",
+                "helpText": null
+              },
+              {
+                "id": "plan-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Pre-application stage",
+                "helpText": null
+              },
+              {
+                "id": "plan-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Application refused",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "site",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of land is it?",
+              "options": [
+                {
+                  "id": "site-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Garden or infill plot",
+                  "helpText": null
+                },
+                {
+                  "id": "site-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Brownfield site",
+                  "helpText": null
+                },
+                {
+                  "id": "site-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Greenfield or agricultural land",
+                  "helpText": null
+                },
+                {
+                  "id": "site-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Existing building for conversion",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "scale",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What scale of development is planned?",
+                "options": [
+                  {
+                    "id": "scale-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1 home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–9 homes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "10–50 homes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 50 homes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Commercial or mixed use",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "control",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What is your interest in the land?",
+                  "options": [
+                    {
+                      "id": "control-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I own it",
+                      "helpText": null
+                    },
+                    {
+                      "id": "control-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Under option or contract",
+                      "helpText": null
+                    },
+                    {
+                      "id": "control-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Looking to buy",
+                      "helpText": null
+                    },
+                    {
+                      "id": "control-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Acting for a landowner",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the consultant should know (site location and size, planning history, ownership, your goals, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Development appraisal for a 1-acre brownfield site",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a land and development consultant near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Advice on selling or option agreements",
+          "helpText": null,
+          "next": {
+            "id": "general",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need advice on?",
+            "options": [
+              {
+                "id": "general-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Selling land to a developer",
+                "helpText": null
+              },
+              {
+                "id": "general-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Option or promotion agreement",
+                "helpText": null
+              },
+              {
+                "id": "general-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Overage or uplift clauses",
+                "helpText": null
+              },
+              {
+                "id": "general-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Assembling land from several owners",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "site",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of land is it?",
+              "options": [
+                {
+                  "id": "site-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Garden or infill plot",
+                  "helpText": null
+                },
+                {
+                  "id": "site-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Brownfield site",
+                  "helpText": null
+                },
+                {
+                  "id": "site-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Greenfield or agricultural land",
+                  "helpText": null
+                },
+                {
+                  "id": "site-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Existing building for conversion",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "scale",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What scale of development is planned?",
+                "options": [
+                  {
+                    "id": "scale-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "1 home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2–9 homes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "10–50 homes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 50 homes",
+                    "helpText": null
+                  },
+                  {
+                    "id": "scale-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Commercial or mixed use",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "control",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What is your interest in the land?",
+                  "options": [
+                    {
+                      "id": "control-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "I own it",
+                      "helpText": null
+                    },
+                    {
+                      "id": "control-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Under option or contract",
+                      "helpText": null
+                    },
+                    {
+                      "id": "control-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Looking to buy",
+                      "helpText": null
+                    },
+                    {
+                      "id": "control-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Acting for a landowner",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include any details the consultant should know (site location and size, planning history, ownership, your goals, etc.)",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Development appraisal for a 1-acre brownfield site",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a land and development consultant near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 55,
+      "name": "Land & Development",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "development-consultant": "dev",
+    "land-acquisition-consultant": "acq",
+    "land-appraisal-consultant": "appr",
+    "land-consultant": "start",
+    "land-planning-consultant": "plan"
+  }
+}

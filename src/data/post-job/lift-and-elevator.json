@@ -1,0 +1,1435 @@
+{
+  "questionTree": {
+    "id": "266e2195-0c0d-54a3-a947-3944cab639d9",
+    "name": "Lift & Elevator",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What do you need help with?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "A new lift installed",
+          "helpText": null,
+          "next": {
+            "id": "install",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What type of lift do you need?",
+            "options": [
+              {
+                "id": "install-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Passenger lift",
+                "helpText": null
+              },
+              {
+                "id": "install-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Goods lift",
+                "helpText": null
+              },
+              {
+                "id": "install-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Service lift (dumbwaiter)",
+                "helpText": null
+              },
+              {
+                "id": "install-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Home lift",
+                "helpText": null
+              },
+              {
+                "id": "install-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Firefighting or evacuation lift",
+                "helpText": null
+              },
+              {
+                "id": "install-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "floors",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many floors does the lift serve?",
+              "options": [
+                {
+                  "id": "floors-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2",
+                  "helpText": null
+                },
+                {
+                  "id": "floors-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "3–4",
+                  "helpText": null
+                },
+                {
+                  "id": "floors-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "5–10",
+                  "helpText": null
+                },
+                {
+                  "id": "floors-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 10",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "building",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of building is it?",
+                "options": [
+                  {
+                    "id": "building-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "House or flat",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Block of flats",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Office",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Shop or retail unit",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Restaurant, pub or hotel",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Industrial or warehouse",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "School, healthcare or public building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-8",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include the type and make of lift or escalator if known, number of floors served, the fault or work needed and access arrangements",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Passenger lift repair in 4-storey office block",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a lift engineer near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "A lift repaired or modernised",
+          "helpText": null,
+          "next": {
+            "id": "repair",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What's the problem with the lift?",
+            "options": [
+              {
+                "id": "repair-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Lift is out of service",
+                "helpText": null
+              },
+              {
+                "id": "repair-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Doors not opening or closing properly",
+                "helpText": null
+              },
+              {
+                "id": "repair-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Lift not levelling with the floor",
+                "helpText": null
+              },
+              {
+                "id": "repair-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Noisy or jerky ride",
+                "helpText": null
+              },
+              {
+                "id": "repair-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Modernisation or upgrade (controls, doors, car interior)",
+                "helpText": null
+              },
+              {
+                "id": "repair-6",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "liftType",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of lift is it?",
+              "options": [
+                {
+                  "id": "liftType-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Passenger lift",
+                  "helpText": null
+                },
+                {
+                  "id": "liftType-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Goods lift",
+                  "helpText": null
+                },
+                {
+                  "id": "liftType-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Service lift (dumbwaiter)",
+                  "helpText": null
+                },
+                {
+                  "id": "liftType-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Platform or stair lift",
+                  "helpText": null
+                },
+                {
+                  "id": "liftType-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Not known",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "floors",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How many floors does the lift serve?",
+                "options": [
+                  {
+                    "id": "floors-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "3–4",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "5–10",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 10",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "building",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What type of building is it?",
+                  "options": [
+                    {
+                      "id": "building-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "House or flat",
+                      "helpText": null
+                    },
+                    {
+                      "id": "building-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Block of flats",
+                      "helpText": null
+                    },
+                    {
+                      "id": "building-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Office",
+                      "helpText": null
+                    },
+                    {
+                      "id": "building-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Shop or retail unit",
+                      "helpText": null
+                    },
+                    {
+                      "id": "building-5",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Restaurant, pub or hotel",
+                      "helpText": null
+                    },
+                    {
+                      "id": "building-6",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Industrial or warehouse",
+                      "helpText": null
+                    },
+                    {
+                      "id": "building-7",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "School, healthcare or public building",
+                      "helpText": null
+                    },
+                    {
+                      "id": "building-8",
+                      "type": "TextChoiceOption",
+                      "formLabel": "Other",
+                      "helpText": null,
+                      "placeholder": "Please specify..."
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include the type and make of lift or escalator if known, number of floors served, the fault or work needed and access arrangements",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Passenger lift repair in 4-storey office block",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a lift engineer near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Lift servicing or a maintenance contract",
+          "helpText": null,
+          "next": {
+            "id": "service",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What maintenance do you need?",
+            "options": [
+              {
+                "id": "service-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "One-off service",
+                "helpText": null
+              },
+              {
+                "id": "service-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ongoing maintenance contract",
+                "helpText": null
+              },
+              {
+                "id": "service-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "LOLER thorough examination",
+                "helpText": null
+              },
+              {
+                "id": "service-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Take over from another maintenance provider",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "liftCount",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many lifts or escalators are there?",
+              "options": [
+                {
+                  "id": "liftCount-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "1",
+                  "helpText": null
+                },
+                {
+                  "id": "liftCount-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2–3",
+                  "helpText": null
+                },
+                {
+                  "id": "liftCount-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "4–10",
+                  "helpText": null
+                },
+                {
+                  "id": "liftCount-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 10",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "floors",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "How many floors does the lift serve?",
+                "options": [
+                  {
+                    "id": "floors-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "2",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "3–4",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "5–10",
+                    "helpText": null
+                  },
+                  {
+                    "id": "floors-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "More than 10",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "building",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "What type of building is it?",
+                  "options": [
+                    {
+                      "id": "building-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "House or flat",
+                      "helpText": null
+                    },
+                    {
+                      "id": "building-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Block of flats",
+                      "helpText": null
+                    },
+                    {
+                      "id": "building-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Office",
+                      "helpText": null
+                    },
+                    {
+                      "id": "building-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Shop or retail unit",
+                      "helpText": null
+                    },
+                    {
+                      "id": "building-5",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Restaurant, pub or hotel",
+                      "helpText": null
+                    },
+                    {
+                      "id": "building-6",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Industrial or warehouse",
+                      "helpText": null
+                    },
+                    {
+                      "id": "building-7",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "School, healthcare or public building",
+                      "helpText": null
+                    },
+                    {
+                      "id": "building-8",
+                      "type": "TextChoiceOption",
+                      "formLabel": "Other",
+                      "helpText": null,
+                      "placeholder": "Please specify..."
+                    }
+                  ],
+                  "next": {
+                    "id": "WORK_FOR_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "Who is the work for?",
+                    "options": [
+                      {
+                        "id": "WORK_FOR_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Home",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Rental property I own or manage",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Business or commercial premises",
+                        "helpText": null
+                      },
+                      {
+                        "id": "WORK_FOR_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Development or construction site",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "URGENCY_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": true,
+                      "formLabel": "When do you need this done?",
+                      "options": [
+                        {
+                          "id": "URGENCY_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Emergency – as soon as possible",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 2 weeks",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Within 1–3 months",
+                          "helpText": null
+                        },
+                        {
+                          "id": "URGENCY_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Flexible – I'm planning ahead",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "BUDGET_QUESTION",
+                        "type": "SelectQuestion",
+                        "required": false,
+                        "formLabel": "What's your budget? (optional)",
+                        "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                        "options": [
+                          {
+                            "id": "BUDGET_QUESTION-1",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Under £500",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-2",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£500 – £2,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-3",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£2,000 – £10,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-4",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "£10,000 – £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-5",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Over £50,000",
+                            "helpText": null
+                          },
+                          {
+                            "id": "BUDGET_QUESTION-6",
+                            "type": "StandardChoiceOption",
+                            "formLabel": "Not sure yet",
+                            "helpText": null
+                          }
+                        ],
+                        "next": {
+                          "id": "DESCRIPTION_QUESTION",
+                          "type": "TextareaQuestion",
+                          "required": true,
+                          "formLabel": "Add a description to your job",
+                          "placeholder": "Include the type and make of lift or escalator if known, number of floors served, the fault or work needed and access arrangements",
+                          "minLength": 20,
+                          "maxLength": 10000,
+                          "next": {
+                            "id": "TITLE_QUESTION",
+                            "type": "TitleQuestion",
+                            "required": true,
+                            "formLabel": "Give your job a headline",
+                            "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                            "placeholder": "E.g. Passenger lift repair in 4-storey office block",
+                            "maxLength": 70,
+                            "next": {
+                              "id": "ATTACHMENT_QUESTION",
+                              "type": "AttachmentQuestion",
+                              "required": false,
+                              "formLabel": "Would you like to add any photos or plans?",
+                              "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                              "next": {
+                                "id": "POSTCODE_QUESTION",
+                                "type": "PostalCodeQuestion",
+                                "required": true,
+                                "formLabel": "Postcode for the job",
+                                "helpText": "To find a lift engineer near you we need to know where you are based."
+                              }
+                            },
+                            "minLength": 10
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "A platform or home lift",
+          "helpText": "Wheelchair platform lifts, through-floor and home lifts",
+          "next": {
+            "id": "platform",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "platform-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "New platform lift (indoor)",
+                "helpText": null
+              },
+              {
+                "id": "platform-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "New platform lift (outdoor or step lift)",
+                "helpText": null
+              },
+              {
+                "id": "platform-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Through-floor or home lift",
+                "helpText": null
+              },
+              {
+                "id": "platform-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repair or service of an existing platform lift",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "floors",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "How many floors does the lift serve?",
+              "options": [
+                {
+                  "id": "floors-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "2",
+                  "helpText": null
+                },
+                {
+                  "id": "floors-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "3–4",
+                  "helpText": null
+                },
+                {
+                  "id": "floors-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "5–10",
+                  "helpText": null
+                },
+                {
+                  "id": "floors-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "More than 10",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "building",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of building is it?",
+                "options": [
+                  {
+                    "id": "building-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "House or flat",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Block of flats",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Office",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Shop or retail unit",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Restaurant, pub or hotel",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Industrial or warehouse",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "School, healthcare or public building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "building-8",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Include the type and make of lift or escalator if known, number of floors served, the fault or work needed and access arrangements",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Passenger lift repair in 4-storey office block",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a lift engineer near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-5",
+          "type": "StandardChoiceOption",
+          "formLabel": "Escalator or moving walkway work",
+          "helpText": null,
+          "next": {
+            "id": "escalator",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What escalator work is needed?",
+            "options": [
+              {
+                "id": "escalator-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Repair or breakdown",
+                "helpText": null
+              },
+              {
+                "id": "escalator-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Servicing or maintenance contract",
+                "helpText": null
+              },
+              {
+                "id": "escalator-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Refurbishment or modernisation",
+                "helpText": null
+              },
+              {
+                "id": "escalator-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "New escalator or moving walkway",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "building",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "What type of building is it?",
+              "options": [
+                {
+                  "id": "building-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "House or flat",
+                  "helpText": null
+                },
+                {
+                  "id": "building-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Block of flats",
+                  "helpText": null
+                },
+                {
+                  "id": "building-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Office",
+                  "helpText": null
+                },
+                {
+                  "id": "building-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Shop or retail unit",
+                  "helpText": null
+                },
+                {
+                  "id": "building-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Restaurant, pub or hotel",
+                  "helpText": null
+                },
+                {
+                  "id": "building-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Industrial or warehouse",
+                  "helpText": null
+                },
+                {
+                  "id": "building-7",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "School, healthcare or public building",
+                  "helpText": null
+                },
+                {
+                  "id": "building-8",
+                  "type": "TextChoiceOption",
+                  "formLabel": "Other",
+                  "helpText": null,
+                  "placeholder": "Please specify..."
+                }
+              ],
+              "next": {
+                "id": "WORK_FOR_QUESTION",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "Who is the work for?",
+                "options": [
+                  {
+                    "id": "WORK_FOR_QUESTION-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Home",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Rental property I own or manage",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Business or commercial premises",
+                    "helpText": null
+                  },
+                  {
+                    "id": "WORK_FOR_QUESTION-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Development or construction site",
+                    "helpText": null
+                  }
+                ],
+                "next": {
+                  "id": "URGENCY_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "When do you need this done?",
+                  "options": [
+                    {
+                      "id": "URGENCY_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Emergency – as soon as possible",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 2 weeks",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Within 1–3 months",
+                      "helpText": null
+                    },
+                    {
+                      "id": "URGENCY_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Flexible – I'm planning ahead",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "BUDGET_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": false,
+                    "formLabel": "What's your budget? (optional)",
+                    "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                    "options": [
+                      {
+                        "id": "BUDGET_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Under £500",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£500 – £2,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£2,000 – £10,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "£10,000 – £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-5",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Over £50,000",
+                        "helpText": null
+                      },
+                      {
+                        "id": "BUDGET_QUESTION-6",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Not sure yet",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "DESCRIPTION_QUESTION",
+                      "type": "TextareaQuestion",
+                      "required": true,
+                      "formLabel": "Add a description to your job",
+                      "placeholder": "Include the type and make of lift or escalator if known, number of floors served, the fault or work needed and access arrangements",
+                      "minLength": 20,
+                      "maxLength": 10000,
+                      "next": {
+                        "id": "TITLE_QUESTION",
+                        "type": "TitleQuestion",
+                        "required": true,
+                        "formLabel": "Give your job a headline",
+                        "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                        "placeholder": "E.g. Passenger lift repair in 4-storey office block",
+                        "maxLength": 70,
+                        "next": {
+                          "id": "ATTACHMENT_QUESTION",
+                          "type": "AttachmentQuestion",
+                          "required": false,
+                          "formLabel": "Would you like to add any photos or plans?",
+                          "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                          "next": {
+                            "id": "POSTCODE_QUESTION",
+                            "type": "PostalCodeQuestion",
+                            "required": true,
+                            "formLabel": "Postcode for the job",
+                            "helpText": "To find a lift engineer near you we need to know where you are based."
+                          }
+                        },
+                        "minLength": 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 59,
+      "name": "Lift & Elevator",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "escalator-engineer": "escalator",
+    "lift-engineer": "start",
+    "lift-installer": "install",
+    "lift-maintenance-engineer": "service",
+    "platform-lift-engineer": "platform"
+  }
+}

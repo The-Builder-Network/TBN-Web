@@ -1,0 +1,1169 @@
+{
+  "questionTree": {
+    "id": "26e3c7fa-15b9-5349-ac88-b4b1d2108f77",
+    "name": "Pest Control",
+    "schema": {
+      "id": "start",
+      "type": "SelectQuestion",
+      "required": true,
+      "formLabel": "What pest problem do you have?",
+      "options": [
+        {
+          "id": "start-1",
+          "type": "StandardChoiceOption",
+          "formLabel": "Rats or mice",
+          "helpText": null,
+          "next": {
+            "id": "rodent",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "Which rodent is the problem?",
+            "options": [
+              {
+                "id": "rodent-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Rats",
+                "helpText": null
+              },
+              {
+                "id": "rodent-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Mice",
+                "helpText": null
+              },
+              {
+                "id": "rodent-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Not sure which",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "where",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "Where is the problem?",
+              "options": [
+                {
+                  "id": "where-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Kitchen",
+                  "helpText": null
+                },
+                {
+                  "id": "where-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Bedrooms or living areas",
+                  "helpText": null
+                },
+                {
+                  "id": "where-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Loft or roof space",
+                  "helpText": null
+                },
+                {
+                  "id": "where-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under floors or in walls",
+                  "helpText": null
+                },
+                {
+                  "id": "where-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Garden or outbuildings",
+                  "helpText": null
+                },
+                {
+                  "id": "where-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial premises",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "property",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "property-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat or apartment",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Office or commercial building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Industrial or warehouse unit",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-8",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe what you've seen or heard, where, for how long and any treatments already tried",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Mice in kitchen and loft",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a pest controller near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-2",
+          "type": "StandardChoiceOption",
+          "formLabel": "Insects",
+          "helpText": "Wasps, bed bugs, fleas, ants, cockroaches, moths",
+          "next": {
+            "id": "insect",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "Which insects?",
+            "options": [
+              {
+                "id": "insect-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Wasps or hornets",
+                "helpText": null
+              },
+              {
+                "id": "insect-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bed bugs",
+                "helpText": null
+              },
+              {
+                "id": "insect-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Fleas",
+                "helpText": null
+              },
+              {
+                "id": "insect-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Ants",
+                "helpText": null
+              },
+              {
+                "id": "insect-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Cockroaches",
+                "helpText": null
+              },
+              {
+                "id": "insect-6",
+                "type": "StandardChoiceOption",
+                "formLabel": "Moths or carpet beetles",
+                "helpText": null
+              },
+              {
+                "id": "insect-7",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "where",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "Where is the problem?",
+              "options": [
+                {
+                  "id": "where-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Kitchen",
+                  "helpText": null
+                },
+                {
+                  "id": "where-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Bedrooms or living areas",
+                  "helpText": null
+                },
+                {
+                  "id": "where-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Loft or roof space",
+                  "helpText": null
+                },
+                {
+                  "id": "where-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under floors or in walls",
+                  "helpText": null
+                },
+                {
+                  "id": "where-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Garden or outbuildings",
+                  "helpText": null
+                },
+                {
+                  "id": "where-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial premises",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "property",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "property-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat or apartment",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Office or commercial building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Industrial or warehouse unit",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-8",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe what you've seen or heard, where, for how long and any treatments already tried",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Mice in kitchen and loft",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a pest controller near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-3",
+          "type": "StandardChoiceOption",
+          "formLabel": "Birds",
+          "helpText": "Pigeons, gulls, nesting birds",
+          "next": {
+            "id": "bird",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "What do you need?",
+            "options": [
+              {
+                "id": "bird-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Bird proofing (spikes, netting)",
+                "helpText": null
+              },
+              {
+                "id": "bird-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Remove nesting birds",
+                "helpText": null
+              },
+              {
+                "id": "bird-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Clean up droppings",
+                "helpText": null
+              },
+              {
+                "id": "bird-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Solar panel bird proofing",
+                "helpText": null
+              },
+              {
+                "id": "bird-5",
+                "type": "StandardChoiceOption",
+                "formLabel": "Deterrents for a commercial site",
+                "helpText": null
+              }
+            ],
+            "next": {
+              "id": "birdWhere",
+              "type": "SelectQuestion",
+              "required": true,
+              "formLabel": "Where are the birds?",
+              "options": [
+                {
+                  "id": "birdWhere-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Roof or chimney",
+                  "helpText": null
+                },
+                {
+                  "id": "birdWhere-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under solar panels",
+                  "helpText": null
+                },
+                {
+                  "id": "birdWhere-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Loft or eaves",
+                  "helpText": null
+                },
+                {
+                  "id": "birdWhere-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Balconies",
+                  "helpText": null
+                },
+                {
+                  "id": "birdWhere-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial building or yard",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "property",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "property-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat or apartment",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Office or commercial building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Industrial or warehouse unit",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-8",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe what you've seen or heard, where, for how long and any treatments already tried",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Mice in kitchen and loft",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a pest controller near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "start-4",
+          "type": "StandardChoiceOption",
+          "formLabel": "Other pest or wildlife",
+          "helpText": "Squirrels, moles, foxes",
+          "next": {
+            "id": "other",
+            "type": "SelectQuestion",
+            "required": true,
+            "formLabel": "Which pest?",
+            "options": [
+              {
+                "id": "other-1",
+                "type": "StandardChoiceOption",
+                "formLabel": "Grey squirrels",
+                "helpText": null
+              },
+              {
+                "id": "other-2",
+                "type": "StandardChoiceOption",
+                "formLabel": "Moles",
+                "helpText": null
+              },
+              {
+                "id": "other-3",
+                "type": "StandardChoiceOption",
+                "formLabel": "Foxes",
+                "helpText": null
+              },
+              {
+                "id": "other-4",
+                "type": "StandardChoiceOption",
+                "formLabel": "Rabbits",
+                "helpText": null
+              },
+              {
+                "id": "other-5",
+                "type": "TextChoiceOption",
+                "formLabel": "Other",
+                "helpText": null,
+                "placeholder": "Please specify..."
+              }
+            ],
+            "next": {
+              "id": "where",
+              "type": "CheckboxQuestion",
+              "required": true,
+              "formLabel": "Where is the problem?",
+              "options": [
+                {
+                  "id": "where-1",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Kitchen",
+                  "helpText": null
+                },
+                {
+                  "id": "where-2",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Bedrooms or living areas",
+                  "helpText": null
+                },
+                {
+                  "id": "where-3",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Loft or roof space",
+                  "helpText": null
+                },
+                {
+                  "id": "where-4",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Under floors or in walls",
+                  "helpText": null
+                },
+                {
+                  "id": "where-5",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Garden or outbuildings",
+                  "helpText": null
+                },
+                {
+                  "id": "where-6",
+                  "type": "StandardChoiceOption",
+                  "formLabel": "Commercial premises",
+                  "helpText": null
+                }
+              ],
+              "next": {
+                "id": "property",
+                "type": "SelectQuestion",
+                "required": true,
+                "formLabel": "What type of property is it?",
+                "options": [
+                  {
+                    "id": "property-1",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Flat or apartment",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-2",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Terraced house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-3",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Semi-detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-4",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Detached house",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-5",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Bungalow",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-6",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Office or commercial building",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-7",
+                    "type": "StandardChoiceOption",
+                    "formLabel": "Industrial or warehouse unit",
+                    "helpText": null
+                  },
+                  {
+                    "id": "property-8",
+                    "type": "TextChoiceOption",
+                    "formLabel": "Other",
+                    "helpText": null,
+                    "placeholder": "Please specify..."
+                  }
+                ],
+                "next": {
+                  "id": "WORK_FOR_QUESTION",
+                  "type": "SelectQuestion",
+                  "required": true,
+                  "formLabel": "Who is the work for?",
+                  "options": [
+                    {
+                      "id": "WORK_FOR_QUESTION-1",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Home",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-2",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Rental property I own or manage",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-3",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Business or commercial premises",
+                      "helpText": null
+                    },
+                    {
+                      "id": "WORK_FOR_QUESTION-4",
+                      "type": "StandardChoiceOption",
+                      "formLabel": "Development or construction site",
+                      "helpText": null
+                    }
+                  ],
+                  "next": {
+                    "id": "URGENCY_QUESTION",
+                    "type": "SelectQuestion",
+                    "required": true,
+                    "formLabel": "When do you need this done?",
+                    "options": [
+                      {
+                        "id": "URGENCY_QUESTION-1",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Emergency – as soon as possible",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-2",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 2 weeks",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-3",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Within 1–3 months",
+                        "helpText": null
+                      },
+                      {
+                        "id": "URGENCY_QUESTION-4",
+                        "type": "StandardChoiceOption",
+                        "formLabel": "Flexible – I'm planning ahead",
+                        "helpText": null
+                      }
+                    ],
+                    "next": {
+                      "id": "BUDGET_QUESTION",
+                      "type": "SelectQuestion",
+                      "required": false,
+                      "formLabel": "What's your budget? (optional)",
+                      "helpText": "A rough budget helps tradespeople judge the scale of the job. You can skip this question.",
+                      "options": [
+                        {
+                          "id": "BUDGET_QUESTION-1",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Under £500",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-2",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£500 – £2,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-3",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£2,000 – £10,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-4",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "£10,000 – £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-5",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Over £50,000",
+                          "helpText": null
+                        },
+                        {
+                          "id": "BUDGET_QUESTION-6",
+                          "type": "StandardChoiceOption",
+                          "formLabel": "Not sure yet",
+                          "helpText": null
+                        }
+                      ],
+                      "next": {
+                        "id": "DESCRIPTION_QUESTION",
+                        "type": "TextareaQuestion",
+                        "required": true,
+                        "formLabel": "Add a description to your job",
+                        "placeholder": "Describe what you've seen or heard, where, for how long and any treatments already tried",
+                        "minLength": 20,
+                        "maxLength": 10000,
+                        "next": {
+                          "id": "TITLE_QUESTION",
+                          "type": "TitleQuestion",
+                          "required": true,
+                          "formLabel": "Give your job a headline",
+                          "helpText": "More tradespeople express interest in jobs that have a descriptive name.",
+                          "placeholder": "E.g. Mice in kitchen and loft",
+                          "maxLength": 70,
+                          "next": {
+                            "id": "ATTACHMENT_QUESTION",
+                            "type": "AttachmentQuestion",
+                            "required": false,
+                            "formLabel": "Would you like to add any photos or plans?",
+                            "helpText": "Photos give tradespeople more context and details to understand the job and provide a more accurate quote.",
+                            "next": {
+                              "id": "POSTCODE_QUESTION",
+                              "type": "PostalCodeQuestion",
+                              "required": true,
+                              "formLabel": "Postcode for the job",
+                              "helpText": "To find a pest controller near you we need to know where you are based."
+                            }
+                          },
+                          "minLength": 10
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jobFunnel": {
+      "id": 75,
+      "name": "Pest Control",
+      "type": "SERVICE"
+    }
+  },
+  "tradeEntry": {
+    "bird-control-specialist": "bird",
+    "insect-control-specialist": "insect",
+    "pest-controller": "start",
+    "rodent-control-specialist": "rodent"
+  }
+}
