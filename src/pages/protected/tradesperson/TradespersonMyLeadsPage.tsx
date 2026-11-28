@@ -22,7 +22,7 @@ import {
 } from "lucide-react";
 import { useLeads, useLeadSummary } from "@/api/leads";
 import { useMyProfile, useRefreshLeads } from "@/api/users";
-import { services } from "@/constants/services";
+import { services } from "@/lib/taxonomy";
 import type { LeadStatus, LeadSummary, LeadTab } from "@/api/types";
 
 const TABS: { id: LeadTab; label: string }[] = [

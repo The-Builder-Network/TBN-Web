@@ -4,7 +4,7 @@ import { Helmet } from "react-helmet-async";
 import JobServiceSelector from "@/components/post-job/JobServiceSelector";
 import JobFunnel from "@/components/post-job/JobFunnel";
 import { loadQuestionTree } from "@/helpers/QuestionTreeHelper";
-import { services } from "@/constants/services";
+import { services } from "@/lib/taxonomy";
 import type { QuestionNode } from "@/types/post-job";
 import { useAuth } from "@/hooks/useAuth";
 import { toast } from "@/hooks/use-toast";

@@ -15,7 +15,7 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import { cn } from "@/lib/utils";
-import { services } from "@/constants/services";
+import { services } from "@/lib/taxonomy";
 
 interface JobServiceComboboxProps {
   value: string;

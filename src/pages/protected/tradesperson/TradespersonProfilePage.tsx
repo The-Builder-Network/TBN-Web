@@ -89,7 +89,7 @@ import { useToast } from "@/hooks/use-toast";
 import { ReviewCard } from "@/components/shared/ReviewCard";
 import { PurchaseCreditsModal } from "@/components/payments/PurchaseCreditsModal";
 import { computeProfileCompletion } from "@/hooks/useProfileCompletion";
-import { services as SERVICE_LIST } from "@/constants/services";
+import { services as SERVICE_LIST } from "@/lib/taxonomy";
 
 // ── Constants ──────────────────────────────────────────────────
 
