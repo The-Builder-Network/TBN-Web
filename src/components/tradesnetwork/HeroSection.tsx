@@ -15,7 +15,7 @@ const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const TradespersonHero = () => {
   const { isAuthenticated, logout } = useAuth();
-  const [selectedTrade, setSelectedTrade] = useState("");
+  const [selectedService, setSelectedService] = useState("");
   const [postcode, setPostcode] = useState("");
   const [postcodeValid, setPostcodeValid] = useState(false);
   const [email, setEmail] = useState("");
@@ -56,7 +56,7 @@ const TradespersonHero = () => {
   }, [email]);
 
   const canSubmit =
-    !!selectedTrade &&
+    !!selectedService &&
     postcodeValid &&
     emailValid &&
     !isCheckingEmail &&
@@ -96,13 +96,13 @@ const TradespersonHero = () => {
                 <div className="flex flex-col sm:flex-row items-stretch sm:items-start justify-between gap-3">
                   <div className="flex-1">
                     <Label className="text-sm font-medium mb-1.5 block">
-                      Your main trade{" "}
+                      Your service{" "}
                       <span className="text-destructive">*</span>
                     </Label>
                     <JobServiceCombobox
-                      value={selectedTrade}
-                      onChange={setSelectedTrade}
-                      placeholder="Select your trade"
+                      value={selectedService}
+                      onChange={setSelectedService}
+                      placeholder="Select your service"
                       triggerClassName="h-12 text-base"
                     />
                   </div>
@@ -194,7 +194,7 @@ const TradespersonHero = () => {
         onOpenChange={setSignupModalOpen}
         email={email}
         postcode={postcode}
-        trade={selectedTrade}
+        serviceSlug={selectedService}
       />
     </>
   );

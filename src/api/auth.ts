@@ -34,6 +34,8 @@ export interface RegisterPayload {
   name: string;
   role: "HOMEOWNER" | "TRADESPERSON";
   phone?: string;
+  /** TRADESPERSON only: the trades they offer. */
+  tradeSlugs?: string[];
   marketingOptIn?: boolean;
 }
 
