@@ -48,6 +48,8 @@ export interface QuestionTree {
       type: string;
     };
   };
+  /** v2: trade slug → id of the node the funnel starts at for that trade */
+  tradeEntry?: Record<string, string>;
 }
 
 // ── Answer types ──

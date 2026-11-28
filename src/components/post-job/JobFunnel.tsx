@@ -17,19 +17,20 @@ import FunnelAccountStep from "./FunnelAccountStep";
 import { useAuth } from "@/hooks/useAuth";
 import { useCreateJob } from "@/api/jobs";
 import { useToast } from "@/hooks/use-toast";
+import { Button } from "@/components/ui/button";
+import TradeServiceLabel from "@/components/taxonomy/TradeServiceLabel";
+import { article, getTrade } from "@/lib/taxonomy";
 
 // Internal steps injected after the question tree finishes
 type AuthStep = "questions" | "email" | "account" | "submitting";
 
 interface JobFunnelProps {
-  /** Root schema node of the loaded question tree */
+  /** First question for the trade (its service tree's tradeEntry node) */
   rootNode: QuestionNode;
-  /** Display name for the service (used in heading) */
-  serviceName: string;
-  /** Service slug — passed to the create-job API */
-  serviceSlug: string;
-  /** Called when the user clicks Back on the very first question */
-  onBackToServices: () => void;
+  /** Trade slug — sent to the create-job API (the server derives the service) */
+  tradeSlug: string;
+  /** "Change trade", or Back on the very first question */
+  onChangeTrade: () => void;
   /** Pre-filled postcode from URL query param */
   initialPostcode?: string;
   /** Tradesperson username to invite ("Request a quote" from a profile) */
@@ -45,9 +46,8 @@ interface JobFunnelProps {
  */
 const JobFunnel = ({
   rootNode,
-  serviceName,
-  serviceSlug,
-  onBackToServices,
+  tradeSlug,
+  onChangeTrade,
   initialPostcode = "",
   inviteUsername,
 }: JobFunnelProps) => {
@@ -55,6 +55,7 @@ const JobFunnel = ({
   const navigate = useNavigate();
   const { toast } = useToast();
   const createJobMutation = useCreateJob();
+  const tradeName = getTrade(tradeSlug)?.name ?? "";
 
   const [currentNode, setCurrentNode] = useState<QuestionNode>(rootNode);
   const [history, setHistory] = useState<HistoryEntry[]>([]);
@@ -113,9 +114,9 @@ const JobFunnel = ({
   // ── Submit job to API ──
   const submitJob = useCallback(
     (collectedAnswers: Answers) => {
-      const job = buildJob(rootNode, collectedAnswers, resolveNext, serviceName);
+      const job = buildJob(rootNode, collectedAnswers, resolveNext, tradeName);
       createJobMutation.mutate(
-        { ...job, serviceSlug, inviteUsername },
+        { ...job, tradeSlug, inviteUsername },
         {
           onSuccess: (created) => {
             navigate(`/homeowner/my-jobs/${created.jobNumber}`);
@@ -131,7 +132,7 @@ const JobFunnel = ({
         },
       );
     },
-    [rootNode, resolveNext, serviceSlug, serviceName, inviteUsername, createJobMutation, navigate, toast],
+    [rootNode, resolveNext, tradeSlug, tradeName, inviteUsername, createJobMutation, navigate, toast],
   );
 
   // ── Question tree advance ──
@@ -162,13 +163,13 @@ const JobFunnel = ({
 
   const handleBack = useCallback(() => {
     if (history.length === 0) {
-      onBackToServices();
+      onChangeTrade();
       return;
     }
     const prev = history[history.length - 1];
     setHistory((h) => h.slice(0, -1));
     setCurrentNode(prev.node);
-  }, [history, onBackToServices]);
+  }, [history, onChangeTrade]);
 
   // ── Email step handlers ──
   const handleEmailNext = (email: string, existingUser: boolean) => {
@@ -193,7 +194,7 @@ const JobFunnel = ({
   };
 
   // ── Determine heading — always the job title ──
-  const heading = `Post a ${serviceName} job`;
+  const heading = tradeName ? `Post ${article(tradeName)} ${tradeName} job` : "Post a job";
 
   // ── Submitting overlay ──
   if (authStep === "submitting") {
@@ -212,6 +213,18 @@ const JobFunnel = ({
     <div>
       <div className="mb-8 space-y-2">
         <h1 className="text-3xl font-bold tracking-tight">{heading}</h1>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <TradeServiceLabel tradeSlug={tradeSlug} />
+          <Button
+            type="button"
+            variant="link"
+            size="sm"
+            className="h-auto p-0"
+            onClick={onChangeTrade}
+          >
+            Change trade
+          </Button>
+        </div>
         <div className="space-y-3">
           <div className="flex items-center justify-end text-sm">
             <span className="font-medium">{Math.round(progress)}%</span>
@@ -222,7 +235,6 @@ const JobFunnel = ({
 
       {authStep === "email" && (
         <FunnelEmailStep
-          serviceName={serviceName}
           onNext={handleEmailNext}
           onLoginSuccess={handleLoginSuccess}
           onBack={() => setAuthStep("questions")}
@@ -303,8 +315,8 @@ function buildJob(
   root: QuestionNode,
   answers: Answers,
   next: (node: QuestionNode, answer: AnswerValue) => QuestionNode | null,
-  serviceName: string,
-): Omit<CreateJobData, "serviceSlug"> {
+  tradeName: string,
+): Omit<CreateJobData, "tradeSlug"> {
   let title = "";
   let postcode = "";
   const descriptions: string[] = [];
@@ -341,7 +353,7 @@ function buildJob(
     node = next(node, answer);
   }
 
-  title = (title || `${serviceName} job`).slice(0, 100);
+  title = (title || `${tradeName} job`).slice(0, 100);
   return {
     title,
     description: (descriptions.join("\n\n") || title).slice(0, 5000),

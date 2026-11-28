@@ -2,92 +2,71 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Progress } from "@/components/ui/progress";
-import JobServiceCombobox from "@/components/shared/JobServiceCombobox";
+import TradeCombobox from "@/components/taxonomy/TradeCombobox";
+import { getService } from "@/lib/taxonomy";
 
-interface JobServiceSelectorProps {
-  onSelect: (slug: string) => void;
-  title?: string;
-  showProgress?: boolean;
-  showDescription?: boolean;
-  showButton?: boolean;
-  buttonText?: string;
-  selectedService?: string;
-  onServiceChange?: (slug: string) => void;
-  label?: string;
-  placeholder?: string;
+interface JobTradeSelectorProps {
+  onSelect: (tradeSlug: string) => void;
+  /** Only offer trades in this service (legacy ?service= links) */
+  serviceSlug?: string;
 }
 
-const JobServiceSelector = ({
-  onSelect,
-  title = "Post a job",
-  showProgress = true,
-  showDescription = true,
-  showButton = true,
-  buttonText = "Next",
-  selectedService,
-  onServiceChange,
-  label = "What would you like to have done?",
-  placeholder = "Select a service...",
-}: JobServiceSelectorProps) => {
-  const [internalSelected, setInternalSelected] = useState("");
-
-  const selected =
-    selectedService !== undefined ? selectedService : internalSelected;
-
-  const handleServiceChange = (slug: string) => {
-    setInternalSelected(slug);
-    onServiceChange?.(slug);
-  };
+/** Step 1 of posting a job: pick the trade. */
+const JobTradeSelector = ({ onSelect, serviceSlug }: JobTradeSelectorProps) => {
+  const [selected, setSelected] = useState("");
+  const [filtered, setFiltered] = useState(true);
+  const service = filtered ? getService(serviceSlug) : undefined;
 
   return (
     <div>
-      {title && (
-        <div className="mb-8 space-y-2">
-          <h1 className="text-3xl font-bold tracking-tight">{title}</h1>
-          {showProgress && (
-            <div className="space-y-2">
-              <div className="flex items-center justify-end text-xs">
-                <span className="font-medium">0% complete</span>
-              </div>
-              <Progress value={0} className="h-2" />
-            </div>
-          )}
+      <div className="mb-8 space-y-2">
+        <h1 className="text-3xl font-bold tracking-tight">Post a job</h1>
+        <div className="space-y-2">
+          <div className="flex items-center justify-end text-xs">
+            <span className="font-medium">0% complete</span>
+          </div>
+          <Progress value={0} className="h-2" />
         </div>
-      )}
+      </div>
 
       <div className="space-y-6 animate-in fade-in slide-in-from-bottom-4 duration-500">
-        {showDescription && (
-          <div className="space-y-2">
-            <p className="text-muted-foreground">
-              Get responses from screened and reviewed tradespeople near you
-            </p>
-          </div>
-        )}
+        <p className="text-muted-foreground">
+          Get responses from screened and reviewed tradespeople near you
+        </p>
 
         <div className="space-y-4">
-          <Label className="text-md font-medium">
-            {label} <span className="text-red-500">*</span>
+          <Label htmlFor="post-job-trade" className="text-md font-medium">
+            {service ? `Which ${service.name} trade do you need?` : "What trade do you need?"}{" "}
+            <span className="text-red-500">*</span>
           </Label>
-          <JobServiceCombobox
+          <TradeCombobox
+            id="post-job-trade"
             value={selected}
-            onChange={handleServiceChange}
-            placeholder={placeholder}
+            onChange={setSelected}
+            serviceSlug={service?.slug}
           />
+          {service && (
+            <button
+              type="button"
+              className="text-sm text-primary hover:underline"
+              onClick={() => setFiltered(false)}
+            >
+              Search all trades instead
+            </button>
+          )}
         </div>
 
-        {showButton && (
-          <Button
-            size="lg"
-            className="w-full"
-            onClick={() => onSelect(selected)}
-            disabled={!selected}
-          >
-            {buttonText}
-          </Button>
-        )}
+        <Button
+          size="lg"
+          className="w-full"
+          onClick={() => onSelect(selected)}
+          disabled={!selected}
+        >
+          Next
+        </Button>
       </div>
     </div>
   );
 };
 
-export default JobServiceSelector;
+export default JobTradeSelector;

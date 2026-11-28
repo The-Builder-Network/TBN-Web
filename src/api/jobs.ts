@@ -13,8 +13,8 @@ import type {
 export interface CreateJobData {
   title: string;
   description: string;
-  serviceSlug: string;
-  tradeSlug?: string;
+  /** Required; the server derives the service from it. */
+  tradeSlug: string;
   postcode: string;
   answers?: JobAnswer[];
   attachments?: File[];
@@ -36,8 +36,7 @@ export async function createJob(
   const formData = new FormData();
   formData.append("title", data.title);
   formData.append("description", data.description);
-  formData.append("serviceSlug", data.serviceSlug);
-  if (data.tradeSlug) formData.append("tradeSlug", data.tradeSlug);
+  formData.append("tradeSlug", data.tradeSlug);
   formData.append("postcode", data.postcode);
   if (data.answers?.length) {
     formData.append("answers", JSON.stringify(data.answers));
@@ -165,7 +164,13 @@ export const useRemoveJobAttachment = (jobId: string) =>
 
 /** Invite a tradesperson to an existing open job. */
 export async function inviteToJob(jobId: string, username: string) {
-  const res = await api.post<{ leadId: string; alreadyInvited: boolean; alreadyResponded?: boolean }>(
+  const res = await api.post<{
+    leadId: string;
+    alreadyInvited: boolean;
+    alreadyResponded?: boolean;
+    /** False when the tradesperson doesn't list the job's trade (still sent, D24). */
+    tradeMatch: boolean;
+  }>(
     `/jobs/${jobId}/invites`,
     { username },
   );

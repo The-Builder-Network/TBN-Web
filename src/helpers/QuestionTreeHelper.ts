@@ -1,4 +1,4 @@
-import type { QuestionTree } from "@/types/post-job";
+import type { QuestionNode, QuestionTree } from "@/types/post-job";
 
 /**
  * Eagerly import every JSON file from `src/data/post-job/`
@@ -32,3 +32,26 @@ export function loadQuestionTree(slug: string): QuestionTree | undefined {
 
 /** All available category slugs (derived from the JSON filenames). */
 export const availableSlugs = Object.keys(treeBySlug);
+
+/** Depth-first search for a node by id (shared nodes repeat; any copy is identical). */
+function findNode(node: QuestionNode | undefined, id: string): QuestionNode | undefined {
+  if (!node) return undefined;
+  if (node.id === id) return node;
+  for (const child of [...(node.options ?? []).map((o) => o.next), node.next]) {
+    const hit = findNode(child, id);
+    if (hit) return hit;
+  }
+  return undefined;
+}
+
+/** First question for a trade: its service tree's `tradeEntry` node (or the tree root). */
+export function loadTradeEntry(
+  serviceSlug: string,
+  tradeSlug: string,
+): QuestionNode | undefined {
+  const tree = treeBySlug[serviceSlug];
+  if (!tree) return undefined;
+  const entryId = tree.tradeEntry?.[tradeSlug];
+  const schema = tree.questionTree.schema;
+  return entryId ? findNode(schema, entryId) : schema;
+}

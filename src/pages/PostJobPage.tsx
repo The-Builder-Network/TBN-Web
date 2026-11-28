@@ -1,24 +1,31 @@
-import { useState, useEffect, useCallback } from "react";
+import { useEffect, useMemo, useCallback } from "react";
 import { useSearchParams, useNavigate } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import JobServiceSelector from "@/components/post-job/JobServiceSelector";
+import JobTradeSelector from "@/components/post-job/JobTradeSelector";
 import JobFunnel from "@/components/post-job/JobFunnel";
-import { loadQuestionTree } from "@/helpers/QuestionTreeHelper";
-import { services } from "@/lib/taxonomy";
-import type { QuestionNode } from "@/types/post-job";
+import { loadTradeEntry } from "@/helpers/QuestionTreeHelper";
+import { article, getService, getTrade, legacyService, legacyTrade } from "@/lib/taxonomy";
 import { useAuth } from "@/hooks/useAuth";
 import { toast } from "@/hooks/use-toast";
 
 const PostJob = () => {
   const [searchParams, setSearchParams] = useSearchParams();
-  const [selectedSlug, setSelectedSlug] = useState<string | null>(null);
-  const [rootNode, setRootNode] = useState<QuestionNode | null>(null);
-  const [serviceName, setServiceName] = useState("");
-  const [initialPostcode, setInitialPostcode] = useState("");
   const navigate = useNavigate();
   const { isTradesperson } = useAuth();
   // ?invite=<username>: "Request a quote" from a tradesperson's profile.
   const invite = searchParams.get("invite") ?? undefined;
+  const initialPostcode = (searchParams.get("postcode") ?? "").toUpperCase();
+
+  // ?trade= (v2 or legacy v1 slug) → the trade; ?service= (v2 or v1) → filter step 1.
+  const tradeParam = searchParams.get("trade");
+  const trade = getTrade(tradeParam) ?? legacyTrade(tradeParam);
+  const serviceParam = searchParams.get("service");
+  const service = getService(serviceParam) ?? legacyService(serviceParam);
+
+  const rootNode = useMemo(
+    () => (trade ? loadTradeEntry(trade.serviceSlug, trade.slug) : undefined),
+    [trade],
+  );
 
   // Block tradesperson from accessing this page
   useEffect(() => {
@@ -33,63 +40,34 @@ const PostJob = () => {
     }
   }, [isTradesperson, navigate]);
 
-  // Handle URL ?service=slug and ?postcode= params on mount
-  useEffect(() => {
-    const slugParam = searchParams.get("service");
-    const postcodeParam = searchParams.get("postcode");
-
-    if (postcodeParam) {
-      setInitialPostcode(postcodeParam.toUpperCase());
-    }
-
-    if (slugParam) {
-      const tree = loadQuestionTree(slugParam);
-      if (tree) {
-        const name =
-          services.find((s) => s.slug === slugParam)?.name ??
-          tree.questionTree.name;
-        setSelectedSlug(slugParam);
-        setRootNode(tree.questionTree.schema);
-        setServiceName(name);
-      } else {
-        // Invalid slug — strip from URL
-        setSearchParams((prev) => {
-          const next = new URLSearchParams(prev);
-          next.delete("service");
-          return next;
-        });
-      }
-    }
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
-
-  const selectService = useCallback(
-    (slug: string) => {
-      const tree = loadQuestionTree(slug);
-      if (!tree) return;
-
-      setSelectedSlug(slug);
-      setRootNode(tree.questionTree.schema);
-      setServiceName(
-        services.find((s) => s.slug === slug)?.name ?? tree.questionTree.name,
-      );
-
-      // Persist slug in URL (keep postcode if present)
+  /** Sets (or clears) the trade in the URL, keeping postcode and invite. */
+  const setTrade = useCallback(
+    (slug: string | null) => {
       setSearchParams((prev) => {
         const next = new URLSearchParams(prev);
-        next.set("service", slug);
+        next.delete("service");
+        if (slug) next.set("trade", slug);
+        else next.delete("trade");
         return next;
       });
     },
     [setSearchParams],
   );
 
-  const handleBackToServices = useCallback(() => {
-    setSelectedSlug(null);
-    setRootNode(null);
-    setServiceName("");
-    // Keep the invited tradesperson (if any) when changing service.
-    setSearchParams(invite ? { invite } : {});
-  }, [setSearchParams, invite]);
+  // Normalise legacy/unknown trade slugs in the URL.
+  useEffect(() => {
+    if (tradeParam && tradeParam !== (rootNode ? trade?.slug : undefined)) {
+      setSearchParams(
+        (prev) => {
+          const next = new URLSearchParams(prev);
+          if (trade && rootNode) next.set("trade", trade.slug);
+          else next.delete("trade");
+          return next;
+        },
+        { replace: true },
+      );
+    }
+  }, [tradeParam, trade, rootNode, setSearchParams]);
 
   // Don't render the page content for tradespersons — prevents flash before redirect
   if (isTradesperson) return null;
@@ -97,7 +75,9 @@ const PostJob = () => {
   return (
     <main className="flex-1 container py-10">
       <Helmet>
-        <title>Post a Job | The Builder Network</title>
+        <title>
+          {trade ? `Post ${article(trade.name)} ${trade.name} job` : "Post a Job"} | The Builder Network
+        </title>
         <meta
           name="description"
           content="Describe your job and get matched with verified tradespeople near you. Free to post."
@@ -110,18 +90,21 @@ const PostJob = () => {
             trusted tradespeople nearby.
           </p>
         )}
-        {rootNode && selectedSlug ? (
+        {trade && rootNode ? (
           <JobFunnel
-            key={selectedSlug}
+            key={trade.slug}
             rootNode={rootNode}
-            serviceName={serviceName}
-            serviceSlug={selectedSlug}
+            tradeSlug={trade.slug}
             initialPostcode={initialPostcode}
             inviteUsername={invite}
-            onBackToServices={handleBackToServices}
+            onChangeTrade={() => setTrade(null)}
           />
         ) : (
-          <JobServiceSelector onSelect={selectService} />
+          <JobTradeSelector
+            key={service?.slug ?? ""}
+            serviceSlug={service?.slug}
+            onSelect={setTrade}
+          />
         )}
       </div>
     </main>

@@ -8,7 +8,6 @@ import { useAuth } from "@/hooks/useAuth";
 import { useToast } from "@/hooks/use-toast";
 
 interface FunnelEmailStepProps {
-  serviceName: string;
   onNext: (email: string, existingUser: boolean) => void;
   onLoginSuccess: (email: string) => void;
   onBack: () => void;
