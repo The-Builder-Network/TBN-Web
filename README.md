@@ -43,6 +43,14 @@ Environment variables (all `VITE_*`, see `.env.example`): `VITE_API_URL`, `VITE_
 
 Conventional commits, small focused commits, no co-author trailers. Type-check and lint (`eslint`, without `--fix` in CI-style runs) before committing.
 
+### UI conventions
+
+- **Page width:** every page body uses Tailwind's `container` with `py-10` (no ad-hoc `max-w-*` + `mx-auto` wrappers). Detail pages use a two-column grid (`grid-cols-1 gap-x-12 lg:grid-cols-8`, main `lg:col-span-5`, side `lg:col-span-3`) like My jobs and the job and lead detail pages. Intentionally narrow content (forms, auth, long legal text) constrains its own inner block. Page titles are `text-3xl font-bold`.
+- **One `<main>`:** `PageLayout` renders the single `<main>`; pages use `<div>`/`<section>`.
+- **Lists of services and trades** use `CompactCard` (via `ServiceCard`/`TradeCard`): a square image or icon panel on the left, text on the right, `sm:grid-cols-2 lg:grid-cols-3`. It works for placeholder icons and for real square photos.
+- **Red accent:** `highlight` (`#ef3e50`) is for subtle emphasis only (tags, counts, best-answer markers, hover titles). For small text use `text-highlight-text` (`#d92d41`, 4.8:1 on white). New Tailwind colours need a dev-server restart to be picked up.
+- **Photos in the post-a-job funnel** go through `AttachmentPicker`, whose limits mirror the API (max 10 files, 15 MB each, JPEG/PNG/WebP/PDF).
+
 ## Behaviours worth knowing
 
 - **Anonymous questions:** the Ask-a-question modal's "Hide my name" box sends `hideAuthorName`. The API then returns `authorName: "Anonymous"` with no avatar or id to everyone except the asker (`isMine`, shown a "Posted anonymously" hint) and admins. Use `question.isMine`, never compare `authorId`, and never derive initials from `authorName` for questions.
