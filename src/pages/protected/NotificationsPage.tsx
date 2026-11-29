@@ -67,14 +67,15 @@ export default function NotificationsPage() {
   return (
     <>
       <Helmet>
-        <title>Notifications | The Build Network</title>
+        <title>Notifications | The Builder Network</title>
       </Helmet>
 
-      <div className="max-w-2xl mx-auto px-4 py-8">
+      <div className="container py-10">
+        <div className="max-w-3xl">
         <div className="flex items-center justify-between mb-6">
           <div className="flex items-center gap-2">
             <Bell className="h-5 w-5" />
-            <h1 className="text-2xl font-bold">Notifications</h1>
+            <h1 className="text-3xl font-bold">Notifications</h1>
           </div>
           {hasUnread && (
             <Button
@@ -133,6 +134,7 @@ export default function NotificationsPage() {
             </Button>
           </div>
         )}
+        </div>
       </div>
     </>
   );

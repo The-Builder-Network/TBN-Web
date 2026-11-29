@@ -144,7 +144,7 @@ const QuestionDetail = () => {
 
   if (!isLoading && (error || !question)) {
     return (
-      <div className="max-w-5xl mx-auto px-4 py-8 text-center">
+      <div className="container py-10 text-center">
         <p className="text-muted-foreground mb-4">
           {error ? "Failed to load question." : "Question not found."}
         </p>
@@ -159,7 +159,7 @@ const QuestionDetail = () => {
 
   return (
     <Skeleton name="question-detail" loading={isLoading}>
-      <div className="container px-16 py-8">
+      <div className="container py-10">
         <Helmet>
           <title>
             {question

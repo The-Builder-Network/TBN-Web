@@ -33,10 +33,10 @@ const TradesPersonContactsPage = () => {
           content="Message homeowners and manage your contacts on Builder Network."
         />
       </Helmet>
-      <div className="max-w-5xl mx-auto px-4 py-8">
+      <div className="container py-10">
         <div className="flex items-center gap-3 mb-6">
           <MessageCircle className="h-6 w-6 text-primary" />
-          <h1 className="text-2xl font-bold">Messages</h1>
+          <h1 className="text-3xl font-bold">Messages</h1>
         </div>
 
         <div className="border rounded-lg overflow-hidden flex h-[calc(100vh-200px)] min-h-[500px]">
