@@ -42,3 +42,7 @@ Environment variables (all `VITE_*`, see `.env.example`): `VITE_API_URL`, `VITE_
 ## Conventions
 
 Conventional commits, small focused commits, no co-author trailers. Type-check and lint (`eslint`, without `--fix` in CI-style runs) before committing.
+
+## Behaviours worth knowing
+
+- **Anonymous questions:** the Ask-a-question modal's "Hide my name" box sends `hideAuthorName`. The API then returns `authorName: "Anonymous"` with no avatar or id to everyone except the asker (`isMine`, shown a "Posted anonymously" hint) and admins. Use `question.isMine`, never compare `authorId`, and never derive initials from `authorName` for questions.

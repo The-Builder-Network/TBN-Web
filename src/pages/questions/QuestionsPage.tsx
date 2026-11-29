@@ -235,6 +235,11 @@ const QuestionsPage = () => {
                         <h3 className="font-bold text-lg">{q.title}</h3>
                         <p className="text-sm text-muted-foreground my-0.5">
                           {q.authorName}
+                          {q.isMine && q.hideAuthorName && (
+                            <span className="ml-2 text-xs italic">
+                              Posted anonymously
+                            </span>
+                          )}
                         </p>
                         <p className="text-sm text-muted-foreground my-2 line-clamp-2">
                           {q.body}

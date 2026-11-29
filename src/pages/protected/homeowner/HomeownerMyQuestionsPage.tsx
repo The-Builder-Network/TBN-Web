@@ -105,6 +105,7 @@ const HomeownerMyQuestionsPage = () => {
                       </span>
                     )}
                   </span>
+                  {q.hideAuthorName && <span>Posted anonymously</span>}
                   <span>
                     {new Date(q.createdAt).toLocaleString("en-GB", {
                       day: "numeric",

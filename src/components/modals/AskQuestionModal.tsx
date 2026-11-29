@@ -38,6 +38,7 @@ const AskQuestionModal = ({
   const [title, setTitle] = useState("");
   const [body, setBody] = useState("");
   const [trade, setTrade] = useState(initialTrade);
+  const [hideName, setHideName] = useState(false);
   const MAX_TITLE = 100;
 
   useEffect(() => {
@@ -49,6 +50,7 @@ const AskQuestionModal = ({
     if (!open) {
       setTitle("");
       setBody("");
+      setHideName(false);
     }
   }, [open]);
 
@@ -73,6 +75,7 @@ const AskQuestionModal = ({
       {
         title: title.trim(),
         body: body.trim(),
+        hideAuthorName: hideName,
         ...(trade ? { tradeSlug: trade } : { serviceSlug: initialService || undefined }),
       },
       {
@@ -171,9 +174,16 @@ const AskQuestionModal = ({
             </div>
 
             <div className="flex items-center gap-2">
-              <Checkbox id="hide-name" />
+              <Checkbox
+                id="hide-name"
+                checked={hideName}
+                onCheckedChange={(v) => setHideName(v === true)}
+              />
               <label htmlFor="hide-name" className="text-sm">
-                Hide my name
+                Hide my name{" "}
+                <span className="text-muted-foreground">
+                  (shown as "Anonymous" to everyone else)
+                </span>
               </label>
             </div>
 

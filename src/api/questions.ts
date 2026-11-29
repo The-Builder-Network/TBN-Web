@@ -42,6 +42,8 @@ export async function createQuestion(data: {
   tradeSlug?: string;
   /** Used only when no trade is given. */
   serviceSlug?: string;
+  /** Show "Anonymous" instead of the asker's name to everyone else. */
+  hideAuthorName?: boolean;
 }): Promise<{ id: string }> {
   const res = await api.post<{ id: string }>("/questions", data);
   return res.data;

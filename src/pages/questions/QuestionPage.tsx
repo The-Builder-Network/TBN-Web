@@ -155,7 +155,7 @@ const QuestionDetail = () => {
     );
   }
 
-  const isAuthor = question ? user?.id === question.authorId : false;
+  const isAuthor = question?.isMine ?? false;
 
   return (
     <Skeleton name="question-detail" loading={isLoading}>
@@ -217,6 +217,11 @@ const QuestionDetail = () => {
               <h1 className="text-2xl font-bold mb-1">{question.title}</h1>
               <p className="text-sm text-muted-foreground mb-4">
                 {question.authorName}
+                {question.isMine && question.hideAuthorName && (
+                  <span className="ml-2 text-xs italic">
+                    Posted anonymously — only you and admins see your name
+                  </span>
+                )}
               </p>
               <p className="text-muted-foreground mb-6">{question.body}</p>
 

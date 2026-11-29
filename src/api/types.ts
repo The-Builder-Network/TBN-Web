@@ -340,7 +340,12 @@ export interface QuestionSummary {
   tradeSlug?: string;
   trade: TradeRef | null;
   service: ServiceRef | null;
+  /** "Anonymous" when the asker hid their name (unless you are the asker or an admin). */
   authorName: string;
+  authorId?: string;
+  hideAuthorName: boolean;
+  /** You asked this question. */
+  isMine: boolean;
   answerCount: number;
   hasBestAnswer: boolean;
   createdAt: string;
@@ -363,15 +368,20 @@ export interface AnswerItem {
 export interface QuestionDetail {
   id: string;
   questionNumber: number;
-  authorId: string;
+  /** Omitted when the asker hid their name (unless you are the asker or an admin). */
+  authorId?: string;
   title: string;
   body: string;
   serviceSlug?: string;
   tradeSlug?: string;
   trade: TradeRef | null;
   service: ServiceRef | null;
+  /** "Anonymous" when the asker hid their name (unless you are the asker or an admin). */
   authorName: string;
   authorAvatar?: string;
+  hideAuthorName: boolean;
+  /** You asked this question. */
+  isMine: boolean;
   createdAt: string;
   answers: AnswerItem[];
 }
