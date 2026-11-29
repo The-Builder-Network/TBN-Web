@@ -4,7 +4,6 @@ import {
   User,
   Bell,
   HelpCircle,
-  MessageCircle,
   KeyRound,
   Mail,
   Phone,
@@ -369,15 +368,6 @@ const HomeownerProfilePage = () => {
               </button>
             ))}
           </nav>
-
-          <div className="border-t my-4" />
-          <a
-            href={`mailto:${SUPPORT_EMAIL}`}
-            className="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg transition-colors text-foreground hover:bg-secondary/50"
-          >
-            <MessageCircle className="w-4 h-4" />
-            Contact us
-          </a>
         </div>
 
         {/* Main content */}
