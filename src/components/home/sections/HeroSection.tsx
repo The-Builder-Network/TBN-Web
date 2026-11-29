@@ -82,7 +82,7 @@ const HeroSection = () => {
               <TradeCombobox
                 value={selectedTrade}
                 onChange={setSelectedTrade}
-                placeholder="What trade do you need?"
+                placeholder="Find a trade…"
                 aria-label="What trade do you need?"
                 triggerClassName="h-12 border-0 pl-9 text-base font-normal shadow-none"
               />
