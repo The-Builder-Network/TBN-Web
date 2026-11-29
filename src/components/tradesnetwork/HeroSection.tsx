@@ -73,7 +73,7 @@ const TradespersonHero = () => {
 
   return (
     <>
-      <section className="relative overflow-hidden bg-primary">
+      <section className="relative flex min-h-[calc(100svh-4.0625rem)] items-center overflow-hidden bg-primary">
         {/* Photo fades into the brand blue on the left */}
         <div className="absolute inset-y-0 right-0 hidden w-[58%] lg:block">
           <img
@@ -84,7 +84,7 @@ const TradespersonHero = () => {
           <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/40 to-transparent" />
         </div>
 
-        <div className="container relative py-12 md:py-16 lg:min-h-[600px] lg:py-20">
+        <div className="container relative py-12 md:py-16 lg:py-20">
           <div className="max-w-xl">
             <h1 className="text-4xl font-bold leading-[1.08] tracking-tight text-primary-foreground sm:text-5xl">
               Your next great
