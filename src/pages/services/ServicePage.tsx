@@ -14,6 +14,7 @@ import { Section } from "@/components/shared/ContentBlocks";
 import TaxonomyImage from "@/components/taxonomy/TaxonomyImage";
 import TradeCard from "@/components/taxonomy/TradeCard";
 import TradeCombobox from "@/components/taxonomy/TradeCombobox";
+import { cn } from "@/lib/utils";
 import ServiceCard from "@/components/taxonomy/ServiceCard";
 import NotFound from "@/pages/NotFound";
 import {
@@ -74,7 +75,7 @@ const ServicePage = () => {
         : "/post-job",
     );
 
-  const picker = (
+  const picker = (onBlue = false) => (
     <div className="flex max-w-xl flex-col gap-2 sm:flex-row">
       <div className="min-w-0 flex-1">
         <TradeCombobox
@@ -83,9 +84,18 @@ const ServicePage = () => {
           serviceSlug={service.slug}
           placeholder="Choose a trade"
           aria-label={`Choose ${article(service.name)} ${lower} trade`}
+          triggerClassName="h-12 text-base text-foreground"
         />
       </div>
-      <Button size="lg" className="h-12" onClick={postJob} disabled={!tradeSlug}>
+      <Button
+        size="lg"
+        className={cn(
+          "h-12",
+          onBlue && "bg-white text-primary hover:bg-white/90 disabled:opacity-70",
+        )}
+        onClick={postJob}
+        disabled={!tradeSlug}
+      >
         Post a job
       </Button>
     </div>
@@ -125,7 +135,7 @@ const ServicePage = () => {
                 <p className="mb-3 font-medium text-foreground">
                   Which trade do you need?
                 </p>
-                {picker}
+                {picker()}
               </div>
               {/* Icon placeholders add nothing on phones; real photos show everywhere */}
               <div
@@ -238,15 +248,15 @@ const ServicePage = () => {
             ))}
           </ul>
         </Section>
-        <section className="bg-muted py-14 md:py-20">
+        <section className="bg-primary py-14 text-primary-foreground md:py-20">
           <div className="container">
-            <h2 className="mb-3 text-3xl font-bold text-foreground md:text-4xl">
+            <h2 className="mb-3 text-3xl font-bold md:text-4xl">
               Post your {service.name} job
             </h2>
-            <p className="mb-6 text-muted-foreground">
+            <p className="mb-6 text-primary-foreground/85">
               Pick the trade that fits your job. Posting is free.
             </p>
-            {picker}
+            {picker(true)}
           </div>
         </section>
       </main>
