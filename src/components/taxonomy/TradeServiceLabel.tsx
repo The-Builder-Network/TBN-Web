@@ -8,6 +8,8 @@ interface TradeServiceLabelProps {
   variant?: "default" | "compact";
   /** Link the trade and service names to their public pages */
   links?: boolean;
+  /** Trade name in the brand red accent (question lists) */
+  accent?: boolean;
   className?: string;
 }
 
@@ -16,6 +18,7 @@ const TradeServiceLabel = ({
   tradeSlug,
   variant = "default",
   links = false,
+  accent = false,
   className,
 }: TradeServiceLabelProps) => {
   const trade = getTrade(tradeSlug);
@@ -49,7 +52,11 @@ const TradeServiceLabel = ({
       <span
         className={cn(
           "font-medium",
-          variant === "compact" ? "text-foreground/80" : "text-foreground",
+          accent
+            ? "text-highlight-text"
+            : variant === "compact"
+              ? "text-foreground/80"
+              : "text-foreground",
         )}
       >
         {tradeName}

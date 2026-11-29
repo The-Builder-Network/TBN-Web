@@ -213,7 +213,7 @@ const QuestionsPage = () => {
                   <Link
                     key={q.id}
                     to={`/questions/${q.questionNumber}`}
-                    className="block border rounded-lg p-5 hover:border-primary/20 transition-colors"
+                    className="group block border rounded-lg p-5 hover:border-highlight/30 transition-colors"
                   >
                     <div className="flex items-start justify-between">
                       <div className="flex-1">
@@ -223,16 +223,17 @@ const QuestionsPage = () => {
                         {q.trade ? (
                           <TradeServiceLabel
                             tradeSlug={q.trade.slug}
+                            accent
                             className="mb-1"
                           />
                         ) : (
-                          q.service && (
-                            <p className="text-sm text-highlight font-medium mb-1">
-                              {q.service.name}
-                            </p>
-                          )
+                          <p className="text-sm text-highlight-text font-medium mb-1">
+                            {q.service?.name ?? "General question"}
+                          </p>
                         )}
-                        <h3 className="font-bold text-lg">{q.title}</h3>
+                        <h3 className="font-bold text-lg transition-colors group-hover:text-highlight-text">
+                          {q.title}
+                        </h3>
                         <p className="text-sm text-muted-foreground my-0.5">
                           {q.authorName}
                           {q.isMine && q.hideAuthorName && (
@@ -250,13 +251,15 @@ const QuestionsPage = () => {
                           </span>
                         )}
                         <div className="flex items-center gap-4 mt-3 text-xs text-muted-foreground">
-                          <span className="flex items-center gap-1">
+                          <span
+                            className={`flex items-center gap-1 ${q.answerCount > 0 ? "font-medium text-highlight-text" : ""}`}
+                          >
                             <MessageSquare className="w-3.5 h-3.5" />{" "}
                             {q.answerCount} answer
                             {q.answerCount !== 1 ? "s" : ""}
                           </span>
                           {q.hasBestAnswer && (
-                            <span className="text-highlight font-medium">
+                            <span className="text-highlight-text font-medium">
                               ★ Best answer
                             </span>
                           )}

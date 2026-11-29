@@ -66,6 +66,8 @@ export default {
           foreground: "hsl(var(--info-foreground))",
         },
         highlight: "#ef3e50",
+        // Darker shade of highlight for small text (4.8:1 on white; #ef3e50 is 3.8:1)
+        "highlight-text": "#d92d41",
         verified: "hsl(var(--verified))",
         star: "hsl(var(--star))",
         sidebar: {

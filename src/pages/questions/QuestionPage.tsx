@@ -203,16 +203,18 @@ const QuestionDetail = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-4">
             <div className="md:col-span-2">
               {question.trade ? (
-                <TradeServiceLabel tradeSlug={question.trade.slug} links className="mb-1" />
+                <TradeServiceLabel tradeSlug={question.trade.slug} links accent className="mb-1" />
+              ) : question.service ? (
+                <Link
+                  to={serviceUrl(question.service.slug)}
+                  className="block text-sm text-highlight-text font-medium mb-1 hover:underline"
+                >
+                  {question.service.name}
+                </Link>
               ) : (
-                question.service && (
-                  <Link
-                    to={serviceUrl(question.service.slug)}
-                    className="block text-sm text-primary font-medium mb-1 hover:underline"
-                  >
-                    {question.service.name}
-                  </Link>
-                )
+                <p className="text-sm text-highlight-text font-medium mb-1">
+                  General question
+                </p>
               )}
               <h1 className="text-2xl font-bold mb-1">{question.title}</h1>
               <p className="text-sm text-muted-foreground mb-4">
@@ -309,7 +311,7 @@ const QuestionDetail = () => {
                   return (
                     <div key={a.id} className="border-b pb-6 last:border-0">
                       {a.isBest && (
-                        <p className="text-sm font-bold text-highlight flex items-center gap-1 mb-2">
+                        <p className="text-sm font-bold text-highlight-text flex items-center gap-1 mb-2">
                           <Star className="w-3.5 h-3.5 fill-current" /> BEST
                           ANSWER
                         </p>
