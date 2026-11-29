@@ -69,7 +69,7 @@ const TradePage = () => {
   const blocked = !!postcode.trim() && !postcodeValid;
 
   return (
-    <main className="flex-1">
+    <div className="flex-1">
       <Helmet>
         <title>{title}</title>
         <meta name="description" content={description} />
@@ -211,7 +211,7 @@ const TradePage = () => {
           </Link>
         </Section>
       )}
-    </main>
+    </div>
   );
 };
 

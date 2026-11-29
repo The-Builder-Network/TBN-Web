@@ -33,7 +33,7 @@ const beliefs = [
 
 const About = () => {
   return (
-    <main className="flex-1">
+    <div className="flex-1">
       <Helmet>
         <title>About Us | The Builder Network</title>
         <meta
@@ -141,7 +141,7 @@ const About = () => {
         ctaText="Post Your Project"
         to="/post-job"
       />
-    </main>
+    </div>
   );
 };
 

@@ -3,7 +3,7 @@ import { Helmet } from "react-helmet-async";
 
 const Terms = () => {
   return (
-    <main className="flex-1">
+    <div className="flex-1">
       <Helmet>
         <title>Terms of Service | The Builder Network</title>
         <meta
@@ -26,7 +26,7 @@ const Terms = () => {
             value="tradesperson"
             className="prose prose-slate space-y-2 max-w-none dark:prose-invert"
           >
-            <h1>Tradesperson Terms and Conditions</h1>
+            <h2>Tradesperson Terms and Conditions</h2>
 
             <h3>1. Introduction</h3>
             <p>
@@ -1752,7 +1752,7 @@ const Terms = () => {
           </TabsContent>
         </Tabs>
       </div>
-    </main>
+    </div>
   );
 };
 

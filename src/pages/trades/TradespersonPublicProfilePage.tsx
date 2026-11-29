@@ -47,7 +47,7 @@ function timeAgo(iso: string) {
 // ── Loading skeleton ──────────────────────────────────────────
 
 const ProfileSkeleton = () => (
-  <main className="flex-1" aria-busy="true" aria-label="Loading profile">
+  <div className="flex-1" aria-busy="true" aria-label="Loading profile">
     <div className="h-48 md:h-64 bg-muted animate-pulse" />
     <div className="container relative -mt-20 pb-8">
       <div className="bg-card rounded-xl border shadow-lg p-6 md:p-8">
@@ -61,7 +61,7 @@ const ProfileSkeleton = () => (
         </div>
       </div>
     </div>
-  </main>
+  </div>
 );
 
 // ── Component ─────────────────────────────────────────────────
@@ -90,7 +90,7 @@ const TradespersonPublicProfile = () => {
 
   if (error || !tp) {
     return (
-      <main className="flex-1 container py-16 max-w-2xl text-center">
+      <div className="flex-1 container py-16 max-w-2xl text-center">
         <AlertCircle className="mx-auto h-12 w-12 text-destructive mb-4" />
         <h1 className="text-2xl font-bold mb-2">Profile not found</h1>
         <p className="text-muted-foreground mb-6">
@@ -102,7 +102,7 @@ const TradespersonPublicProfile = () => {
             Browse tradespeople
           </Link>
         </Button>
-      </main>
+      </div>
     );
   }
 
@@ -112,7 +112,7 @@ const TradespersonPublicProfile = () => {
   );
 
   return (
-    <main className="flex-1">
+    <div className="flex-1">
       <Helmet>
         <title>{tp.companyName || tp.name} | The Builder Network</title>
         <meta
@@ -601,7 +601,7 @@ const TradespersonPublicProfile = () => {
           </div>
         </div>
       </div>
-    </main>
+    </div>
   );
 };
 

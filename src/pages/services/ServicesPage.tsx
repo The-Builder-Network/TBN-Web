@@ -42,7 +42,7 @@ const Services = () => {
           content={`Browse ${serviceCount} services and ${tradeCount} trades on The Builder Network, from plumbers and electricians to architects and groundworkers.`}
         />
       </Helmet>
-      <main className="flex-1">
+      <div className="flex-1">
         <PageHero
           eyebrow="Explore our services"
           title="The right expertise for every project"
@@ -119,7 +119,7 @@ const Services = () => {
             </div>
           )}
         </div>
-      </main>
+      </div>
       <CTASection
         title="Find a professional for your next project"
         description="Post your job for free, choose the trade you need and hear from local professionals."

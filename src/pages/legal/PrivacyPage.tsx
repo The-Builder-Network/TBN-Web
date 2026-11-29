@@ -1,7 +1,7 @@
 import { Helmet } from "react-helmet-async";
 const Privacy = () => {
   return (
-    <main className="flex-1">
+    <div className="flex-1">
       <Helmet>
         <title>Privacy Policy | The Builder Network</title>
         <meta
@@ -194,7 +194,8 @@ const Privacy = () => {
           </p>
 
           <div className="overflow-x-auto my-6">
-            <table className="w-full text-left border-collapse border border-border">
+            <div className="overflow-x-auto">
+<table className="w-full text-left border-collapse border border-border">
               <thead>
                 <tr className="bg-muted">
                   <th className="p-2 border border-border font-semibold">
@@ -374,6 +375,7 @@ const Privacy = () => {
                 </tr>
               </tbody>
             </table>
+</div>
           </div>
 
           <h3 className="text-xl font-semibold text-foreground mt-6 mb-2">
@@ -723,7 +725,8 @@ const Privacy = () => {
           </p>
 
           <div className="overflow-x-auto my-6">
-            <table className="w-full text-left border-collapse border border-border">
+            <div className="overflow-x-auto">
+<table className="w-full text-left border-collapse border border-border">
               <thead>
                 <tr className="bg-muted">
                   <th className="p-2 border border-border font-semibold">
@@ -875,6 +878,7 @@ const Privacy = () => {
                 </tr>
               </tbody>
             </table>
+</div>
           </div>
 
           <h3 className="text-xl font-semibold text-foreground mt-6 mb-2">
@@ -1044,7 +1048,7 @@ const Privacy = () => {
           </p>
         </div>
       </div>
-    </main>
+    </div>
   );
 };
 

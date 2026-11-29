@@ -13,7 +13,7 @@ const NotFound = () => {
   }, [location.pathname]);
 
   return (
-    <main className="flex flex-1 flex-col items-center justify-center text-center py-24 px-4">
+    <div className="flex flex-1 flex-col items-center justify-center text-center py-24 px-4">
       <Helmet>
         <title>Page Not Found | The Builder Network</title>
         <meta
@@ -30,7 +30,7 @@ const NotFound = () => {
       <Button asChild size="lg">
         <Link to="/">Return to Home</Link>
       </Button>
-    </main>
+    </div>
   );
 };
 

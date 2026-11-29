@@ -93,7 +93,7 @@ const approach = [
 
 const QualityChecks = () => {
   return (
-    <main className="flex-1">
+    <div className="flex-1">
       <Helmet>
         <title>Quality Checks | The Builder Network</title>
         <meta
@@ -160,7 +160,7 @@ const QualityChecks = () => {
         ctaText="Find a Professional"
         to="/search"
       />
-    </main>
+    </div>
   );
 };
 

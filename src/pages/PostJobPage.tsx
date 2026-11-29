@@ -73,7 +73,7 @@ const PostJob = () => {
   if (isTradesperson) return null;
 
   return (
-    <main className="flex-1 container py-10">
+    <div className="flex-1 container py-10">
       <Helmet>
         <title>
           {trade ? `Post ${article(trade.name)} ${trade.name} job` : "Post a Job"} | The Builder Network
@@ -107,7 +107,7 @@ const PostJob = () => {
           />
         )}
       </div>
-    </main>
+    </div>
   );
 };
 

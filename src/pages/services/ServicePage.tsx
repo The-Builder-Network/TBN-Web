@@ -110,7 +110,7 @@ const ServicePage = () => {
         <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />
       </Helmet>
-      <main className="flex-1">
+      <div className="flex-1">
         <PageBreadcrumb
           items={[
             { label: "Services", href: "/services" },
@@ -259,7 +259,7 @@ const ServicePage = () => {
             {picker(true)}
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 };

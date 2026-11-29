@@ -121,7 +121,7 @@ const QualityRequirements = () => {
           content="The Builder Network professional standards: the conduct we expect from tradespeople on respect, reliability, pricing, communication, safety and privacy."
         />
       </Helmet>
-      <main className="flex-1">
+      <div className="flex-1">
         <PageHero
           eyebrow="The Builder Network Professional Standards"
           title="Good Work Starts with Professional Responsibility"
@@ -198,7 +198,7 @@ const QualityRequirements = () => {
             </Button>
           </div>
         </Section>
-      </main>
+      </div>
       <TradespersonCTASection
         title="Grow Your Business with The Builder Network"
         description="Connect with homeowners looking for professional help and showcase the services your business provides. Introduce your business and explore opportunities within our professional network."

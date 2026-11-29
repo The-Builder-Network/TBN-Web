@@ -63,7 +63,7 @@ const Trades = () => {
           content={`Browse ${tradeCount} trades on The Builder Network and find skilled tradespeople near you.`}
         />
       </Helmet>
-      <main className="flex-1">
+      <div className="flex-1">
         <PageHero
           eyebrow="Find skilled tradespeople across the UK"
           title="Explore professionals by trade"
@@ -155,7 +155,7 @@ const Trades = () => {
             </nav>
           )}
         </div>
-      </main>
+      </div>
       <CTASection
         title="Ready to find the right trade?"
         description="Describe what you need and hear from relevant professionals in your area."

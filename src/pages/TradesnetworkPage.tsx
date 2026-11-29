@@ -15,12 +15,12 @@ const TradesNetwork = () => {
           content="Find local trade jobs posted by homeowners. Join The Builder Network for free and get leads that match your trade and area."
         />
       </Helmet>
-      <main className="flex flex-col">
+      <div className="flex flex-col">
         <TradespersonHero />
         <TradespersonHowItWorks />
         <TradespersonFeatures />
         <TradespersonAppSection />
-      </main>
+      </div>
       <TradespersonCTA title="Say yes to the work you want" />
     </>
   );

@@ -107,7 +107,7 @@ const journey = [
 
 const HowItWorks = () => {
   return (
-    <main className="flex-1">
+    <div className="flex-1">
       <Helmet>
         <title>How It Works | The Builder Network</title>
         <meta
@@ -175,7 +175,7 @@ const HowItWorks = () => {
         ctaText="Post a Project"
         to="/post-job"
       />
-    </main>
+    </div>
   );
 };
 
