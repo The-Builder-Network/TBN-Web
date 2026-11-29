@@ -333,7 +333,7 @@ const HomeownerJobDetail = () => {
 
   if (isLoading) {
     return (
-      <div className="container py-10 max-w-4xl space-y-4" aria-busy="true">
+      <div className="container py-10 space-y-4" aria-busy="true">
         <div className="h-8 w-40 rounded bg-muted animate-pulse" />
         <div className="h-40 rounded-lg bg-muted animate-pulse" />
         <div className="h-28 rounded-lg bg-muted animate-pulse" />
@@ -343,7 +343,7 @@ const HomeownerJobDetail = () => {
 
   if (error || !job) {
     return (
-      <div className="container py-10 max-w-4xl">
+      <div className="container py-10">
         <Button variant="ghost" asChild className="mb-6">
           <Link to="/homeowner/my-jobs">
             <ArrowLeft className="mr-2 h-4 w-4" />
@@ -404,7 +404,7 @@ const HomeownerJobDetail = () => {
   })();
 
   return (
-    <div className="container py-10 max-w-4xl">
+    <div className="container py-10">
       <Helmet>
         <title>{job.title} — My Jobs | The Builder Network</title>
         <meta name="description" content={`Responses and status for your job: ${job.title}`} />
@@ -416,262 +416,298 @@ const HomeownerJobDetail = () => {
         </Link>
       </Button>
 
-      {/* ── Summary ── */}
-      <div className="border rounded-lg p-6 mb-6">
-        <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
-          <div className="flex-1">
-            <div className="flex items-center gap-2 mb-2">
-              <span className="text-sm text-muted-foreground font-medium">#{job.jobNumber}</span>
-              <JobsStatusBadge status={job.status} />
-            </div>
-            <h1 className="text-2xl font-bold mb-1">{job.title}</h1>
-            <TradeServiceLabel tradeSlug={job.tradeSlug} links className="mb-3" />
-            <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
-              <span className="flex items-center gap-1">
-                <MapPin className="h-4 w-4" />
-                {job.placeName ? `${job.placeName} (${job.postcode})` : job.postcode}
-              </span>
-              <span className="flex items-center gap-1">
-                <Calendar className="h-4 w-4" />
-                Posted {formatDate(job.createdAt)}
-              </span>
-              {isOpen && job.expiresAt && (
-                <span className="flex items-center gap-1">
-                  <Clock className="h-4 w-4" />
-                  Open until {formatDate(job.expiresAt)}
-                </span>
-              )}
-            </div>
-          </div>
-          <div className="flex flex-wrap gap-2">
-            {job.status === "HIRED" && (
-              <Button size="sm" onClick={() => setConfirm({ kind: "complete" })}>
-                <CheckCircle className="mr-2 h-4 w-4" />
-                Mark as complete
-              </Button>
-            )}
-            {canClose && (
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => setConfirm({ kind: "close" })}
-                className="text-destructive border-destructive hover:bg-destructive/10"
-              >
-                <XCircle className="mr-2 h-4 w-4" />
-                Close job
-              </Button>
-            )}
-          </div>
+      <div className="mb-6">
+        <div className="flex items-center gap-2 mb-2">
+          <span className="text-sm text-muted-foreground font-medium">#{job.jobNumber}</span>
+          <JobsStatusBadge status={job.status} />
         </div>
-
-        {/* What happens next */}
-        <div className="mt-4 rounded-md bg-muted/50 p-3 text-sm">
-          {job.status === "ACTIVE" &&
-            (engaged.length === 0
-              ? "We've sent your job to tradespeople nearby. They'll appear below when they're interested."
-              : `Shortlist the tradespeople you'd like to talk to (up to ${job.shortlistCap}). Shortlisting swaps contact details so you can discuss the job, then hire the one you choose.`)}
-          {job.status === "HIRED" &&
-            `You hired ${hired?.tradesperson.companyName || hired?.tradesperson.name}. Once the work is done, mark the job as complete and leave a review.`}
-          {job.status === "COMPLETED" && "This job is complete. Thanks for using The Builder Network."}
-          {job.status === "CLOSED" && `This job was closed${job.closeReason ? `: ${job.closeReason}` : "."}`}
-          {job.status === "EXPIRED" &&
-            "This job expired without a hire. Post it again if you still need the work done."}
-        </div>
-
-        {/* Description */}
-        <div className="mt-5">
-          <div className="flex items-center justify-between mb-1">
-            <h2 className="font-semibold">Description</h2>
-            {isOpen && !editing && (
-              <Button
-                variant="ghost"
-                size="sm"
-                onClick={() => {
-                  setDraft(job.description);
-                  setEditing(true);
-                }}
-              >
-                <Pencil className="mr-1.5 h-3.5 w-3.5" />
-                Edit
-              </Button>
-            )}
-          </div>
-          {editing ? (
-            <div className="space-y-2">
-              <Textarea
-                value={draft}
-                onChange={(e) => setDraft(e.target.value)}
-                rows={6}
-                maxLength={5000}
-                aria-label="Job description"
-              />
-              <div className="flex gap-2">
-                <Button
-                  size="sm"
-                  disabled={!draft.trim() || updateDescription.isPending}
-                  onClick={() =>
-                    updateDescription.mutate(draft.trim(), {
-                      onSuccess: () => {
-                        setEditing(false);
-                        toast({ title: "Description updated" });
-                      },
-                      onError: fail("Could not update description"),
-                    })
-                  }
-                >
-                  Save
-                </Button>
-                <Button size="sm" variant="outline" onClick={() => setEditing(false)}>
-                  Cancel
-                </Button>
-              </div>
-            </div>
-          ) : (
-            <p className="text-muted-foreground whitespace-pre-line">{job.description}</p>
-          )}
-        </div>
-
-        {job.answers.length > 0 && (
-          <dl className="mt-5 grid gap-3 sm:grid-cols-2">
-            {job.answers.map((a, i) => (
-              <div key={i} className="rounded-md border p-3">
-                <dt className="text-xs text-muted-foreground">{a.question}</dt>
-                <dd className="text-sm font-medium">{a.answer}</dd>
-              </div>
-            ))}
-          </dl>
-        )}
+        <h1 className="text-2xl font-bold sm:text-3xl">{job.title}</h1>
       </div>
 
-      {/* ── Photos ── */}
-      {(job.attachments.length > 0 || isOpen) && (
-        <div className="border rounded-lg p-6 mb-6">
-          <div className="flex items-center justify-between mb-4">
-            <h2 className="font-semibold flex items-center gap-2">
-              <Image className="h-4 w-4" />
-              Photos &amp; files ({job.attachments.length})
-            </h2>
-            {isOpen && job.attachments.length < 10 && (
-              <>
-                <input
-                  ref={fileInput}
-                  type="file"
-                  accept="image/jpeg,image/png,image/webp,application/pdf"
-                  multiple
-                  hidden
-                  onChange={(e) => {
-                    const files = Array.from(e.target.files ?? []);
-                    e.target.value = "";
-                    if (!files.length) return;
-                    addAttachments.mutate(files, {
-                      onSuccess: () => toast({ title: "Files added" }),
-                      onError: fail("Upload failed"),
-                    });
-                  }}
-                />
-                <Button
-                  variant="outline"
-                  size="sm"
-                  disabled={addAttachments.isPending}
-                  onClick={() => fileInput.current?.click()}
-                >
-                  <Plus className="mr-1.5 h-3.5 w-3.5" />
-                  {addAttachments.isPending ? "Uploading…" : "Add photos"}
-                </Button>
-              </>
+      <div className="grid grid-cols-1 gap-x-12 gap-y-6 lg:grid-cols-8">
+        <div className="space-y-6 lg:col-span-5">
+          {/* ── Summary ── */}
+          <div className="border rounded-lg p-6">
+            {/* Description */}
+            <div>
+              <div className="flex items-center justify-between mb-1">
+                <h2 className="font-semibold">Description</h2>
+                {isOpen && !editing && (
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    onClick={() => {
+                      setDraft(job.description);
+                      setEditing(true);
+                    }}
+                  >
+                    <Pencil className="mr-1.5 h-3.5 w-3.5" />
+                    Edit
+                  </Button>
+                )}
+              </div>
+              {editing ? (
+                <div className="space-y-2">
+                  <Textarea
+                    value={draft}
+                    onChange={(e) => setDraft(e.target.value)}
+                    rows={6}
+                    maxLength={5000}
+                    aria-label="Job description"
+                  />
+                  <div className="flex gap-2">
+                    <Button
+                      size="sm"
+                      disabled={!draft.trim() || updateDescription.isPending}
+                      onClick={() =>
+                        updateDescription.mutate(draft.trim(), {
+                          onSuccess: () => {
+                            setEditing(false);
+                            toast({ title: "Description updated" });
+                          },
+                          onError: fail("Could not update description"),
+                        })
+                      }
+                    >
+                      Save
+                    </Button>
+                    <Button size="sm" variant="outline" onClick={() => setEditing(false)}>
+                      Cancel
+                    </Button>
+                  </div>
+                </div>
+              ) : (
+                <p className="text-muted-foreground whitespace-pre-line">{job.description}</p>
+              )}
+            </div>
+
+            {job.answers.length > 0 && (
+              <dl className="mt-5 grid gap-3 sm:grid-cols-2">
+                {job.answers.map((a, i) => (
+                  <div key={i} className="rounded-md border p-3">
+                    <dt className="text-xs text-muted-foreground">{a.question}</dt>
+                    <dd className="text-sm font-medium">{a.answer}</dd>
+                  </div>
+                ))}
+              </dl>
             )}
           </div>
-          {job.attachments.length === 0 ? (
-            <p className="text-sm text-muted-foreground">
-              Photos help tradespeople understand the job. Add up to 10 (JPG, PNG, WebP or PDF, 15MB each).
-            </p>
-          ) : (
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
-              {job.attachments.map((att) => (
-                <div key={att.id} className="relative group">
-                  <a
-                    href={att.fileUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block aspect-square rounded-lg overflow-hidden border hover:border-primary/50 transition-colors"
-                  >
-                    {att.mimeType?.startsWith("image/") ? (
-                      <img src={att.fileUrl} alt={att.fileName} className="w-full h-full object-cover" />
-                    ) : (
-                      <span className="flex h-full flex-col items-center justify-center gap-2 p-3 text-sm">
-                        <FileText className="h-6 w-6 text-muted-foreground" />
-                        <span className="truncate max-w-full">{att.fileName}</span>
-                      </span>
-                    )}
-                  </a>
-                  {isOpen && (
-                    <button
-                      type="button"
-                      aria-label={`Remove ${att.fileName}`}
-                      disabled={removeAttachment.isPending}
-                      onClick={() =>
-                        removeAttachment.mutate(att.id, { onError: fail("Could not remove file") })
-                      }
-                      className="absolute top-1.5 right-1.5 rounded-full bg-background/90 p-1.5 shadow opacity-100 sm:opacity-0 group-hover:opacity-100 focus:opacity-100 transition-opacity"
+
+          {/* ── Photos ── */}
+          {(job.attachments.length > 0 || isOpen) && (
+            <div className="border rounded-lg p-6">
+              <div className="flex items-center justify-between mb-4">
+                <h2 className="font-semibold flex items-center gap-2">
+                  <Image className="h-4 w-4" />
+                  Photos &amp; files ({job.attachments.length})
+                </h2>
+                {isOpen && job.attachments.length < 10 && (
+                  <>
+                    <input
+                      ref={fileInput}
+                      type="file"
+                      accept="image/jpeg,image/png,image/webp,application/pdf"
+                      multiple
+                      hidden
+                      onChange={(e) => {
+                        const files = Array.from(e.target.files ?? []);
+                        e.target.value = "";
+                        if (!files.length) return;
+                        addAttachments.mutate(files, {
+                          onSuccess: () => toast({ title: "Files added" }),
+                          onError: fail("Upload failed"),
+                        });
+                      }}
+                    />
+                    <Button
+                      variant="outline"
+                      size="sm"
+                      disabled={addAttachments.isPending}
+                      onClick={() => fileInput.current?.click()}
                     >
-                      <Trash2 className="h-3.5 w-3.5 text-destructive" />
-                    </button>
+                      <Plus className="mr-1.5 h-3.5 w-3.5" />
+                      {addAttachments.isPending ? "Uploading…" : "Add photos"}
+                    </Button>
+                  </>
+                )}
+              </div>
+              {job.attachments.length === 0 ? (
+                <p className="text-sm text-muted-foreground">
+                  Photos help tradespeople understand the job. Add up to 10 (JPG, PNG, WebP or PDF, 15MB each).
+                </p>
+              ) : (
+                <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
+                  {job.attachments.map((att) => (
+                    <div key={att.id} className="relative group">
+                      <a
+                        href={att.fileUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="block aspect-square rounded-lg overflow-hidden border hover:border-primary/50 transition-colors"
+                      >
+                        {att.mimeType?.startsWith("image/") ? (
+                          <img src={att.fileUrl} alt={att.fileName} className="w-full h-full object-cover" />
+                        ) : (
+                          <span className="flex h-full flex-col items-center justify-center gap-2 p-3 text-sm">
+                            <FileText className="h-6 w-6 text-muted-foreground" />
+                            <span className="truncate max-w-full">{att.fileName}</span>
+                          </span>
+                        )}
+                      </a>
+                      {isOpen && (
+                        <button
+                          type="button"
+                          aria-label={`Remove ${att.fileName}`}
+                          disabled={removeAttachment.isPending}
+                          onClick={() =>
+                            removeAttachment.mutate(att.id, { onError: fail("Could not remove file") })
+                          }
+                          className="absolute top-1.5 right-1.5 rounded-full bg-background/90 p-1.5 shadow opacity-100 sm:opacity-0 group-hover:opacity-100 focus:opacity-100 transition-opacity"
+                        >
+                          <Trash2 className="h-3.5 w-3.5 text-destructive" />
+                        </button>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* ── Review ── */}
+          {hired && (job.status === "HIRED" || job.status === "COMPLETED") && (
+            <div>
+              {job.review ? (
+                <div className="border rounded-lg p-6">
+                  <h2 className="font-semibold mb-2">Your review</h2>
+                  <StarRating rating={job.review.rating} size="sm" />
+                  <p className="mt-2 text-sm text-muted-foreground whitespace-pre-line">{job.review.comment}</p>
+                  {job.review.reply && (
+                    <blockquote className="mt-3 border-l-2 pl-3 text-sm">
+                      <span className="font-medium">Reply: </span>
+                      {job.review.reply.body}
+                    </blockquote>
                   )}
                 </div>
+              ) : (
+                job.status === "COMPLETED" && (
+                  <ReviewForm
+                    jobId={job.id}
+                    tradespersonId={hired.tradesperson.id}
+                    tradespersonName={hired.tradesperson.companyName ?? hired.tradesperson.name}
+                    onSuccess={() => undefined}
+                  />
+                )
+              )}
+            </div>
+          )}
+
+          {/* ── Responses ── */}
+          <section>
+          <h2 className="text-lg font-semibold mb-3 flex items-center gap-2">
+            <Users className="h-5 w-5" />
+            Tradespeople ({engaged.length})
+          </h2>
+          {engaged.length === 0 ? (
+            <div className="border rounded-lg p-12 text-center">
+              <Users className="mx-auto h-10 w-10 text-muted-foreground mb-3" />
+              <p className="font-medium">No tradespeople have responded yet</p>
+              <p className="text-sm text-muted-foreground mt-2">
+                Most jobs get their first response within a day. We'll email you when someone is interested.
+              </p>
+            </div>
+          ) : (
+            <div className="space-y-4">
+              {engaged.map((r) => (
+                <ResponseCard key={r.leadId} response={r} job={job} onAction={setConfirm} />
               ))}
             </div>
           )}
+          </section>
         </div>
-      )}
 
-      {/* ── Review ── */}
-      {hired && (job.status === "HIRED" || job.status === "COMPLETED") && (
-        <div className="mb-6">
-          {job.review ? (
-            <div className="border rounded-lg p-6">
-              <h2 className="font-semibold mb-2">Your review</h2>
-              <StarRating rating={job.review.rating} size="sm" />
-              <p className="mt-2 text-sm text-muted-foreground whitespace-pre-line">{job.review.comment}</p>
-              {job.review.reply && (
-                <blockquote className="mt-3 border-l-2 pl-3 text-sm">
-                  <span className="font-medium">Reply: </span>
-                  {job.review.reply.body}
-                </blockquote>
-              )}
+        {/* ── Status, key facts and actions ── */}
+        <aside aria-label="Job status and actions" className="order-first lg:order-last lg:col-span-3">
+          <div className="space-y-5 rounded-lg border p-6 lg:sticky lg:top-24">
+            <div className="rounded-md bg-muted/50 p-3 text-sm">
+              {job.status === "ACTIVE" &&
+                (engaged.length === 0
+                  ? "We've sent your job to tradespeople nearby. They'll appear below when they're interested."
+                  : `Shortlist the tradespeople you'd like to talk to (up to ${job.shortlistCap}). Shortlisting swaps contact details so you can discuss the job, then hire the one you choose.`)}
+              {job.status === "HIRED" &&
+                `You hired ${hired?.tradesperson.companyName || hired?.tradesperson.name}. Once the work is done, mark the job as complete and leave a review.`}
+              {job.status === "COMPLETED" && "This job is complete. Thanks for using The Builder Network."}
+              {job.status === "CLOSED" && `This job was closed${job.closeReason ? `: ${job.closeReason}` : "."}`}
+              {job.status === "EXPIRED" &&
+                "This job expired without a hire. Post it again if you still need the work done."}
             </div>
-          ) : (
-            job.status === "COMPLETED" && (
-              <ReviewForm
-                jobId={job.id}
-                tradespersonId={hired.tradesperson.id}
-                tradespersonName={hired.tradesperson.companyName ?? hired.tradesperson.name}
-                onSuccess={() => undefined}
-              />
-            )
-          )}
-        </div>
-      )}
 
-      {/* ── Responses ── */}
-      <h2 className="text-lg font-semibold mb-3 flex items-center gap-2">
-        <Users className="h-5 w-5" />
-        Tradespeople ({engaged.length})
-      </h2>
-      {engaged.length === 0 ? (
-        <div className="border rounded-lg p-12 text-center">
-          <Users className="mx-auto h-10 w-10 text-muted-foreground mb-3" />
-          <p className="font-medium">No tradespeople have responded yet</p>
-          <p className="text-sm text-muted-foreground mt-2">
-            Most jobs get their first response within a day. We'll email you when someone is interested.
-          </p>
-        </div>
-      ) : (
-        <div className="space-y-4">
-          {engaged.map((r) => (
-            <ResponseCard key={r.leadId} response={r} job={job} onAction={setConfirm} />
-          ))}
-        </div>
-      )}
+            <dl className="space-y-3 text-sm">
+              <div>
+                <dt className="text-xs text-muted-foreground">Trade</dt>
+                <dd className="font-medium">
+                  <TradeServiceLabel tradeSlug={job.tradeSlug} links />
+                </dd>
+              </div>
+              <div className="flex items-start gap-2">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground" aria-hidden />
+                <div>
+                  <dt className="sr-only">Location</dt>
+                  <dd>{job.placeName ? `${job.placeName} (${job.postcode})` : job.postcode}</dd>
+                </div>
+              </div>
+              <div className="flex items-start gap-2">
+                <Calendar className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground" aria-hidden />
+                <div>
+                  <dt className="sr-only">Posted</dt>
+                  <dd>Posted {formatDate(job.createdAt)}</dd>
+                </div>
+              </div>
+              {isOpen && job.expiresAt && (
+                <div className="flex items-start gap-2">
+                  <Clock className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground" aria-hidden />
+                  <div>
+                    <dt className="sr-only">Expires</dt>
+                    <dd>Open until {formatDate(job.expiresAt)}</dd>
+                  </div>
+                </div>
+              )}
+              <div className="flex items-start gap-2">
+                <Users className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground" aria-hidden />
+                <div>
+                  <dt className="sr-only">Responses</dt>
+                  <dd>
+                    {engaged.length} {engaged.length === 1 ? "response" : "responses"}
+                    {" · "}
+                    {shortlisted.length} of {job.shortlistCap} shortlisted
+                  </dd>
+                </div>
+              </div>
+            </dl>
+
+            {(job.status === "HIRED" || canClose) && (
+              <div className="flex flex-col gap-2">
+                {job.status === "HIRED" && (
+                  <Button onClick={() => setConfirm({ kind: "complete" })}>
+                    <CheckCircle className="mr-2 h-4 w-4" />
+                    Mark as complete
+                  </Button>
+                )}
+                {canClose && (
+                  <Button
+                    variant="outline"
+                    onClick={() => setConfirm({ kind: "close" })}
+                    className="text-destructive border-destructive hover:bg-destructive/10"
+                  >
+                    <XCircle className="mr-2 h-4 w-4" />
+                    Close job
+                  </Button>
+                )}
+              </div>
+            )}
+          </div>
+        </aside>
+      </div>
 
       {/* ── Confirmation ── */}
       <Dialog
