@@ -1,13 +1,13 @@
-import { Link } from "react-router-dom";
 import {
   serviceImage,
   serviceUrl,
   tradesOfService,
   type Service,
 } from "@/lib/taxonomy";
+import CompactCard from "./CompactCard";
 import TaxonomyImage from "./TaxonomyImage";
 
-/** Vertical service card: image (or icon), name, trade count. */
+/** Compact service card: square image (or icon), name, one-liner or trade count. */
 const ServiceCard = ({
   service,
   description,
@@ -17,26 +17,18 @@ const ServiceCard = ({
 }) => {
   const count = tradesOfService(service.slug).length;
   return (
-    <Link
+    <CompactCard
       to={serviceUrl(service.slug)}
-      className="group flex h-full flex-col overflow-hidden rounded-xl border bg-card transition-all hover:border-primary/40 hover:shadow-card-hover motion-safe:hover:-translate-y-0.5"
-    >
-      <div className="aspect-[8/5] overflow-hidden bg-muted">
+      title={service.name}
+      description={description ?? `${count} trade${count === 1 ? "" : "s"}`}
+      media={
         <TaxonomyImage
           src={serviceImage(service.slug)}
           serviceSlug={service.slug}
-          className="h-full w-full transition-transform duration-500 motion-safe:group-hover:scale-105"
+          iconClassName="h-8 w-8"
         />
-      </div>
-      <div className="flex-1 p-4">
-        <h3 className="font-semibold text-foreground transition-colors group-hover:text-primary">
-          {service.name}
-        </h3>
-        <p className="mt-1 line-clamp-2 text-sm leading-relaxed text-muted-foreground">
-          {description ?? `${count} trade${count === 1 ? "" : "s"}`}
-        </p>
-      </div>
-    </Link>
+      }
+    />
   );
 };
 

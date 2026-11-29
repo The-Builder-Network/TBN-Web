@@ -107,7 +107,7 @@ const Services = () => {
                   >
                     {letter}
                   </h2>
-                  <ul className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
+                  <ul className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
                     {list.map((s) => (
                       <li key={s.slug}>
                         <ServiceCard service={s} />

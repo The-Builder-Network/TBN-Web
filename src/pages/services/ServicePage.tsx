@@ -230,7 +230,7 @@ const ServicePage = () => {
         )}
 
         <Section title="Related services" tinted>
-          <ul className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-4">
+          <ul className="grid gap-3 sm:grid-cols-2 sm:gap-4">
             {relatedServices(service).map((s) => (
               <li key={s.slug}>
                 <ServiceCard service={s} />
