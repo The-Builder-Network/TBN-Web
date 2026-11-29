@@ -34,6 +34,8 @@ export interface RegisterPayload {
   name: string;
   role: "HOMEOWNER" | "TRADESPERSON";
   phone?: string;
+  /** TRADESPERSON only: chosen public username (permanent). */
+  username?: string;
   /** TRADESPERSON only: the trades they offer. */
   tradeSlugs?: string[];
   marketingOptIn?: boolean;
@@ -94,6 +96,17 @@ export async function checkPhoneApi(
   const res = await api.post<{ exists: boolean }>("/auth/check-phone", {
     phone,
   });
+  return res.data;
+}
+
+export async function checkUsernameApi(
+  username: string,
+): Promise<{ available: boolean; username: string; reason?: string }> {
+  const res = await api.get<{
+    available: boolean;
+    username: string;
+    reason?: string;
+  }>("/auth/username-available", { params: { username } });
   return res.data;
 }
 

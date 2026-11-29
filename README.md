@@ -46,3 +46,4 @@ Conventional commits, small focused commits, no co-author trailers. Type-check a
 ## Behaviours worth knowing
 
 - **Anonymous questions:** the Ask-a-question modal's "Hide my name" box sends `hideAuthorName`. The API then returns `authorName: "Anonymous"` with no avatar or id to everyone except the asker (`isMine`, shown a "Posted anonymously" hint) and admins. Use `question.isMine`, never compare `authorId`, and never derive initials from `authorName` for questions.
+- **Tradesperson username:** chosen in the sign-up modal (`TradeSignupModal` → `UsernameField`), pre-filled from the name, live-checked against `GET /auth/username-available` (400ms debounce) and required before "Create account" enables. It becomes `/tradesperson/<username>` and is permanent (no edit UI). Format rules live in `src/helpers/usernameHelper.ts` and mirror the server; reserved words and uniqueness are server-side only.

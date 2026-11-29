@@ -18,6 +18,13 @@ import { useRegister, checkPhoneApi } from "@/api/auth";
 import { useToast } from "@/hooks/use-toast";
 import PasswordField from "@/components/shared/PasswordField";
 import UKPhoneField from "@/components/shared/UKPhoneField";
+import UsernameField, {
+  type UsernameStatus,
+} from "@/components/shared/UsernameField";
+import {
+  normaliseUsername,
+  suggestUsername,
+} from "@/helpers/usernameHelper";
 import { isValidUKLocal } from "@/helpers/ukPhoneHelper";
 import { useNavigate } from "react-router-dom";
 
@@ -49,6 +56,11 @@ const TradeSignupModal = ({
   const tradeSlugs = picked.serviceSlug === serviceSlug ? picked.slugs : [];
   const [firstName, setFirstName] = useState("");
   const [lastName, setLastName] = useState("");
+  // Follows the name until the tradesperson edits it themselves
+  const [username, setUsername] = useState("");
+  const [usernameTouched, setUsernameTouched] = useState(false);
+  const [usernameStatus, setUsernameStatus] = useState<UsernameStatus>("empty");
+  const [usernameError, setUsernameError] = useState("");
   const [phone, setPhone] = useState("");
   const [phoneExists, setPhoneExists] = useState(false);
   const [isCheckingPhone, setIsCheckingPhone] = useState(false);
@@ -114,6 +126,8 @@ const TradeSignupModal = ({
       e.firstName = "First name is required (max 50 chars)";
     if (!lastName.trim() || lastName.trim().length > 50)
       e.lastName = "Last name is required (max 50 chars)";
+    if (usernameStatus !== "available")
+      e.username = "Choose an available username";
     if (!isValidUKLocal(phone)) e.phone = "Enter a valid UK phone number";
     else if (phoneExists)
       e.phone = "This phone number is already registered. Please log in.";
@@ -133,6 +147,7 @@ const TradeSignupModal = ({
         password,
         name: `${firstName.trim()} ${lastName.trim()}`,
         role: "TRADESPERSON",
+        username: normaliseUsername(username),
         phone: `+44${phone.replace(/\s/g, "")}`,
         tradeSlugs,
       },
@@ -144,9 +159,17 @@ const TradeSignupModal = ({
           );
         },
         onError: (err: unknown) => {
+          const res = (
+            err as {
+              response?: { status?: number; data?: { message?: string } };
+            }
+          )?.response;
           const message =
-            (err as { response?: { data?: { message?: string } } })?.response
-              ?.data?.message ?? "Registration failed. Please try again.";
+            res?.data?.message ?? "Registration failed. Please try again.";
+          if (res?.status === 409 && /username/i.test(message)) {
+            setUsernameError(message);
+            return;
+          }
           toast({
             title: "Error",
             description: message,
@@ -283,7 +306,11 @@ const TradeSignupModal = ({
                 </Label>
                 <Input
                   value={firstName}
-                  onChange={(e) => setFirstName(e.target.value)}
+                  onChange={(e) => {
+                    setFirstName(e.target.value);
+                    if (!usernameTouched)
+                      setUsername(suggestUsername(e.target.value, lastName));
+                  }}
                   placeholder="John"
                   className={errors.firstName ? "border-destructive" : ""}
                   autoFocus
@@ -298,7 +325,11 @@ const TradeSignupModal = ({
                 </Label>
                 <Input
                   value={lastName}
-                  onChange={(e) => setLastName(e.target.value)}
+                  onChange={(e) => {
+                    setLastName(e.target.value);
+                    if (!usernameTouched)
+                      setUsername(suggestUsername(firstName, e.target.value));
+                  }}
                   placeholder="Smith"
                   className={errors.lastName ? "border-destructive" : ""}
                 />
@@ -307,6 +338,18 @@ const TradeSignupModal = ({
                 )}
               </div>
             </div>
+
+            {/* Username: public profile URL, permanent */}
+            <UsernameField
+              value={username}
+              onChange={(v) => {
+                setUsername(v);
+                setUsernameTouched(true);
+                setUsernameError("");
+              }}
+              onStatusChange={setUsernameStatus}
+              externalError={usernameError}
+            />
 
             {/* Phone */}
             <UKPhoneField
@@ -337,7 +380,7 @@ const TradeSignupModal = ({
             <Button
               type="submit"
               className="w-full h-12 font-bold mt-2"
-              disabled={isPending}
+              disabled={isPending || usernameStatus !== "available"}
             >
               {isPending ? (
                 <>
