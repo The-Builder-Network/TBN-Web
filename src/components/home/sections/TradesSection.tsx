@@ -41,7 +41,7 @@ const TradesSection = () => {
           <ViewAllLink className="hidden sm:inline-flex" />
         </div>
 
-        <ul className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3">
+        <ul className="mt-10 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
           {popular.map((service) => (
             <li key={service.slug} className="reveal">
               <ServiceCard
