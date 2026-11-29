@@ -19,8 +19,8 @@ import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
 import { Helmet } from "react-helmet-async";
 import { useAuth } from "@/hooks/useAuth";
-import UKPhoneField from "@/components/shared/UKPhoneField";
-import { isValidUKLocal } from "@/helpers/ukPhoneHelper";
+import UKPhoneInput from "@/components/shared/UKPhoneInput";
+import { formatUkPhone, normaliseUkPhone } from "@/helpers/ukPhoneHelper";
 import { AccountSecurity } from "@/components/account/AccountSecurity";
 import {
   useUpdateUser,
@@ -36,34 +36,33 @@ const SUPPORT_EMAIL = "support@thebuildernetwork.com";
 
 type Tab = "contact" | "account" | "notifications" | "help";
 
-const toLocal = (phone?: string | null) => (phone?.startsWith("+44") ? phone.slice(3) : (phone ?? ""));
-
 function ContactTab() {
   const { user } = useAuth();
   const { toast } = useToast();
   const update = useUpdateUser();
   const [isEditing, setIsEditing] = useState(false);
   const [name, setName] = useState(user?.name ?? "");
-  const [phone, setPhone] = useState(toLocal(user?.phone));
+  const [phone, setPhone] = useState(formatUkPhone(user?.phone));
   const [phoneError, setPhoneError] = useState("");
 
   useEffect(() => {
     if (!isEditing) {
       setName(user?.name ?? "");
-      setPhone(toLocal(user?.phone));
+      setPhone(formatUkPhone(user?.phone));
     }
   }, [user?.name, user?.phone, isEditing]);
 
   function save() {
     setPhoneError("");
-    if (phone && !isValidUKLocal(phone)) {
-      setPhoneError("Enter a valid UK phone number");
+    const normalised = phone.trim() ? normaliseUkPhone(phone) : null;
+    if (phone.trim() && !normalised) {
+      setPhoneError("Enter a valid UK phone number, e.g. 07911 123456");
       return;
     }
     update.mutate(
       {
         name: name.trim() || undefined,
-        phone: phone ? `+44${phone.replace(/\s/g, "")}` : undefined,
+        phone: normalised ?? undefined,
       },
       {
         onSuccess: () => {
@@ -114,7 +113,7 @@ function ContactTab() {
           <Phone className="w-5 h-5 text-muted-foreground mt-0.5" />
           <div className="flex-1">
             {isEditing ? (
-              <UKPhoneField label="Phone number" value={phone} onChange={setPhone} error={phoneError} />
+              <UKPhoneInput label="Phone number" value={phone} onChange={setPhone} error={phoneError} />
             ) : (
               <>
                 <p className="text-sm text-muted-foreground">Phone number</p>

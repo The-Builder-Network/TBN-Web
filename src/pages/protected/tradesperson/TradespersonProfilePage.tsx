@@ -23,8 +23,8 @@ import {
 } from "@/components/ui/tooltip";
 import PostcodeInput from "@/components/shared/PostcodeInput";
 import TravelRadiusMap from "@/components/register/TravelRadiusMap";
-import UKPhoneField from "@/components/shared/UKPhoneField";
-import { isValidUKLocal } from "@/helpers/ukPhoneHelper";
+import UKPhoneInput from "@/components/shared/UKPhoneInput";
+import { formatUkPhone, normaliseUkPhone } from "@/helpers/ukPhoneHelper";
 import {
   User,
   Star,
@@ -587,44 +587,31 @@ const ContactDetailsTab = () => {
   const { mutate: updateUser, isPending: saving } = useUpdateUser();
   const { toast } = useToast();
 
-  const storedPhone = profile?.phone ?? "";
-  const localPhone = storedPhone.startsWith("+44")
-    ? storedPhone.slice(3).trim()
-    : storedPhone;
-
-  const [phone, setPhone] = useState(localPhone);
-  const [confirmPhone, setConfirmPhone] = useState(localPhone);
-  const [phoneError, setPhoneError] = useState("");
-  const [confirmError, setConfirmError] = useState("");
+  const savedPhone = profile?.phone ?? "";
+  const [phone, setPhone] = useState(formatUkPhone(savedPhone));
+  const [touched, setTouched] = useState(false);
+  const [serverError, setServerError] = useState("");
 
   useEffect(() => {
-    const lp = (profile?.phone ?? "").startsWith("+44")
-      ? (profile?.phone ?? "").slice(3).trim()
-      : (profile?.phone ?? "");
-    setPhone(lp);
-    setConfirmPhone(lp);
+    setPhone(formatUkPhone(profile?.phone));
   }, [profile?.phone]);
 
-  const savedLocal = localPhone;
-  const isDirty = phone !== savedLocal || confirmPhone !== savedLocal;
+  // Saved as E.164; only a valid UK number that differs from it can be saved.
+  const normalised = normaliseUkPhone(phone);
+  const invalid = !normalised;
+  const canSave = !invalid && normalised !== savedPhone && !saving;
+  const error =
+    serverError ||
+    (touched && invalid ? "Enter a valid UK phone number, e.g. 07911 123456" : "");
 
   function handleSavePhone() {
-    setPhoneError("");
-    setConfirmError("");
-    if (!isValidUKLocal(phone)) {
-      setPhoneError("Enter a valid UK phone number");
-      return;
-    }
-    if (phone !== confirmPhone) {
-      setConfirmError("Phone numbers do not match");
-      return;
-    }
+    if (!normalised || !canSave) return;
+    setServerError("");
     updateUser(
-      { phone: `+44${phone.replace(/\s/g, "")}` },
+      { phone: normalised },
       {
         onSuccess: () => toast({ title: "Phone number updated" }),
-        onError: () =>
-          toast({ title: "Failed to update phone", variant: "destructive" }),
+        onError: (err) => setServerError(extractError(err)),
       },
     );
   }
@@ -648,26 +635,20 @@ const ContactDetailsTab = () => {
       </div>
 
       <div className="mb-6">
-        <UKPhoneField
+        <UKPhoneInput
           label="Phone number"
-          required
           value={phone}
-          onChange={setPhone}
-          error={phoneError}
+          onChange={(v) => {
+            setPhone(v);
+            setServerError("");
+          }}
+          onBlur={() => setTouched(true)}
+          error={error}
         />
-        <div className="mt-3">
-          <UKPhoneField
-            label="Confirm phone number"
-            required
-            value={confirmPhone}
-            onChange={setConfirmPhone}
-            error={confirmError}
-          />
-        </div>
         <Button
           className="mt-4"
           onClick={handleSavePhone}
-          disabled={!isDirty || saving}
+          disabled={!canSave}
         >
           {saving ? "Saving…" : "Update phone number"}
         </Button>
