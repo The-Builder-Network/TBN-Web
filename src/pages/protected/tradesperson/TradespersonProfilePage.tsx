@@ -1732,7 +1732,7 @@ const TradesProfile = () => {
           content="Manage your tradesperson profile, trades, work area, reviews and account settings."
         />
       </Helmet>
-      <h1 className="text-4xl font-bold mb-6">Profile</h1>
+      <h1 className="text-3xl font-bold mb-8">Profile</h1>
 
       <div className="grid grid-cols-1 md:grid-cols-[240px_1fr] gap-8 flex-1 min-h-0 overflow-hidden">
         {/* Sidebar */}
