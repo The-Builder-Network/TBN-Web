@@ -242,7 +242,7 @@ const LeadDetail = () => {
 
   if (isLoading) {
     return (
-      <div className="container py-10 max-w-3xl">
+      <div className="container py-10">
         <div className="animate-pulse space-y-4">
           <div className="h-8 w-48 bg-muted rounded" />
           <div className="h-4 w-full bg-muted rounded" />
@@ -254,7 +254,7 @@ const LeadDetail = () => {
 
   if (error || !lead) {
     return (
-      <div className="container py-10 max-w-3xl">
+      <div className="container py-10">
         <Button variant="ghost" asChild className="mb-6">
           <Link to="/tradesperson/my-leads">
             <ArrowLeft className="mr-2 h-4 w-4" />
@@ -280,12 +280,12 @@ const LeadDetail = () => {
     lead.creditsCharged > 0 && !lead.creditRequest && ["SHORTLISTED", "HIRED", "NOT_SELECTED"].includes(lead.status);
 
   return (
-    <div className="container py-10 max-w-3xl">
+    <div className="container py-10">
       <Helmet>
         <title>{lead.job.title} — Lead | The Builder Network</title>
       </Helmet>
 
-      <Button variant="ghost" asChild className="mb-6 -ml-2">
+      <Button variant="ghost" asChild className="mb-6 -ml-4">
         <Link to="/tradesperson/my-leads">
           <ArrowLeft className="mr-2 h-4 w-4" />
           Back to leads
@@ -305,7 +305,7 @@ const LeadDetail = () => {
             </span>
           )}
         </div>
-        <h1 className="text-2xl font-bold">{lead.job.title}</h1>
+        <h1 className="text-2xl font-bold sm:text-3xl">{lead.job.title}</h1>
         <p className="text-sm text-muted-foreground mt-1">Job #{lead.job.jobNumber}</p>
         {lead.matchType === "SERVICE" && (
           <p className="mt-3 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
@@ -318,342 +318,348 @@ const LeadDetail = () => {
         )}
       </div>
 
-      <StatusPanel lead={lead} />
-
-      {/* ── Customer contact (after shortlist) ── */}
-      {shortlisted && (
-        <div className="border rounded-xl p-5 mb-5">
-          <h2 className="font-semibold mb-3">Customer details</h2>
-          <div className="grid gap-2 text-sm sm:grid-cols-2">
-            <span className="flex items-center gap-2">
-              <User className="h-4 w-4 text-muted-foreground" />
-              {lead.homeowner.name}
-            </span>
-            {lead.job.postcode && (
-              <span className="flex items-center gap-2">
-                <MapPin className="h-4 w-4 text-muted-foreground" />
-                {lead.job.postcode}
+      <div className="grid grid-cols-1 gap-x-12 gap-y-6 lg:grid-cols-8">
+        <div className="space-y-5 lg:col-span-5">
+          {/* ── Job Info ── */}
+          <div className="border rounded-xl divide-y mb-5">
+            <div className="px-5 py-4 flex flex-wrap gap-5 text-sm text-muted-foreground">
+              {location && (
+                <span className="flex items-center gap-1.5">
+                  <MapPin className="h-4 w-4 shrink-0" />
+                  {location}
+                  {lead.distanceMiles != null &&
+                    ` · ${Math.round(lead.distanceMiles)} mile${Math.round(lead.distanceMiles) === 1 ? "" : "s"} from you`}
+                </span>
+              )}
+              <span className="flex items-center gap-1.5">
+                <User className="h-4 w-4 shrink-0" />
+                {lead.homeowner.firstName}
               </span>
-            )}
-            {lead.homeowner.phone && (
-              <a href={`tel:${lead.homeowner.phone}`} className="flex items-center gap-2 text-primary hover:underline">
-                <Phone className="h-4 w-4" />
-                {lead.homeowner.phone}
-              </a>
-            )}
-            {lead.homeowner.email && (
-              <a href={`mailto:${lead.homeowner.email}`} className="flex items-center gap-2 text-primary hover:underline">
-                <Mail className="h-4 w-4" />
-                {lead.homeowner.email}
-              </a>
-            )}
-          </div>
-          <div className="flex flex-wrap gap-2 mt-4">
-            {lead.conversationId && (
-              <Button asChild size="sm">
-                <Link to={`/tradesperson/contacts?conversationId=${lead.conversationId}`}>
-                  <MessageSquare className="mr-1.5 h-4 w-4" />
-                  Message {lead.homeowner.firstName}
-                </Link>
-              </Button>
-            )}
-            {lead.status === "HIRED" && !lead.review && (
-              <Button
-                size="sm"
-                variant="outline"
-                disabled={requestReview.isPending}
-                onClick={() =>
-                  requestReview.mutate(
-                    { leadId },
-                    {
-                      onSuccess: () => toast({ title: "Review request sent" }),
-                      onError: fail("Could not request a review"),
-                    },
-                  )
-                }
-              >
-                <Star className="mr-1.5 h-4 w-4" />
-                Ask for a review
-              </Button>
-            )}
-          </div>
-          {lead.review && (
-            <p className="mt-3 text-sm text-muted-foreground">
-              {lead.homeowner.firstName} left you a {lead.review.rating}-star review.
-            </p>
-          )}
-        </div>
-      )}
-
-      {/* ── Job Info ── */}
-      <div className="border rounded-xl divide-y mb-5">
-        <div className="px-5 py-4 flex flex-wrap gap-5 text-sm text-muted-foreground">
-          {location && (
-            <span className="flex items-center gap-1.5">
-              <MapPin className="h-4 w-4 shrink-0" />
-              {location}
-              {lead.distanceMiles != null &&
-                ` · ${Math.round(lead.distanceMiles)} mile${Math.round(lead.distanceMiles) === 1 ? "" : "s"} from you`}
-            </span>
-          )}
-          <span className="flex items-center gap-1.5">
-            <User className="h-4 w-4 shrink-0" />
-            {lead.homeowner.firstName}
-          </span>
-          <span className="flex items-center gap-1.5">
-            <Calendar className="h-4 w-4 shrink-0" />
-            Posted {formatDate(lead.job.createdAt)}
-          </span>
-        </div>
-
-        <div className="px-5 py-4">
-          <p className="text-sm font-medium text-muted-foreground mb-1">Job description</p>
-          <p className="text-base whitespace-pre-line">{lead.job.description}</p>
-        </div>
-
-        <JobAnswers answers={lead.job.answers} />
-
-        {lead.job.attachments.length > 0 && (
-          <div className="px-5 py-4">
-            <p className="text-sm font-medium text-muted-foreground mb-2 flex items-center gap-1.5">
-              <Paperclip className="h-3.5 w-3.5" />
-              Photos &amp; files
-            </p>
-            <div className="grid grid-cols-3 sm:grid-cols-5 gap-2">
-              {lead.job.attachments.map((att) => (
-                <a
-                  key={att.id}
-                  href={att.fileUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="block aspect-square overflow-hidden rounded-md border text-xs"
-                >
-                  {att.mimeType.startsWith("image/") ? (
-                    <img src={att.fileUrl} alt={att.fileName} className="h-full w-full object-cover" />
-                  ) : (
-                    <span className="flex h-full items-center justify-center p-2 text-center break-all">
-                      {att.fileName}
-                    </span>
-                  )}
-                </a>
-              ))}
-            </div>
-          </div>
-        )}
-      </div>
-
-      {/* ── Your response (interest message + quote) ── */}
-      {engaged && (
-        <div className="border rounded-xl p-5 mb-5 space-y-3">
-          <div className="flex items-center justify-between">
-            <h2 className="font-semibold">Your response</h2>
-            {lead.job.status === "ACTIVE" && (
-              <Button
-                size="sm"
-                variant="outline"
-                onClick={() => {
-                  setQuoteMessage(lead.quote?.message ?? lead.interestMessage ?? "");
-                  setQuotePounds(lead.quote?.amountPence ? String(lead.quote.amountPence / 100) : "");
-                  setQuoteOpen(true);
-                }}
-              >
-                <PoundSterling className="mr-1.5 h-3.5 w-3.5" />
-                {lead.quote ? "Update quote" : "Add a quote"}
-              </Button>
-            )}
-          </div>
-          {lead.interestMessage && (
-            <p className="text-sm text-muted-foreground whitespace-pre-line">{lead.interestMessage}</p>
-          )}
-          {lead.quote && lead.quote.status !== "WITHDRAWN" && (
-            <p className="text-sm">
-              Quote:{" "}
-              <span className="font-semibold">
-                {formatPence(lead.quote.amountPence) ?? lead.quote.estimateRange ?? "No price given"}
+              <span className="flex items-center gap-1.5">
+                <Calendar className="h-4 w-4 shrink-0" />
+                Posted {formatDate(lead.job.createdAt)}
               </span>
-            </p>
-          )}
-          {lead.status === "INTERESTED" && (
-            <Button
-              variant="ghost"
-              size="sm"
-              className="text-muted-foreground -ml-2"
-              disabled={withdraw.isPending}
-              onClick={() =>
-                withdraw.mutate(
-                  { leadId },
-                  {
-                    onSuccess: () => toast({ title: "Interest withdrawn", description: "Your held credits were returned." }),
-                    onError: fail("Could not withdraw"),
-                  },
-                )
-              }
-            >
-              <Undo2 className="mr-1.5 h-4 w-4" />
-              Withdraw interest
-            </Button>
-          )}
-        </div>
-      )}
-
-      {/* ── Credit request ── */}
-      {lead.creditRequest && (
-        <div className="border rounded-xl p-5 mb-5 text-sm">
-          <p className="font-semibold">
-            Credit request{" "}
-            {lead.creditRequest.status === "PENDING"
-              ? "under review"
-              : lead.creditRequest.status === "APPROVED"
-                ? "approved — credits returned"
-                : "not approved"}
-          </p>
-          {lead.creditRequest.adminNote && (
-            <p className="text-muted-foreground mt-1">{lead.creditRequest.adminNote}</p>
-          )}
-        </div>
-      )}
-      {canRequestCredit && (
-        <p className="text-sm text-muted-foreground mb-5">
-          Problem with this lead?{" "}
-          <button type="button" className="text-primary underline" onClick={() => setCreditOpen(true)}>
-            Request your credits back
-          </button>
-        </p>
-      )}
-
-      {/* ── Express interest ── */}
-      {lead.status === "AVAILABLE" && (
-        <>
-          <div className="border rounded-xl p-4 mb-5 flex flex-wrap items-center justify-between gap-4 bg-amber-50 border-amber-200">
-            <div className="flex items-center gap-6">
-              <div className="flex items-center gap-2">
-                <Coins className="h-5 w-5 text-amber-500" />
-                <div>
-                  <p className="text-xs text-muted-foreground">Lead fee if shortlisted</p>
-                  <p className="font-bold">{creditCost} credits</p>
-                </div>
-              </div>
-              <div className="flex items-center gap-2">
-                <Wallet className="h-4 w-4 text-muted-foreground" />
-                <div>
-                  <p className="text-xs text-muted-foreground">Available balance</p>
-                  <p className={`font-bold ${!hasEnoughCredits ? "text-destructive" : ""}`}>{balance} credits</p>
-                </div>
-              </div>
             </div>
-            {!hasEnoughCredits && (
-              <Button size="sm" className="gap-2" onClick={() => setShowPurchaseModal(true)}>
-                <ShoppingCart className="h-4 w-4" />
-                Buy credits
-              </Button>
+
+            <div className="px-5 py-4">
+              <p className="text-sm font-medium text-muted-foreground mb-1">Job description</p>
+              <p className="text-base whitespace-pre-line">{lead.job.description}</p>
+            </div>
+
+            <JobAnswers answers={lead.job.answers} />
+
+            {lead.job.attachments.length > 0 && (
+              <div className="px-5 py-4">
+                <p className="text-sm font-medium text-muted-foreground mb-2 flex items-center gap-1.5">
+                  <Paperclip className="h-3.5 w-3.5" />
+                  Photos &amp; files
+                </p>
+                <div className="grid grid-cols-3 sm:grid-cols-5 gap-2">
+                  {lead.job.attachments.map((att) => (
+                    <a
+                      key={att.id}
+                      href={att.fileUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="block aspect-square overflow-hidden rounded-md border text-xs"
+                    >
+                      {att.mimeType.startsWith("image/") ? (
+                        <img src={att.fileUrl} alt={att.fileName} className="h-full w-full object-cover" />
+                      ) : (
+                        <span className="flex h-full items-center justify-center p-2 text-center break-all">
+                          {att.fileName}
+                        </span>
+                      )}
+                    </a>
+                  ))}
+                </div>
+              </div>
             )}
           </div>
 
-          {lead.verificationRequired ? (
-            <div className="border rounded-xl p-6 text-center">
-              <ShieldCheck className="mx-auto h-10 w-10 text-primary mb-3" />
-              <p className="font-semibold mb-1">Get verified to respond to leads</p>
-              <p className="text-sm text-muted-foreground mb-4">
-                We check every tradesperson's ID before they can contact customers.
-              </p>
-              <Button asChild>
-                <Link to="/tradesperson/profile?tab=verification">Go to verification</Link>
-              </Button>
-            </div>
-          ) : !lead.canExpressInterest ? (
-            <div className="border rounded-xl p-6 text-center">
-              <Clock className="mx-auto h-10 w-10 text-muted-foreground mb-3" />
-              <p className="font-semibold mb-1">This job is no longer taking responses</p>
-              <Button variant="outline" className="mt-3" onClick={() => navigate("/tradesperson/my-leads")}>
-                Browse new leads
-              </Button>
-            </div>
-          ) : (
-            <div className="border rounded-xl p-6">
-              <h2 className="font-semibold text-lg mb-1">I'm interested</h2>
-              <p className="text-sm text-muted-foreground mb-5">
-                Tell {lead.homeowner.firstName} why you're right for the job. We'll hold{" "}
-                <strong>{creditCost} credits</strong> — you're only charged if they shortlist you and
-                you swap contact details. If they don't, the credits come back.
-              </p>
-
-              <div className="space-y-4">
-                <div>
-                  <Label htmlFor="intro" className="mb-1.5 block">
-                    Your message <span className="text-destructive">*</span>
-                  </Label>
-                  <Textarea
-                    id="intro"
-                    placeholder="Hi, I've read your job description and I'd be happy to help. I have X years of experience in..."
-                    value={message}
-                    onChange={(e) => setMessage(e.target.value)}
-                    rows={5}
-                    maxLength={2000}
-                  />
-                  <p className="text-xs text-muted-foreground mt-1">
-                    {message.trim().length < 10 ? "At least 10 characters · " : ""}
-                    {message.length}/2000
-                  </p>
-                </div>
-
-                <div>
-                  <Label htmlFor="quote" className="mb-1.5 block text-sm">
-                    Rough price <span className="text-muted-foreground font-normal">(optional)</span>
-                  </Label>
-                  <div className="relative w-48">
-                    <PoundSterling className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-                    <Input
-                      id="quote"
-                      type="number"
-                      min="1"
-                      step="0.01"
-                      placeholder="0.00"
-                      value={quoteAmount}
-                      onChange={(e) => setQuoteAmount(e.target.value)}
-                      className="pl-8"
-                    />
-                  </div>
-                </div>
+          {/* ── Your response (interest message + quote) ── */}
+          {engaged && (
+            <div className="border rounded-xl p-5 mb-5 space-y-3">
+              <div className="flex items-center justify-between">
+                <h2 className="font-semibold">Your response</h2>
+                {lead.job.status === "ACTIVE" && (
+                  <Button
+                    size="sm"
+                    variant="outline"
+                    onClick={() => {
+                      setQuoteMessage(lead.quote?.message ?? lead.interestMessage ?? "");
+                      setQuotePounds(lead.quote?.amountPence ? String(lead.quote.amountPence / 100) : "");
+                      setQuoteOpen(true);
+                    }}
+                  >
+                    <PoundSterling className="mr-1.5 h-3.5 w-3.5" />
+                    {lead.quote ? "Update quote" : "Add a quote"}
+                  </Button>
+                )}
               </div>
-
-              <div className="mt-5 flex flex-wrap justify-between gap-3">
+              {lead.interestMessage && (
+                <p className="text-sm text-muted-foreground whitespace-pre-line">{lead.interestMessage}</p>
+              )}
+              {lead.quote && lead.quote.status !== "WITHDRAWN" && (
+                <p className="text-sm">
+                  Quote:{" "}
+                  <span className="font-semibold">
+                    {formatPence(lead.quote.amountPence) ?? lead.quote.estimateRange ?? "No price given"}
+                  </span>
+                </p>
+              )}
+              {lead.status === "INTERESTED" && (
                 <Button
                   variant="ghost"
-                  className="text-muted-foreground"
-                  disabled={dismiss.isPending}
+                  size="sm"
+                  className="text-muted-foreground -ml-2"
+                  disabled={withdraw.isPending}
                   onClick={() =>
-                    dismiss.mutate(
+                    withdraw.mutate(
                       { leadId },
                       {
-                        onSuccess: () => navigate("/tradesperson/my-leads"),
-                        onError: fail("Could not dismiss lead"),
+                        onSuccess: () => toast({ title: "Interest withdrawn", description: "Your held credits were returned." }),
+                        onError: fail("Could not withdraw"),
                       },
                     )
                   }
                 >
-                  Not interested
+                  <Undo2 className="mr-1.5 h-4 w-4" />
+                  Withdraw interest
                 </Button>
-                <Button
-                  onClick={handleExpressInterest}
-                  disabled={message.trim().length < 10 || !hasEnoughCredits || expressInterest.isPending}
-                  className="gap-2 px-6"
-                >
-                  {expressInterest.isPending ? (
-                    "Sending…"
-                  ) : !hasEnoughCredits ? (
-                    "Not enough credits"
-                  ) : (
-                    <>
-                      <CheckCircle className="h-4 w-4" />
-                      Send interest
-                    </>
-                  )}
-                </Button>
-              </div>
+              )}
             </div>
           )}
-        </>
-      )}
+        </div>
+
+        <aside className="space-y-5 lg:col-span-3">
+          <StatusPanel lead={lead} />
+
+          {/* ── Customer contact (after shortlist) ── */}
+          {shortlisted && (
+            <div className="border rounded-xl p-5 mb-5">
+              <h2 className="font-semibold mb-3">Customer details</h2>
+              <div className="grid gap-2 text-sm sm:grid-cols-2">
+                <span className="flex items-center gap-2">
+                  <User className="h-4 w-4 text-muted-foreground" />
+                  {lead.homeowner.name}
+                </span>
+                {lead.job.postcode && (
+                  <span className="flex items-center gap-2">
+                    <MapPin className="h-4 w-4 text-muted-foreground" />
+                    {lead.job.postcode}
+                  </span>
+                )}
+                {lead.homeowner.phone && (
+                  <a href={`tel:${lead.homeowner.phone}`} className="flex items-center gap-2 text-primary hover:underline">
+                    <Phone className="h-4 w-4" />
+                    {lead.homeowner.phone}
+                  </a>
+                )}
+                {lead.homeowner.email && (
+                  <a href={`mailto:${lead.homeowner.email}`} className="flex items-center gap-2 text-primary hover:underline">
+                    <Mail className="h-4 w-4" />
+                    {lead.homeowner.email}
+                  </a>
+                )}
+              </div>
+              <div className="flex flex-wrap gap-2 mt-4">
+                {lead.conversationId && (
+                  <Button asChild size="sm">
+                    <Link to={`/tradesperson/contacts?conversationId=${lead.conversationId}`}>
+                      <MessageSquare className="mr-1.5 h-4 w-4" />
+                      Message {lead.homeowner.firstName}
+                    </Link>
+                  </Button>
+                )}
+                {lead.status === "HIRED" && !lead.review && (
+                  <Button
+                    size="sm"
+                    variant="outline"
+                    disabled={requestReview.isPending}
+                    onClick={() =>
+                      requestReview.mutate(
+                        { leadId },
+                        {
+                          onSuccess: () => toast({ title: "Review request sent" }),
+                          onError: fail("Could not request a review"),
+                        },
+                      )
+                    }
+                  >
+                    <Star className="mr-1.5 h-4 w-4" />
+                    Ask for a review
+                  </Button>
+                )}
+              </div>
+              {lead.review && (
+                <p className="mt-3 text-sm text-muted-foreground">
+                  {lead.homeowner.firstName} left you a {lead.review.rating}-star review.
+                </p>
+              )}
+            </div>
+          )}
+
+          {/* ── Credit request ── */}
+          {lead.creditRequest && (
+            <div className="border rounded-xl p-5 mb-5 text-sm">
+              <p className="font-semibold">
+                Credit request{" "}
+                {lead.creditRequest.status === "PENDING"
+                  ? "under review"
+                  : lead.creditRequest.status === "APPROVED"
+                    ? "approved — credits returned"
+                    : "not approved"}
+              </p>
+              {lead.creditRequest.adminNote && (
+                <p className="text-muted-foreground mt-1">{lead.creditRequest.adminNote}</p>
+              )}
+            </div>
+          )}
+          {canRequestCredit && (
+            <p className="text-sm text-muted-foreground mb-5">
+              Problem with this lead?{" "}
+              <button type="button" className="text-primary underline" onClick={() => setCreditOpen(true)}>
+                Request your credits back
+              </button>
+            </p>
+          )}
+
+          {/* ── Express interest ── */}
+          {lead.status === "AVAILABLE" && (
+            <>
+              <div className="border rounded-xl p-4 mb-5 flex flex-wrap items-center justify-between gap-4 bg-amber-50 border-amber-200">
+                <div className="flex items-center gap-6">
+                  <div className="flex items-center gap-2">
+                    <Coins className="h-5 w-5 text-amber-500" />
+                    <div>
+                      <p className="text-xs text-muted-foreground">Lead fee if shortlisted</p>
+                      <p className="font-bold">{creditCost} credits</p>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Wallet className="h-4 w-4 text-muted-foreground" />
+                    <div>
+                      <p className="text-xs text-muted-foreground">Available balance</p>
+                      <p className={`font-bold ${!hasEnoughCredits ? "text-destructive" : ""}`}>{balance} credits</p>
+                    </div>
+                  </div>
+                </div>
+                {!hasEnoughCredits && (
+                  <Button size="sm" className="gap-2" onClick={() => setShowPurchaseModal(true)}>
+                    <ShoppingCart className="h-4 w-4" />
+                    Buy credits
+                  </Button>
+                )}
+              </div>
+
+              {lead.verificationRequired ? (
+                <div className="border rounded-xl p-6 text-center">
+                  <ShieldCheck className="mx-auto h-10 w-10 text-primary mb-3" />
+                  <p className="font-semibold mb-1">Get verified to respond to leads</p>
+                  <p className="text-sm text-muted-foreground mb-4">
+                    We check every tradesperson's ID before they can contact customers.
+                  </p>
+                  <Button asChild>
+                    <Link to="/tradesperson/profile?tab=verification">Go to verification</Link>
+                  </Button>
+                </div>
+              ) : !lead.canExpressInterest ? (
+                <div className="border rounded-xl p-6 text-center">
+                  <Clock className="mx-auto h-10 w-10 text-muted-foreground mb-3" />
+                  <p className="font-semibold mb-1">This job is no longer taking responses</p>
+                  <Button variant="outline" className="mt-3" onClick={() => navigate("/tradesperson/my-leads")}>
+                    Browse new leads
+                  </Button>
+                </div>
+              ) : (
+                <div className="border rounded-xl p-6">
+                  <h2 className="font-semibold text-lg mb-1">I'm interested</h2>
+                  <p className="text-sm text-muted-foreground mb-5">
+                    Tell {lead.homeowner.firstName} why you're right for the job. We'll hold{" "}
+                    <strong>{creditCost} credits</strong> — you're only charged if they shortlist you and
+                    you swap contact details. If they don't, the credits come back.
+                  </p>
+
+                  <div className="space-y-4">
+                    <div>
+                      <Label htmlFor="intro" className="mb-1.5 block">
+                        Your message <span className="text-destructive">*</span>
+                      </Label>
+                      <Textarea
+                        id="intro"
+                        placeholder="Hi, I've read your job description and I'd be happy to help. I have X years of experience in..."
+                        value={message}
+                        onChange={(e) => setMessage(e.target.value)}
+                        rows={5}
+                        maxLength={2000}
+                      />
+                      <p className="text-xs text-muted-foreground mt-1">
+                        {message.trim().length < 10 ? "At least 10 characters · " : ""}
+                        {message.length}/2000
+                      </p>
+                    </div>
+
+                    <div>
+                      <Label htmlFor="quote" className="mb-1.5 block text-sm">
+                        Rough price <span className="text-muted-foreground font-normal">(optional)</span>
+                      </Label>
+                      <div className="relative w-48">
+                        <PoundSterling className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+                        <Input
+                          id="quote"
+                          type="number"
+                          min="1"
+                          step="0.01"
+                          placeholder="0.00"
+                          value={quoteAmount}
+                          onChange={(e) => setQuoteAmount(e.target.value)}
+                          className="pl-8"
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="mt-5 flex flex-wrap justify-between gap-3">
+                    <Button
+                      variant="ghost"
+                      className="text-muted-foreground"
+                      disabled={dismiss.isPending}
+                      onClick={() =>
+                        dismiss.mutate(
+                          { leadId },
+                          {
+                            onSuccess: () => navigate("/tradesperson/my-leads"),
+                            onError: fail("Could not dismiss lead"),
+                          },
+                        )
+                      }
+                    >
+                      Not interested
+                    </Button>
+                    <Button
+                      onClick={handleExpressInterest}
+                      disabled={message.trim().length < 10 || !hasEnoughCredits || expressInterest.isPending}
+                      className="gap-2 px-6"
+                    >
+                      {expressInterest.isPending ? (
+                        "Sending…"
+                      ) : !hasEnoughCredits ? (
+                        "Not enough credits"
+                      ) : (
+                        <>
+                          <CheckCircle className="h-4 w-4" />
+                          Send interest
+                        </>
+                      )}
+                    </Button>
+                  </div>
+                </div>
+              )}
+            </>
+          )}
+        </aside>
+      </div>
 
       {/* ── Quote dialog ── */}
       <Dialog open={quoteOpen} onOpenChange={setQuoteOpen}>
