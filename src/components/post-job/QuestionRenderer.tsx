@@ -1,11 +1,11 @@
 import { useState, useEffect } from "react";
-import { Upload } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Checkbox } from "@/components/ui/checkbox";
+import AttachmentPicker from "./AttachmentPicker";
 import { validateUKPostcode } from "@/helpers/postcodeHelper";
 import { OTHER_SEP, type QuestionNode, type AnswerValue } from "@/types/post-job";
 
@@ -87,7 +87,7 @@ const QuestionRenderer = ({
         />
       )}
       {node.type === "AttachmentQuestion" && (
-        <AttachmentBody value={draft as File[]} onChange={setDraft} />
+        <AttachmentPicker value={draft as File[]} onChange={setDraft} />
       )}
 
       {/* Nav buttons */}
@@ -369,52 +369,6 @@ function PostalCodeBody({
       {error && <p className="text-xs text-destructive">{error}</p>}
       {isValidating && (
         <p className="text-xs text-muted-foreground">Validating postcode...</p>
-      )}
-    </div>
-  );
-}
-
-function AttachmentBody({
-  value,
-  onChange,
-}: {
-  value: File[];
-  onChange: (v: File[]) => void;
-}) {
-  const handleFiles = (e: React.ChangeEvent<HTMLInputElement>) => {
-    if (e.target.files) {
-      onChange([...value, ...Array.from(e.target.files)]);
-    }
-  };
-
-  return (
-    <div className="space-y-4">
-      <label className="border-2 border-dashed rounded-lg p-8 text-center hover:bg-highlight/5 transition-colors cursor-pointer flex flex-col items-center justify-center min-h-[200px]">
-        <Upload className="h-10 w-10 text-muted-foreground mb-4" />
-        <p className="text-xs text-muted-foreground mb-2">
-          Click to upload or drag and drop
-        </p>
-        <p className="text-xs text-muted-foreground">
-          SVG, PNG, JPG or GIF (max. 800×400px)
-        </p>
-        <input
-          type="file"
-          className="hidden"
-          multiple
-          accept="image/*"
-          onChange={handleFiles}
-        />
-      </label>
-
-      {/* Preview selected files */}
-      {value.length > 0 && (
-        <div className="space-y-1">
-          {value.map((f, i) => (
-            <p key={i} className="text-sm text-muted-foreground">
-              📎 {f.name}
-            </p>
-          ))}
-        </div>
       )}
     </div>
   );
