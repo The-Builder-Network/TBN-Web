@@ -25,6 +25,10 @@ Environment variables (all `VITE_*`, see `.env.example`): `VITE_API_URL`, `VITE_
 - **Post-a-job funnel:** one question tree per service in `src/data/post-job/<service-slug>.json`, with a `tradeEntry` map giving each trade its own first question; every path ends with who the work is for, urgency, an optional budget, then headline, description, photos and postcode. `pnpm validate:funnels` checks all trees (112 trees, every trade has an entry, every path is complete).
 - **URLs:** `/services`, `/services/:serviceSlug`, `/trades`, `/:serviceSlug/:tradeSlug`, `/post-job?trade=<slug>&postcode=…`, `/search?service=&trade=`. Old v1 URLs redirect to the new pages. `pnpm sitemap` regenerates `public/sitemap.xml` (800 URLs).
 
+## Deploy
+
+Production serves `dist/` through nginx from `~/TBN-Web/dist` on the EC2 host, with `/api/` proxied to the API. `VITE_*` values are baked in at build time, so set them in the server's `.env` (`VITE_API_URL`, `VITE_TAXONOMY_IMAGE_BASE`) *before* `pnpm build`. Full runbook: the "Production" section of the TBN-Server README.
+
 ## Scripts
 
 | Script | What it does |
@@ -37,7 +41,7 @@ Environment variables (all `VITE_*`, see `.env.example`): `VITE_API_URL`, `VITE_
 
 - `src/pages/**` routes (public, `protected/homeowner`, `protected/tradesperson`), `src/components/**`, `src/api/**` (one module per backend area; `client.ts` handles tokens, refresh and errors), `src/hooks/**` (React Query hooks, socket hooks), `src/lib/**`.
 - Auth tokens are kept in `localStorage` (`tbn_access_token`, `tbn_refresh_token`); realtime chat and notifications use `src/lib/socket.ts`.
-- Docs: `docs/plans/trades-and-services-v2.md` (the v2 plan and decisions), `docs/handover/` (earlier audit and handover pack; written before v2, so numbers such as "37 services" there are out of date).
+- Docs: `docs/plans/trades-and-services-v2.md` (the v2 plan and decisions), `docs/plans/image-slugs.md` (image file names).
 
 ## Conventions
 
