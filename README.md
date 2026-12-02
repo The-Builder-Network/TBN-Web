@@ -27,7 +27,7 @@ Environment variables (all `VITE_*`, see `.env.example`): `VITE_API_URL`, `VITE_
 
 ## Deploy
 
-Production serves `dist/` through nginx from `~/TBN-Web/dist` on the EC2 host, with `/api/` proxied to the API. `VITE_*` values are baked in at build time, so set them in the server's `.env` (`VITE_API_URL`, `VITE_TAXONOMY_IMAGE_BASE`) *before* `pnpm build`. Full runbook: the "Production" section of the TBN-Server README.
+Production serves `dist/` through nginx from `~/TBN-Web/dist` on the EC2 host, with `/api/` proxied to the API. `VITE_*` values are baked in at build time: build locally with `VITE_API_URL=/api/v1` and `VITE_TAXONOMY_IMAGE_BASE=<CloudFront URL>` and copy `dist/` to the server. Do not build on the EC2 (it runs out of memory). Full runbook: the "Production" section of the TBN-Server README.
 
 ## Scripts
 
