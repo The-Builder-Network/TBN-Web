@@ -2,7 +2,7 @@ import { useState, type FormEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { MapPin, Search, ShieldCheck, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+import PostcodeInput from "@/components/shared/PostcodeInput";
 import TradeCombobox from "@/components/taxonomy/TradeCombobox";
 import { StarRating } from "@/components/shared/StarRating";
 import { useFeaturedReviews } from "@/api/reviews";
@@ -36,10 +36,12 @@ function postJobUrl(trade: string, postcode: string) {
 const HeroSection = () => {
   const [selectedTrade, setSelectedTrade] = useState("");
   const [postcode, setPostcode] = useState("");
+  const [postcodeValid, setPostcodeValid] = useState(false);
   const navigate = useNavigate();
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
+    if (!postcodeValid) return;
     navigate(postJobUrl(selectedTrade, postcode));
   };
 
@@ -57,7 +59,7 @@ const HeroSection = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-background via-background/30 to-transparent" />
       </div>
 
-      <div className="container relative grid items-center gap-10 py-10 md:py-14 lg:min-h-[640px] lg:grid-cols-12 lg:py-20">
+      <div className="container relative grid items-center gap-10 py-10 md:py-14 lg:min-h-[calc(100svh-5.3125rem)] lg:grid-cols-12 lg:py-20">
         <div className="lg:col-span-7 xl:col-span-6">
           <h1 className="text-4xl font-bold leading-[1.08] tracking-tight text-foreground sm:text-5xl xl:text-6xl">
             Get your home <br className="hidden sm:inline" />
@@ -90,30 +92,34 @@ const HeroSection = () => {
             <div className="hidden h-8 w-px bg-border sm:block" aria-hidden />
             <div className="relative sm:w-48">
               <MapPin
-                className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
+                className="pointer-events-none absolute left-3 top-3.5 z-10 h-4 w-4 text-muted-foreground"
                 aria-hidden
               />
-              <Input
+              <PostcodeInput
                 value={postcode}
-                onChange={(e) => setPostcode(e.target.value.toUpperCase())}
-                placeholder="Enter your postcode"
-                aria-label="Your postcode"
-                autoComplete="postal-code"
-                className="h-12 border-0 pl-9 text-base shadow-none focus-visible:ring-0 focus-visible:ring-offset-0"
+                onChange={setPostcode}
+                onValidationChange={setPostcodeValid}
+                floatingStatus
+                inputClassName="border-0 pl-9 shadow-none focus-visible:ring-0 focus-visible:ring-offset-0"
               />
             </div>
-            <Button type="submit" size="xl" className="px-6">
+            <Button
+              type="submit"
+              size="xl"
+              className="px-6"
+              disabled={!postcodeValid}
+            >
               <Search aria-hidden />
               Search
             </Button>
           </form>
 
-          <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">
+          <div className="mt-8 flex flex-wrap items-center gap-2 text-sm">
             <span className="mr-1 text-muted-foreground">Popular:</span>
             {popularSearches.map(({ label, slug }) => (
               <Link
                 key={slug}
-                to={postJobUrl(slug, postcode)}
+                to={postJobUrl(slug, postcodeValid ? postcode : "")}
                 className="rounded-full border bg-card px-3 py-1 font-medium text-foreground transition-colors hover:border-primary hover:text-primary"
               >
                 {label}
