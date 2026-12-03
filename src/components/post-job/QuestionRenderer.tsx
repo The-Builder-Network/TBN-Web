@@ -6,7 +6,7 @@ import { Label } from "@/components/ui/label";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Checkbox } from "@/components/ui/checkbox";
 import AttachmentPicker from "./AttachmentPicker";
-import { validateUKPostcode } from "@/helpers/postcodeHelper";
+import PostcodeInput from "@/components/shared/PostcodeInput";
 import { OTHER_SEP, type QuestionNode, type AnswerValue } from "@/types/post-job";
 
 interface QuestionRendererProps {
@@ -80,7 +80,6 @@ const QuestionRenderer = ({
       )}
       {node.type === "PostalCodeQuestion" && (
         <PostalCodeBody
-          node={node}
           value={draft as string}
           onChange={setDraft}
           onValidationChange={setIsPostcodeValid}
@@ -310,67 +309,20 @@ function TitleBody({
 }
 
 function PostalCodeBody({
-  node,
   value,
   onChange,
   onValidationChange,
 }: {
-  node: QuestionNode;
   value: string;
   onChange: (v: string) => void;
   onValidationChange: (isValid: boolean) => void;
 }) {
-  const [isValidating, setIsValidating] = useState(false);
-  const [error, setError] = useState<string>("");
-  const [placeName, setPlaceName] = useState<string>("");
-
-  // Debounced validation
-  useEffect(() => {
-    const postcode = value.trim();
-    if (!postcode) {
-      setPlaceName("");
-      setError("");
-      onValidationChange(false);
-      return;
-    }
-
-    const timer = setTimeout(async () => {
-      setIsValidating(true);
-      setError("");
-
-      const result = await validateUKPostcode(postcode);
-
-      setPlaceName(result.placeName);
-      setError(result.error);
-      onValidationChange(result.isValid);
-      setIsValidating(false);
-    }, 600);
-
-    return () => clearTimeout(timer);
-  }, [value, onValidationChange]);
-
   return (
-    <div className="space-y-2">
-      <div className="relative">
-        <Input
-          value={value}
-          onChange={(e) => onChange(e.target.value.toUpperCase())}
-          className={`h-12 text-base ${placeName ? "text-transparent caret-black" : ""}`}
-          placeholder={"e.g. EX37 9HW"}
-        />
-        {placeName && (
-          <div className="absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none flex items-center gap-2 text-base">
-            <span className="text-foreground">{value}</span>
-            <span className="text-muted-foreground">|</span>
-            <span className="text-muted-foreground">{placeName}</span>
-          </div>
-        )}
-      </div>
-      {error && <p className="text-xs text-destructive">{error}</p>}
-      {isValidating && (
-        <p className="text-xs text-muted-foreground">Validating postcode...</p>
-      )}
-    </div>
+    <PostcodeInput
+      value={value}
+      onChange={onChange}
+      onValidationChange={onValidationChange}
+    />
   );
 }
 

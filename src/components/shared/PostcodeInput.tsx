@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from "react";
+import { MapPin } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { validateUKPostcode } from "@/helpers/postcodeHelper";
 
@@ -9,18 +10,25 @@ interface PostcodeInputProps {
   placeholder?: string;
   /** Height class, e.g. "h-12" or "h-14" */
   className?: string;
+  /** Extra classes for the input (e.g. borderless inside a search bar) */
+  inputClassName?: string;
+  /** Show the status line over the content below instead of pushing it down (for compact bars) */
+  floatingStatus?: boolean;
 }
 
 /**
  * Reusable UK postcode input with debounced validation via postcodes.io.
- * Shows the resolved place name alongside the postcode when valid.
+ * The status line under the input shows "Checking…", the error, or the resolved place name.
+ * Callers should keep their submit button disabled until onValidationChange(true).
  */
 const PostcodeInput = ({
   value,
   onChange,
   onValidationChange,
-  placeholder = "e.g. EX37 9HW",
+  placeholder = "e.g. SW1A 1AA",
   className = "h-12",
+  inputClassName = "",
+  floatingStatus = false,
 }: PostcodeInputProps) => {
   const [isValidating, setIsValidating] = useState(false);
   const [error, setError] = useState("");
@@ -54,26 +62,39 @@ const PostcodeInput = ({
     return () => clearTimeout(timer);
   }, [value]);
 
+  const status = isValidating ? (
+    <p className="text-xs text-muted-foreground" role="status">
+      Checking postcode…
+    </p>
+  ) : error ? (
+    <p className="text-xs text-destructive" role="alert">
+      {error}
+    </p>
+  ) : placeName ? (
+    <p
+      className="flex items-center gap-1 text-xs text-muted-foreground"
+      role="status"
+    >
+      <MapPin className="h-3 w-3 shrink-0" aria-hidden />
+      <span className="truncate">{placeName}</span>
+    </p>
+  ) : null;
+
   return (
-    <div className="space-y-2">
-      <div className="relative">
-        <Input
-          value={value}
-          onChange={(e) => onChange(e.target.value.toUpperCase())}
-          className={`text-base ${className} ${placeName ? "text-transparent caret-black" : ""}`}
-          placeholder={placeholder}
-        />
-        {placeName && (
-          <div className="absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none flex items-center gap-2 text-base">
-            <span className="text-foreground">{value}</span>
-            <span className="text-muted-foreground">|</span>
-            <span className="text-muted-foreground">{placeName}</span>
-          </div>
-        )}
-      </div>
-      {error && <p className="text-xs text-destructive">{error}</p>}
-      {isValidating && (
-        <p className="text-xs text-muted-foreground">Validating postcode...</p>
+    <div className={floatingStatus ? "relative" : "space-y-1.5"}>
+      <Input
+        value={value}
+        onChange={(e) => onChange(e.target.value.toUpperCase())}
+        className={`text-base ${className} ${inputClassName}`}
+        placeholder={placeholder}
+        autoComplete="postal-code"
+      />
+      {status && floatingStatus ? (
+        <div className="absolute left-0 top-full z-10 mt-1 w-max max-w-[18rem] pl-1">
+          {status}
+        </div>
+      ) : (
+        status
       )}
     </div>
   );
