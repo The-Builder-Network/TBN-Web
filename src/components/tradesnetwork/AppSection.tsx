@@ -1,12 +1,4 @@
-import { Check } from "lucide-react";
 import { StoreBadges } from "@/components/home/sections/DownloadAppSection";
-
-const features = [
-  "Browse new leads",
-  "Chat with homeowners",
-  "Get instant updates",
-  "Save interesting jobs",
-];
 
 /** Tradesperson-facing app promo; the homepage keeps the homeowner version. */
 const TradespersonAppSection = () => {
@@ -28,25 +20,13 @@ const TradespersonAppSection = () => {
             The Builder Network app
           </p>
           <h2 className="mt-3 text-3xl font-bold leading-tight tracking-tight text-foreground md:text-4xl lg:text-5xl">
-            Manage your leads
-            <br className="hidden sm:inline" /> anytime, anywhere
+            Manage your
+            <br className="hidden sm:inline" /> projects on the go
           </h2>
           <p className="mt-5 max-w-lg text-muted-foreground md:text-lg">
-            Browse new leads, respond to homeowners, chat about the details and
-            keep track of your jobs — all from your phone.
+            Post jobs, receive updates, chat with professionals and keep track
+            of your projects — all from your phone.
           </p>
-
-          <ul className="mt-8 grid max-w-lg gap-x-6 gap-y-4 sm:grid-cols-2">
-            {features.map((label) => (
-              <li
-                key={label}
-                className="flex items-center gap-2.5 text-sm font-medium text-foreground"
-              >
-                <Check className="h-4 w-4 shrink-0 text-primary" aria-hidden />
-                {label}
-              </li>
-            ))}
-          </ul>
 
           <StoreBadges className="mt-10" />
         </div>

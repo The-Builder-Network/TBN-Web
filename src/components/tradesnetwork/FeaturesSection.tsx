@@ -1,23 +1,25 @@
+import { Link } from "react-router-dom";
 import { Check } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const IMG = "/images/new-images/";
 
 const points = [
   {
-    title: "Leads that match your skills",
-    description: "Only see jobs in the trades you offer",
+    title: "Verified professionals",
+    description: "We help you connect with genuine, reliable tradespeople.",
   },
   {
-    title: "Work where you want",
-    description: "Choose your area and how far you travel",
+    title: "Easy comparison",
+    description: "Compare profiles, services and quotes in one place.",
   },
   {
-    title: "You're in control",
-    description: "Join for free and respond when it suits you",
+    title: "Real customer feedback",
+    description: "Read reviews from homeowners like you.",
   },
   {
-    title: "Grow your reputation",
-    description: "Showcase your work and collect customer reviews",
+    title: "Support when you need it",
+    description: "Our team is here to help if you need assistance.",
   },
 ];
 
@@ -27,13 +29,17 @@ const TradespersonFeatures = () => {
       <div className="container">
         <div className="reveal grid items-center gap-12 overflow-hidden rounded-2xl bg-primary/[0.05] px-6 py-10 sm:px-10 lg:grid-cols-2 lg:gap-10 lg:px-14 lg:py-14">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-primary">
-              Why join The Builder Network
-            </p>
-            <h2 className="mt-3 text-3xl font-bold leading-tight tracking-tight text-foreground md:text-4xl">
-              Ready to find work
-              <br className="hidden sm:inline" /> the reliable way?
+            <h2 className="text-3xl font-bold leading-tight tracking-tight text-foreground md:text-4xl">
+              Why homeowners choose
+              <br className="hidden sm:inline" /> The Builder Network
             </h2>
+            <p className="mt-4 text-muted-foreground md:text-lg">
+              A simpler, safer way to find the right professional for your
+              home project.
+            </p>
+            <Button asChild size="lg" className="mt-6">
+              <Link to="/about">Learn more about us</Link>
+            </Button>
 
             <ul className="mt-8 grid gap-x-8 gap-y-6 sm:grid-cols-2">
               {points.map(({ title, description }) => (
