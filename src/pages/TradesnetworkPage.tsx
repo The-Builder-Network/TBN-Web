@@ -2,7 +2,7 @@ import { Helmet } from "react-helmet-async";
 import TradespersonHero from "@/components/tradesnetwork/HeroSection";
 import TradespersonHowItWorks from "@/components/tradesnetwork/HowItWorksSection";
 import TradespersonFeatures from "@/components/tradesnetwork/FeaturesSection";
-import TradespersonCTA from "@/components/tradesnetwork/CTASection";
+import GetStartedBanner from "@/components/tradesnetwork/GetStartedBanner";
 import TradespersonAppSection from "@/components/tradesnetwork/AppSection";
 
 const TradesNetwork = () => {
@@ -21,7 +21,7 @@ const TradesNetwork = () => {
         <TradespersonFeatures />
         <TradespersonAppSection />
       </div>
-      <TradespersonCTA title="Say yes to the work you want" />
+      <GetStartedBanner />
     </>
   );
 };
