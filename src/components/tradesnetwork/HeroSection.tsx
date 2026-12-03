@@ -160,19 +160,22 @@ const TradespersonHero = () => {
                   )}
                 </div>
 
-                <div className="text-xs text-muted-foreground">
-                  By clicking Sign up for free, you agree to The Builder
-                  Network{" "}
-                  <Link to="/terms" className="underline">
-                    Terms and Conditions
-                  </Link>
-                  .
-                  <br />
-                  For information on how we process your data, see our{" "}
-                  <Link to="/privacy" className="underline">
-                    Privacy policy
-                  </Link>
-                  .
+                <div className="space-y-2 text-xs text-muted-foreground">
+                  <p>
+                    By clicking Sign up for free, you agree to The Builder
+                    Network{" "}
+                    <Link to="/terms" className="font-bold underline">
+                      Terms and Conditions
+                    </Link>
+                    .
+                  </p>
+                  <p>
+                    To learn how we use your information, read our{" "}
+                    <Link to="/privacy" className="font-bold underline">
+                      Privacy Policy
+                    </Link>
+                    .
+                  </p>
                 </div>
 
                 <Button

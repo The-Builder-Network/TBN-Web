@@ -128,7 +128,7 @@ const QuestionsPage = () => {
       </Helmet>
       <h1 className="text-3xl font-bold mb-2">Ask a tradesperson</h1>
       <p className="text-md text-muted-foreground mb-6">
-        Get the latest advice about improving your home by asking our expert
+        Get helpful advice for your home improvement project from experienced
         tradespeople.
       </p>
 
@@ -382,7 +382,7 @@ const QuestionsPage = () => {
             <>
               <div className="border rounded-lg p-5 bg-secondary/30">
                 <p className="font-bold text-lg mb-2">
-                  Need some tips or advice?
+                  Need some help or advice?
                 </p>
                 <Button
                   className="w-full mt-2"
@@ -409,8 +409,8 @@ const QuestionsPage = () => {
               <div className="border rounded-lg p-5">
                 <p className="font-bold text-lg mb-2">Ready to hire?</p>
                 <p className="text-sm text-muted-foreground mb-4">
-                  Post your job in minutes, browse real reviews and choose who
-                  to speak to.
+                  Post your job in minutes, compare trusted tradespeople and
+                  choose who you&apos;d like to speak with.
                 </p>
                 {!isAuthenticated ? (
                   <Link to={postJobUrl}>

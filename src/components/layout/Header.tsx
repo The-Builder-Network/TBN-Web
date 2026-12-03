@@ -49,11 +49,11 @@ const Header = () => {
       {!isTradespersonPage && !isAuthenticated && (
         <div className="bg-primary/10 text-primary text-xs py-0.5 text-center">
           <span className="font-medium">
-            Are you a tradesperson looking for leads?{" "}
+            Are you a tradesperson looking for more work?{" "}
           </span>
           <Link
             to="/tradesnetwork"
-            className="underline font-medium hover:no-underline"
+            className="underline font-bold hover:no-underline"
           >
             Join for free
           </Link>

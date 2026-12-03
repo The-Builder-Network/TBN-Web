@@ -81,7 +81,7 @@ const LoginModal = ({ open, onOpenChange }: LoginModalProps) => {
 
           <div className="space-y-6 pb-4">
             <p className="text-center text-muted-foreground text-sm">
-              Enter your credentials to continue
+              Enter your details to access your account.
             </p>
 
             <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
@@ -171,27 +171,27 @@ const LoginModal = ({ open, onOpenChange }: LoginModalProps) => {
                 <div>
                   <Link
                     to="/post-job"
-                    className="text-primary hover:underline"
+                    className="font-bold text-primary hover:underline"
                     onClick={() => onOpenChange(false)}
                   >
-                    Post your job
+                    Post a job
                   </Link>
                   <span className="text-muted-foreground">
                     {" "}
-                    to find a tradesperson
+                    to connect with trusted tradespeople.
                   </span>
                 </div>
                 <div>
                   <Link
                     to="/tradesnetwork"
-                    className="text-primary hover:underline"
+                    className="font-bold text-primary hover:underline"
                     onClick={() => onOpenChange(false)}
                   >
                     Sign up
                   </Link>
                   <span className="text-muted-foreground">
                     {" "}
-                    to join as a tradesperson
+                    to join as a tradesperson.
                   </span>
                 </div>
               </div>

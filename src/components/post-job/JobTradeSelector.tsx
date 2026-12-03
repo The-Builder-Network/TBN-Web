@@ -20,7 +20,7 @@ const JobTradeSelector = ({ onSelect, serviceSlug }: JobTradeSelectorProps) => {
   return (
     <div>
       <div className="mb-8 space-y-2">
-        <h1 className="text-3xl font-bold tracking-tight">Post a job</h1>
+        <h1 className="text-3xl font-bold tracking-tight">Post a Job</h1>
         <div className="space-y-2">
           <div className="flex items-center justify-end text-xs">
             <span className="font-medium">0% complete</span>
@@ -31,12 +31,12 @@ const JobTradeSelector = ({ onSelect, serviceSlug }: JobTradeSelectorProps) => {
 
       <div className="space-y-6 animate-in fade-in slide-in-from-bottom-4 duration-500">
         <p className="text-muted-foreground">
-          Get responses from screened and reviewed tradespeople near you
+          Tell us what you need done and connect with trusted, reviewed tradespeople near you.
         </p>
 
         <div className="space-y-4">
           <Label htmlFor="post-job-trade" className="text-md font-medium">
-            {service ? `Which ${service.name} trade do you need?` : "What trade do you need?"}{" "}
+            {service ? `Which ${service.name} trade do you need?` : "What service do you need?"}{" "}
             <span className="text-red-500">*</span>
           </Label>
           <TradeCombobox
@@ -44,6 +44,7 @@ const JobTradeSelector = ({ onSelect, serviceSlug }: JobTradeSelectorProps) => {
             value={selected}
             onChange={setSelected}
             serviceSlug={service?.slug}
+            placeholder="Select a service..."
           />
           {service && (
             <button

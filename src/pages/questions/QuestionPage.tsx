@@ -544,8 +544,8 @@ const QuestionDetail = () => {
                   <div className="border rounded-lg p-5">
                     <p className="font-bold mb-1">Ready to hire?</p>
                     <p className="text-muted-foreground mb-3">
-                      Post your job in minutes, browse real reviews and choose
-                      who to speak to.
+                      Post your job in minutes, compare trusted tradespeople
+                      and choose who you&apos;d like to speak with.
                     </p>
                     <Link to={trade ? `/post-job?trade=${trade.slug}` : "/post-job"}>
                       <Button className="w-full">
@@ -562,7 +562,7 @@ const QuestionDetail = () => {
                     )}
                   </div>
                   <div className="border rounded-lg p-5">
-                    <p className="font-bold mb-1">Need some tips or advice?</p>
+                    <p className="font-bold mb-1">Need some help or advice?</p>
                     <button
                       onClick={() => setShowAskModal(true)}
                       className="w-full border rounded-lg px-4 py-2 font-medium hover:bg-secondary transition-colors mt-2"
